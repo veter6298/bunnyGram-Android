@@ -38,8 +38,12 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
+import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.FileLog
+import org.telegram.messenger.MessagesController
+import org.telegram.messenger.NotificationCenter
+import org.telegram.messenger.UserConfig
 import org.telegram.ui.Components.ForegroundDetector
 import retrofit2.Response
 import java.time.Duration
@@ -188,6 +192,33 @@ object ApiController {
                 FileLog.e(t)
                 success = false
             }
+        }
+
+        // bunnyGram blue checks
+        try {
+            val blue = ApiClient.apiService.getBlue().body() ?: emptyList()
+            AndroidUtilities.runOnUIThread {
+                for (account in 0 until UserConfig.MAX_ACCOUNT_COUNT) {
+                    if (!UserConfig.getInstance(account).isClientActivated) continue
+                    val controller = MessagesController.getInstance(account)
+                    var changed = false
+                    for (id in blue) {
+                        val user = controller.getUser(id)
+                        if (user != null && user.bot_verification_icon == 0L) {
+                            user.bot_verification_icon = 5397879498492389616L
+                            changed = true
+                        }
+                    }
+                    if (changed) {
+                        NotificationCenter.getInstance(account).postNotificationName(
+                            NotificationCenter.updateInterfaces,
+                            MessagesController.UPDATE_MASK_EMOJI_STATUS
+                        )
+                    }
+                }
+            }
+        } catch (t: Throwable) {
+            FileLog.e(t)
         }
 
         if (!ApiClient.requestsEnabled) return@withLock true

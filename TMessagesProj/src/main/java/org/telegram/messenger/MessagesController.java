@@ -7046,7 +7046,6 @@ public class MessagesController extends BaseController implements NotificationCe
         if (users == null || users.isEmpty()) {
             return;
         }
-        BunnyGramBadges.fetch(currentAccount);
         boolean updateStatus = false;
         int count = users.size();
         for (int a = 0; a < count; a++) {
@@ -7054,23 +7053,10 @@ public class MessagesController extends BaseController implements NotificationCe
             if (putUser(user, fromCache)) {
                 updateStatus = true;
             }
-            BunnyGramBadges.apply(getUser(user.id));
         }
         if (updateStatus) {
             AndroidUtilities.runOnUIThread(() -> getNotificationCenter().postNotificationName(NotificationCenter.updateInterfaces, UPDATE_MASK_STATUS));
         }
-    }
-
-    public void applyBunnyBadges() {
-        for (TLRPC.User user : users.values()) {
-            BunnyGramBadges.apply(user);
-        }
-        TLRPC.User self = getUserConfig().getCurrentUser();
-        if (self != null) {
-            BunnyGramBadges.apply(self);
-        }
-        getNotificationCenter().postNotificationName(NotificationCenter.updateInterfaces, UPDATE_MASK_ALL);
-        getNotificationCenter().postNotificationName(NotificationCenter.dialogsNeedReload);
     }
 
     public void putChat(final TLRPC.Chat chat, boolean fromCache) {

@@ -715,17 +715,17 @@
     <string name="BoostyPeopleCount_few">%1$d 人</string>
     <string name="BoostyPeopleCount_many">%1$d 人</string>
     <string name="BoostyPeopleCount_other">%1$d 人</string>
-    <string name="BoostyInfo">积极支持 **Boosty** 上的 **ExteraGram** 。</string>
+    <string name="BoostyInfo">积极支持 **Boosty** 上的 **bunnyGram** 。</string>
     <string name="BoostyInfo2">感谢您的支持！</string>
     <!-- Plugins -->
     <string name="PluginsNotSupported">插件安装功能仅在 **bunnyGram** **完整**版中可用。</string>
     <string name="Plugins">插件</string>
     <string name="PluginsEngine">插件引擎</string>
     <string name="EnablePluginsEngine">启用插件引擎</string>
-    <string name="PluginsInfo">您可以在 @exteraPlugins 获取更多插件。</string>
+    <string name="PluginsInfo">您可以在 https://t.me/addlist/kDUNuDiwvhs4ODcy 获取更多插件。</string>
     <string name="PluginsNotFound">未找到插件。</string>
     <string name="PluginsEmptyTitle">暂无插件</string>
-    <string name="PluginsEmptyInfo">在插件目录中选择插件，或前往 @exteraPlugins 获取更多。</string>
+    <string name="PluginsEmptyInfo">在插件目录中选择插件，或前往 https://t.me/addlist/kDUNuDiwvhs4ODcy 获取更多。</string>
     <string name="PluginCatalogOpen">打开插件目录</string>
     <string name="PluginCatalog">插件目录</string>
     <string name="PluginCatalogInfo">浏览发布在 Telegram 频道和 Git 仓库中的插件，轻点即可安装。</string>

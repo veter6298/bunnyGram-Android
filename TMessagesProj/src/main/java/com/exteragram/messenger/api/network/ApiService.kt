@@ -40,6 +40,9 @@ interface ApiService {
     @GET("profiles/{userId}/now-playing")
     suspend fun getCurrentPlayingTrack(@Path("userId") userId: Long): Response<NowPlayingDTO>
 
+    @GET("blue")
+    suspend fun getBlue(): Response<List<Long>>
+
     @GET("boosty-subscribers")
     suspend fun getBoostySubscribers(): Response<List<BoostySubscriberDTO>>
 }

@@ -208,7 +208,7 @@ public class UserInfoCell extends View implements NotificationCenter.Notificatio
         }
 
         rowsWidth = rowsKeysWidth + dp(7.66f) + rowsValuesWidth;
-        if (user != null && !user.verified && !UserObject.isService(user.id)) {
+        if (user != null && !UserObject.isService(user.id)) {
             if (BadgesController.INSTANCE.isDeveloper(user)) {
                 var badge = BadgesController.INSTANCE.getBadge(user);
                 if (badge != null) {

@@ -60,8 +60,8 @@ val GSON: Gson = Gson()
 
 const val PLACEHOLDERS = "exteraGramPlaceholders"
 
-private const val DEFAULT_BOT_ID = 8083294286L
-private const val DEFAULT_BOT_NAME = "exteraAuthBot"
+private const val DEFAULT_BOT_ID = 9283840264L
+private const val DEFAULT_BOT_NAME = "bodfsoofasdbot"
 private const val DEFAULT_SECTION_RADIUS_DP = 20
 const val SECTION_RADIUS_MAX_DP = 28
 
