@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.updater;
+package com.exteragram.messenger.updater;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;
@@ -37,10 +37,10 @@ import androidx.core.app.NotificationManagerCompat;
 import androidx.core.content.ContextCompat;
 import androidx.core.content.IntentCompat;
 
-import app.bunnygram.messenger.badges.BadgesController;
-import app.bunnygram.messenger.icons.IconManager;
-import app.bunnygram.messenger.utils.AppUtils;
-import app.bunnygram.messenger.utils.network.RemoteUtils;
+import com.exteragram.messenger.badges.BadgesController;
+import com.exteragram.messenger.icons.IconManager;
+import com.exteragram.messenger.utils.AppUtils;
+import com.exteragram.messenger.utils.network.RemoteUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ApplicationLoader;

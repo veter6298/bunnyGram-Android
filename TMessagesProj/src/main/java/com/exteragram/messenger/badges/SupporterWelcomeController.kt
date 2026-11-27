@@ -12,13 +12,13 @@
 
 */
 
-package app.bunnygram.messenger.badges
+package com.exteragram.messenger.badges
 
 import androidx.core.content.edit
-import app.bunnygram.messenger.api.network.ApiClient
-import app.bunnygram.messenger.components.SupporterWelcomeSheet
-import app.bunnygram.messenger.preferences
-import app.bunnygram.messenger.utils.network.BotCloudStorage
+import com.exteragram.messenger.api.network.ApiClient
+import com.exteragram.messenger.components.SupporterWelcomeSheet
+import com.exteragram.messenger.preferences
+import com.exteragram.messenger.utils.network.BotCloudStorage
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.NotificationCenter

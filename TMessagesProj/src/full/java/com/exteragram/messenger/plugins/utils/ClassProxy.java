@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.utils;
+package com.exteragram.messenger.plugins.utils;
 
 import android.os.Build;
 
@@ -28,7 +28,7 @@ import com.android.dx.Local;
 import com.android.dx.MethodId;
 import com.android.dx.TypeId;
 import com.chaquo.python.PyObject;
-import app.bunnygram.messenger.utils.AppUtils;
+import com.exteragram.messenger.utils.AppUtils;
 
 import org.mvel2.MVEL;
 import org.telegram.messenger.ApplicationLoader;
@@ -112,7 +112,7 @@ public class ClassProxy {
         if (baseName.isEmpty()) baseName = "Anonymous";
 
         String proxyCustomName = sanitizeProxyClassSegment(customName);
-        String fullClassName = "app.bunnygram.messenger.plugins.Proxy_" + baseName
+        String fullClassName = "com.exteragram.messenger.plugins.Proxy_" + baseName
                 + (proxyCustomName != null ? "_" + proxyCustomName : "")
                 + "_" + Math.abs(baseClass.getName().hashCode()) + "_" + Math.abs(new Random().nextInt());
         String classPath = "L" + fullClassName.replace('.', '/') + ";";

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.utils
+package com.exteragram.messenger.plugins.utils
 
 import android.text.TextUtils
 import com.chaquo.python.PyException

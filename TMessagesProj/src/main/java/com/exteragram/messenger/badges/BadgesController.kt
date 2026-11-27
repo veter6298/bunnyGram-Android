@@ -12,21 +12,21 @@
 
 */
 
-package app.bunnygram.messenger.badges
+package com.exteragram.messenger.badges
 
 import android.widget.FrameLayout
-import app.bunnygram.messenger.api.ApiController
-import app.bunnygram.messenger.api.db.ExteraDatabase
-import app.bunnygram.messenger.api.dto.BadgeDTO
-import app.bunnygram.messenger.api.dto.ProfileDTO
-import app.bunnygram.messenger.api.model.ProfileStatus
-import app.bunnygram.messenger.badges.source.ApiBadgeSource
-import app.bunnygram.messenger.components.SupporterBottomSheet
-import app.bunnygram.messenger.components.supporter.SupporterEnterFrom
-import app.bunnygram.messenger.utils.backgroundScope
-import app.bunnygram.messenger.utils.chats.ChatUtils
-import app.bunnygram.messenger.utils.network.RemoteUtils
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.api.ApiController
+import com.exteragram.messenger.api.db.ExteraDatabase
+import com.exteragram.messenger.api.dto.BadgeDTO
+import com.exteragram.messenger.api.dto.ProfileDTO
+import com.exteragram.messenger.api.model.ProfileStatus
+import com.exteragram.messenger.badges.source.ApiBadgeSource
+import com.exteragram.messenger.components.SupporterBottomSheet
+import com.exteragram.messenger.components.supporter.SupporterEnterFrom
+import com.exteragram.messenger.utils.backgroundScope
+import com.exteragram.messenger.utils.chats.ChatUtils
+import com.exteragram.messenger.utils.network.RemoteUtils
+import com.exteragram.messenger.utils.text.LocaleUtils
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import org.telegram.messenger.AndroidUtilities

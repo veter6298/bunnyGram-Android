@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog.ui
+package com.exteragram.messenger.plugins.catalog.ui
 
 import android.os.Bundle
 import android.text.InputType
@@ -20,13 +20,13 @@ import android.util.TypedValue
 import android.view.Gravity
 import android.view.View
 import android.widget.LinearLayout
-import app.bunnygram.messenger.PLACEHOLDERS
-import app.bunnygram.messenger.plugins.catalog.GitPluginRepository
-import app.bunnygram.messenger.plugins.catalog.PluginCatalogController
-import app.bunnygram.messenger.plugins.catalog.PluginRepositoryLinks
-import app.bunnygram.messenger.plugins.catalog.db.PluginRepositoryEntity
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.utils.ui.AddButtonDrawable
+import com.exteragram.messenger.PLACEHOLDERS
+import com.exteragram.messenger.plugins.catalog.GitPluginRepository
+import com.exteragram.messenger.plugins.catalog.PluginCatalogController
+import com.exteragram.messenger.plugins.catalog.PluginRepositoryLinks
+import com.exteragram.messenger.plugins.catalog.db.PluginRepositoryEntity
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.utils.ui.AddButtonDrawable
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ChatObject
 import org.telegram.messenger.LocaleController

@@ -24,13 +24,13 @@ from zipfile import BadZipFile, ZipFile
 
 from androidx.core.content import ContextCompat
 from com.chaquo.python import PyException
-from app.bunnygram.messenger.plugins import Plugin, PluginsController
-from app.bunnygram.messenger.plugins.hooks import PluginsHooks
-from app.bunnygram.messenger.plugins.models import CustomSetting, DividerSetting, EditTextSetting, HeaderSetting, \
+from com.exteragram.messenger.plugins import Plugin, PluginsController
+from com.exteragram.messenger.plugins.hooks import PluginsHooks
+from com.exteragram.messenger.plugins.models import CustomSetting, DividerSetting, EditTextSetting, HeaderSetting, \
     InputSetting, SelectorSetting, SwitchSetting, TextSetting
-from app.bunnygram.messenger.plugins.pip import PipController
-from app.bunnygram.messenger.plugins.ui import PluginSettingsActivity, PluginsActivity
-from app.bunnygram.messenger.plugins.ui.components import InstallPluginBottomSheet, PluginCellDelegate, \
+from com.exteragram.messenger.plugins.pip import PipController
+from com.exteragram.messenger.plugins.ui import PluginSettingsActivity, PluginsActivity
+from com.exteragram.messenger.plugins.ui.components import InstallPluginBottomSheet, PluginCellDelegate, \
     PluginFileViewer, PluginRequirementsView
 from de.robv.android.xposed import XposedBridge
 from org.mvel2 import MVEL
@@ -368,8 +368,8 @@ class ElyxEngine(Base):
         except:
             pass
 
-        from app.bunnygram.messenger.plugins.xposed import PyMethodHook
-        from app.bunnygram.messenger.plugins.ui import PluginsInfoActivity
+        from com.exteragram.messenger.plugins.xposed import PyMethodHook
+        from com.exteragram.messenger.plugins.ui import PluginsInfoActivity
         from org.telegram.ui.Components import UniversalAdapter
         from java.lang import Integer, Float
 

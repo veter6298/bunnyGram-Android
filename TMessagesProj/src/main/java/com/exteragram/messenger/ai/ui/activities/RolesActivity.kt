@@ -12,19 +12,19 @@
 
 */
 
-package app.bunnygram.messenger.ai.ui.activities
+package com.exteragram.messenger.ai.ui.activities
 
 import android.content.Context
 import android.content.DialogInterface
 import android.view.Gravity
 import android.view.View
 import android.widget.TextView
-import app.bunnygram.messenger.PLACEHOLDERS
-import app.bunnygram.messenger.ai.AiController
-import app.bunnygram.messenger.ai.data.Role
-import app.bunnygram.messenger.ai.setSelectedAiRole
-import app.bunnygram.messenger.ai.ui.components.RoleCell
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.PLACEHOLDERS
+import com.exteragram.messenger.ai.AiController
+import com.exteragram.messenger.ai.data.Role
+import com.exteragram.messenger.ai.setSelectedAiRole
+import com.exteragram.messenger.ai.ui.components.RoleCell
+import com.exteragram.messenger.preferences.BasePreferencesActivity
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.LocaleController.getString

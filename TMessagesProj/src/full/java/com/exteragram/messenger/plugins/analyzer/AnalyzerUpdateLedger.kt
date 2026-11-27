@@ -12,11 +12,11 @@
 
 */
 
-package app.bunnygram.messenger.plugins.analyzer
+package com.exteragram.messenger.plugins.analyzer
 
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
-import app.bunnygram.messenger.plugins.updates.toHex
+import com.exteragram.messenger.plugins.updates.toHex
 import org.telegram.messenger.FileLog
 import java.security.KeyStore
 import javax.crypto.KeyGenerator

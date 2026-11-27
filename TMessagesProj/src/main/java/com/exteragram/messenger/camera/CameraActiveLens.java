@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.camera;
+package com.exteragram.messenger.camera;
 
 import android.hardware.camera2.CameraCaptureSession;
 import android.hardware.camera2.CaptureRequest;

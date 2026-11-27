@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.app.Activity
 import android.util.TypedValue
@@ -20,7 +20,7 @@ import android.view.Gravity
 import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.TextView
-import app.bunnygram.messenger.updater.UpdateAppAlertDialog
+import com.exteragram.messenger.updater.UpdateAppAlertDialog
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.AndroidUtilities.dp
 import org.telegram.tgnet.TLRPC

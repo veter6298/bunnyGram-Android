@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.plugins.models
+package com.exteragram.messenger.plugins.models
 
 import com.chaquo.python.PyObject
-import app.bunnygram.messenger.plugins.PluginsConstants
+import com.exteragram.messenger.plugins.PluginsConstants
 
 class SwitchSetting(
     var key: String?,

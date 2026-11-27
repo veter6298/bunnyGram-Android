@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.export.ui;
+package com.exteragram.messenger.export.ui;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 import static org.telegram.messenger.AndroidUtilities.dpf2;
@@ -37,10 +37,10 @@ import androidx.annotation.NonNull;
 import androidx.core.content.ContextCompat;
 import androidx.core.graphics.ColorUtils;
 
-import app.bunnygram.messenger.export.ExportController;
-import app.bunnygram.messenger.export.ExportState;
-import app.bunnygram.messenger.player.ui.ExpressiveStateDrawable;
-import app.bunnygram.messenger.utils.ui.material.ColorTones;
+import com.exteragram.messenger.export.ExportController;
+import com.exteragram.messenger.export.ExportState;
+import com.exteragram.messenger.player.ui.ExpressiveStateDrawable;
+import com.exteragram.messenger.utils.ui.material.ColorTones;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.Emoji;

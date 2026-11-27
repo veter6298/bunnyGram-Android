@@ -12,11 +12,11 @@
 
 */
 
-package app.bunnygram.messenger.ai.data;
+package com.exteragram.messenger.ai.data;
 
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.ai.AiConfig;
+import com.exteragram.messenger.ai.AiConfig;
 
 import java.util.Objects;
 

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.export;
+package com.exteragram.messenger.export;
 
 import org.telegram.messenger.Utilities;
 

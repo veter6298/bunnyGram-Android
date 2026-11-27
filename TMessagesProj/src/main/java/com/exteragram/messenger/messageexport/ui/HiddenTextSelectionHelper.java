@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.messageexport.ui;
+package com.exteragram.messenger.messageexport.ui;
 
 import static org.telegram.messenger.LocaleController.getString;
 
@@ -20,7 +20,7 @@ import android.text.Layout;
 import android.view.MotionEvent;
 import android.view.ViewConfiguration;
 
-import app.bunnygram.messenger.messageexport.model.MessageExportSession;
+import com.exteragram.messenger.messageexport.model.MessageExportSession;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.MessageObject;

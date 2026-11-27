@@ -12,16 +12,16 @@
 
 */
 
-package app.bunnygram.messenger.translator.core
+package com.exteragram.messenger.translator.core
 
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.Response
 
-import app.bunnygram.messenger.translator.FormattedTranslation
-import app.bunnygram.messenger.translator.TranslatorUtils
+import com.exteragram.messenger.translator.FormattedTranslation
+import com.exteragram.messenger.translator.TranslatorUtils
 import org.telegram.tgnet.TLRPC
-import app.bunnygram.messenger.utils.network.ExteraHttpClient
+import com.exteragram.messenger.utils.network.ExteraHttpClient
 
 abstract class HttpTranslator : BaseTranslator() {
 

@@ -37,9 +37,9 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.graphics.ColorUtils;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.GlassOutlineStyle;
-import app.bunnygram.messenger.utils.ui.GlassUiHelper;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.GlassOutlineStyle;
+import com.exteragram.messenger.utils.ui.GlassUiHelper;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.LiteMode;

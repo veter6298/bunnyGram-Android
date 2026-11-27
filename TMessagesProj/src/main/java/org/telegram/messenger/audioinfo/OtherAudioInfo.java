@@ -5,8 +5,8 @@ import android.media.MediaMetadataRetriever;
 
 import androidx.media3.exoplayer.MetadataRetriever;
 
-import app.bunnygram.messenger.player.CoverDecoder;
-import app.bunnygram.messenger.player.lyrics.VorbisComments;
+import com.exteragram.messenger.player.CoverDecoder;
+import com.exteragram.messenger.player.lyrics.VorbisComments;
 
 import org.telegram.messenger.FileLog;
 

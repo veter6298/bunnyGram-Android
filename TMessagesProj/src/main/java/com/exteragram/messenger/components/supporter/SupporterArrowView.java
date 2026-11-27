@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.components.supporter;
+package com.exteragram.messenger.components.supporter;
 
 import android.content.Context;
 import android.graphics.Bitmap;

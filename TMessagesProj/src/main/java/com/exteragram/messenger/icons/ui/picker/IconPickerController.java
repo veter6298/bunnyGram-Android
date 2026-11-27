@@ -12,13 +12,13 @@
 
 */
 
-package app.bunnygram.messenger.icons.ui.picker;
+package com.exteragram.messenger.icons.ui.picker;
 
 import android.annotation.SuppressLint;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 import org.telegram.ui.LaunchActivity;
 

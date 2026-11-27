@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.analyzer
+package com.exteragram.messenger.plugins.analyzer
 
 import android.app.Service
 import android.content.Intent
@@ -20,7 +20,7 @@ import android.os.Binder
 import android.os.IBinder
 import android.os.Parcel
 import android.os.Process
-import app.bunnygram.messenger.plugins.updates.sha256Hex
+import com.exteragram.messenger.plugins.updates.sha256Hex
 import org.json.JSONObject
 import java.io.ByteArrayOutputStream
 import java.io.File
@@ -226,7 +226,7 @@ class PluginAnalyzerService : Service() {
     private class UnavailableException(message: String) : Exception(message)
 
     companion object {
-        const val DESCRIPTOR = "app.bunnygram.messenger.plugins.analyzer"
+        const val DESCRIPTOR = "com.exteragram.messenger.plugins.analyzer"
 
         const val CALL_PID = IBinder.FIRST_CALL_TRANSACTION
         const val CALL_ANALYZE = IBinder.FIRST_CALL_TRANSACTION + 1

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.preferences
+package com.exteragram.messenger.preferences
 
 import android.content.ActivityNotFoundException
 import android.content.ComponentName
@@ -25,20 +25,20 @@ import android.view.HapticFeedbackConstants
 import android.view.View
 import android.widget.TextView
 import androidx.core.net.toUri
-import app.bunnygram.messenger.*
-import app.bunnygram.messenger.api.db.DatabaseHelper
-import app.bunnygram.messenger.api.dto.BoostySubscriberDTO
-import app.bunnygram.messenger.backup.PreferencesUtils
-import app.bunnygram.messenger.api.ApiController
-import app.bunnygram.messenger.badges.BadgesController
-import app.bunnygram.messenger.badges.DonationLauncher
-import app.bunnygram.messenger.components.BoostyBottomSheet
-import app.bunnygram.messenger.components.SupporterBottomSheet
-import app.bunnygram.messenger.components.supporter.SupportBannerCell
-import app.bunnygram.messenger.export.ui.ExportActivity
-import app.bunnygram.messenger.utils.network.RemoteUtils
-import app.bunnygram.messenger.utils.system.VibratorUtils
-import app.bunnygram.messenger.utils.addIf
+import com.exteragram.messenger.*
+import com.exteragram.messenger.api.db.DatabaseHelper
+import com.exteragram.messenger.api.dto.BoostySubscriberDTO
+import com.exteragram.messenger.backup.PreferencesUtils
+import com.exteragram.messenger.api.ApiController
+import com.exteragram.messenger.badges.BadgesController
+import com.exteragram.messenger.badges.DonationLauncher
+import com.exteragram.messenger.components.BoostyBottomSheet
+import com.exteragram.messenger.components.SupporterBottomSheet
+import com.exteragram.messenger.components.supporter.SupportBannerCell
+import com.exteragram.messenger.export.ui.ExportActivity
+import com.exteragram.messenger.utils.network.RemoteUtils
+import com.exteragram.messenger.utils.system.VibratorUtils
+import com.exteragram.messenger.utils.addIf
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.FileLog

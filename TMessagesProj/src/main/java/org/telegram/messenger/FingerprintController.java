@@ -9,7 +9,7 @@ import android.security.keystore.KeyProperties;
 
 import androidx.annotation.RequiresApi;
 
-import app.bunnygram.messenger.utils.system.SystemUtils;
+import com.exteragram.messenger.utils.system.SystemUtils;
 
 import java.security.InvalidAlgorithmParameterException;
 import java.security.KeyPairGenerator;

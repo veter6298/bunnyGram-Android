@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.translator.core
+package com.exteragram.messenger.translator.core
 
 data class ProviderLimits(
     val maxTextsPerRequest: Int,

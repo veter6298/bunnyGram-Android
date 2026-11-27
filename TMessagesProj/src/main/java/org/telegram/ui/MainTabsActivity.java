@@ -32,17 +32,17 @@ import androidx.core.graphics.Insets;
 import androidx.core.math.MathUtils;
 import androidx.core.view.WindowInsetsCompat;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.config.BottomNavigationBar;
-import app.bunnygram.messenger.feed.FeedController;
-import app.bunnygram.messenger.feed.ui.FeedActivity;
-import app.bunnygram.messenger.feed.ui.FeedChannelsActivity;
-import app.bunnygram.messenger.drawer.MainMenuItem;
-import app.bunnygram.messenger.utils.chats.ChatUtils;
-import app.bunnygram.messenger.drawer.MainMenuHelper;
-import app.bunnygram.messenger.utils.ui.AccountsUiHelper;
-import app.bunnygram.messenger.utils.ui.tabs.MainTabsUiHelper;
-import app.bunnygram.messenger.utils.ui.tabs.TabsVisibilityAnimator;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.config.BottomNavigationBar;
+import com.exteragram.messenger.feed.FeedController;
+import com.exteragram.messenger.feed.ui.FeedActivity;
+import com.exteragram.messenger.feed.ui.FeedChannelsActivity;
+import com.exteragram.messenger.drawer.MainMenuItem;
+import com.exteragram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.drawer.MainMenuHelper;
+import com.exteragram.messenger.utils.ui.AccountsUiHelper;
+import com.exteragram.messenger.utils.ui.tabs.MainTabsUiHelper;
+import com.exteragram.messenger.utils.ui.tabs.TabsVisibilityAnimator;
 
 import org.telegram.messenger.AccountInstance;
 import org.telegram.messenger.AndroidUtilities;

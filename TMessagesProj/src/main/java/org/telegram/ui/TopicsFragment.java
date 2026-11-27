@@ -52,11 +52,11 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import org.telegram.ui.recyclerview.LinearSmoothScrollerCustom;
 import androidx.recyclerview.widget.RecyclerView;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.config.BottomNavigationBar;
-import app.bunnygram.messenger.utils.ui.FabUiHelper;
-import app.bunnygram.messenger.utils.ui.tabs.HideOnScrollTracker;
-import app.bunnygram.messenger.utils.ui.tabs.MainTabsUiHelper;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.config.BottomNavigationBar;
+import com.exteragram.messenger.utils.ui.FabUiHelper;
+import com.exteragram.messenger.utils.ui.tabs.HideOnScrollTracker;
+import com.exteragram.messenger.utils.ui.tabs.MainTabsUiHelper;
 
 import org.telegram.messenger.AccountInstance;
 import org.telegram.messenger.AndroidUtilities;

@@ -10,7 +10,7 @@
  in ADDITIONAL_TERMS.md at the root of the repository.
 */
 
-package app.bunnygram.messenger.components
+package com.exteragram.messenger.components
 
 import android.content.Context
 import android.graphics.Canvas
@@ -25,11 +25,11 @@ import androidx.annotation.OptIn
 import androidx.core.content.ContextCompat
 import androidx.media3.common.MimeTypes
 import androidx.media3.common.util.UnstableApi
-import app.bunnygram.messenger.backup.PreferencesUtils
-import app.bunnygram.messenger.icons.IconManager
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.utils.chats.ChatUtils
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.backup.PreferencesUtils
+import com.exteragram.messenger.icons.IconManager
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.utils.chats.ChatUtils
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.Emoji
 import org.telegram.messenger.LocaleController.getString
 import org.telegram.messenger.MediaDataController

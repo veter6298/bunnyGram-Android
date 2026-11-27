@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.widget.LinearLayout
-import app.bunnygram.messenger.plugins.hooks.MenuItemRecord
+import com.exteragram.messenger.plugins.hooks.MenuItemRecord
 import org.telegram.ui.ActionBar.Theme
 import org.telegram.ui.Components.PopupSwipeBackLayout
 

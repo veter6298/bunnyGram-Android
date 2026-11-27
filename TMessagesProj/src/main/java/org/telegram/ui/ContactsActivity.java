@@ -50,9 +50,9 @@ import androidx.recyclerview.widget.DefaultItemAnimator;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import app.bunnygram.messenger.config.BottomNavigationBar;
-import app.bunnygram.messenger.utils.ui.tabs.HideOnScrollTracker;
-import app.bunnygram.messenger.utils.ui.tabs.MainTabsUiHelper;
+import com.exteragram.messenger.config.BottomNavigationBar;
+import com.exteragram.messenger.utils.ui.tabs.HideOnScrollTracker;
+import com.exteragram.messenger.utils.ui.tabs.MainTabsUiHelper;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ApplicationLoader;

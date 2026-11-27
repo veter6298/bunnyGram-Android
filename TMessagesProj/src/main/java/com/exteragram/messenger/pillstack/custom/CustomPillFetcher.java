@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.pillstack.custom;
+package com.exteragram.messenger.pillstack.custom;
 
 import android.location.Location;
 import android.net.Uri;
@@ -23,8 +23,8 @@ import android.util.SparseArray;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.pillstack.ui.pills.crypto.utils.PillStackCurrencies;
-import app.bunnygram.messenger.utils.network.ExteraHttpClient;
+import com.exteragram.messenger.pillstack.ui.pills.crypto.utils.PillStackCurrencies;
+import com.exteragram.messenger.utils.network.ExteraHttpClient;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonParser;
 

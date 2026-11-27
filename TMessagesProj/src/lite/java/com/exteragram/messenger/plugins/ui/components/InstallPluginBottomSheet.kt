@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import org.telegram.messenger.MessageObject
 import org.telegram.ui.ActionBar.BaseFragment

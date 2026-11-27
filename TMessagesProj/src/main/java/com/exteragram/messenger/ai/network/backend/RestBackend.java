@@ -12,18 +12,18 @@
 
 */
 
-package app.bunnygram.messenger.ai.network.backend;
+package com.exteragram.messenger.ai.network.backend;
 
-import static app.bunnygram.messenger.translator.TranslatorUtils.formatUserAgent;
+import static com.exteragram.messenger.translator.TranslatorUtils.formatUserAgent;
 
 import android.text.TextUtils;
 import android.util.Base64;
 
-import app.bunnygram.messenger.ai.data.Message;
-import app.bunnygram.messenger.ai.data.Role;
-import app.bunnygram.messenger.ai.data.Service;
-import app.bunnygram.messenger.ai.network.ProxyDns;
-import app.bunnygram.messenger.utils.network.ExteraHttpClient;
+import com.exteragram.messenger.ai.data.Message;
+import com.exteragram.messenger.ai.data.Role;
+import com.exteragram.messenger.ai.data.Service;
+import com.exteragram.messenger.ai.network.ProxyDns;
+import com.exteragram.messenger.utils.network.ExteraHttpClient;
 
 import org.json.JSONArray;
 import org.json.JSONObject;

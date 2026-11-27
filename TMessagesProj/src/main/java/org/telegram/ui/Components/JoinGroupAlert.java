@@ -47,7 +47,7 @@ import org.telegram.ui.ChatActivity;
 
 import androidx.core.widget.NestedScrollView;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 public class JoinGroupAlert extends BottomSheet {
 

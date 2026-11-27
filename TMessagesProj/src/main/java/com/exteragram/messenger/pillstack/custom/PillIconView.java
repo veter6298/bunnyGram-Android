@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.pillstack.custom;
+package com.exteragram.messenger.pillstack.custom;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -29,7 +29,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.content.ContextCompat;
 
-import app.bunnygram.messenger.utils.ui.GlyphBounds;
+import com.exteragram.messenger.utils.ui.GlyphBounds;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.Emoji;

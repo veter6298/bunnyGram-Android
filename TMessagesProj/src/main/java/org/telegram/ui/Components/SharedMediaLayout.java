@@ -76,13 +76,13 @@ import androidx.recyclerview.widget.ItemTouchHelper;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import app.bunnygram.messenger.ExteraFileHandler;
-import app.bunnygram.messenger.profilecolor.ProfileColorTheme;
-import app.bunnygram.messenger.utils.chats.ForwardContext;
-import app.bunnygram.messenger.utils.AppUtils;
-import app.bunnygram.messenger.utils.text.LocaleUtils;
-import app.bunnygram.messenger.utils.ui.ProfileUiHelper;
-import app.bunnygram.messenger.utils.ui.GlassUiHelper;
+import com.exteragram.messenger.ExteraFileHandler;
+import com.exteragram.messenger.profilecolor.ProfileColorTheme;
+import com.exteragram.messenger.utils.chats.ForwardContext;
+import com.exteragram.messenger.utils.AppUtils;
+import com.exteragram.messenger.utils.text.LocaleUtils;
+import com.exteragram.messenger.utils.ui.ProfileUiHelper;
+import com.exteragram.messenger.utils.ui.GlassUiHelper;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.AnimationNotificationsLocker;

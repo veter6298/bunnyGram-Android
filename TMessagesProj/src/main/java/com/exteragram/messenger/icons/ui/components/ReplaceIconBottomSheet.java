@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.icons.ui.components;
+package com.exteragram.messenger.icons.ui.components;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -48,10 +48,10 @@ import androidx.annotation.Nullable;
 import androidx.core.content.res.ResourcesCompat;
 
 import com.caverock.androidsvg.SVG;
-import app.bunnygram.messenger.icons.ExteraResources;
-import app.bunnygram.messenger.icons.IconManager;
-import app.bunnygram.messenger.icons.IconPack;
-import app.bunnygram.messenger.icons.IconPackStorage;
+import com.exteragram.messenger.icons.ExteraResources;
+import com.exteragram.messenger.icons.IconManager;
+import com.exteragram.messenger.icons.IconPack;
+import com.exteragram.messenger.icons.IconPackStorage;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ApplicationLoader;

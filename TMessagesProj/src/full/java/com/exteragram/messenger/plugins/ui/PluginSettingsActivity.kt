@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui
+package com.exteragram.messenger.plugins.ui
 
 import android.app.Dialog
 import android.content.Context
@@ -24,24 +24,24 @@ import android.view.View
 import android.widget.LinearLayout
 import android.widget.TextView
 import com.chaquo.python.PyObject
-import app.bunnygram.messenger.plugins.Plugin
-import app.bunnygram.messenger.plugins.PluginsConstants
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.PythonPluginsEngine
-import app.bunnygram.messenger.plugins.models.CustomSetting
-import app.bunnygram.messenger.plugins.models.DividerSetting
-import app.bunnygram.messenger.plugins.models.EditTextSetting
-import app.bunnygram.messenger.plugins.models.HeaderSetting
-import app.bunnygram.messenger.plugins.models.InputSetting
-import app.bunnygram.messenger.plugins.models.SelectorSetting
-import app.bunnygram.messenger.plugins.models.SettingItem
-import app.bunnygram.messenger.plugins.models.SwitchSetting
-import app.bunnygram.messenger.plugins.models.TextSetting
-import app.bunnygram.messenger.plugins.ui.components.PluginEditTextCell
-import app.bunnygram.messenger.plugins.ui.components.PluginTranslateButton
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.preferences.utils.SettingsRegistry
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.plugins.Plugin
+import com.exteragram.messenger.plugins.PluginsConstants
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.PythonPluginsEngine
+import com.exteragram.messenger.plugins.models.CustomSetting
+import com.exteragram.messenger.plugins.models.DividerSetting
+import com.exteragram.messenger.plugins.models.EditTextSetting
+import com.exteragram.messenger.plugins.models.HeaderSetting
+import com.exteragram.messenger.plugins.models.InputSetting
+import com.exteragram.messenger.plugins.models.SelectorSetting
+import com.exteragram.messenger.plugins.models.SettingItem
+import com.exteragram.messenger.plugins.models.SwitchSetting
+import com.exteragram.messenger.plugins.models.TextSetting
+import com.exteragram.messenger.plugins.ui.components.PluginEditTextCell
+import com.exteragram.messenger.plugins.ui.components.PluginTranslateButton
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.preferences.utils.SettingsRegistry
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.FileLog

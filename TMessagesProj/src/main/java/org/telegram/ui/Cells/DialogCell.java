@@ -149,10 +149,10 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.Stack;
 
-import app.bunnygram.messenger.AvatarCornerType;
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.badges.BadgesController;
-import app.bunnygram.messenger.utils.text.LocaleUtils;
+import com.exteragram.messenger.AvatarCornerType;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.badges.BadgesController;
+import com.exteragram.messenger.utils.text.LocaleUtils;
 
 import me.vkryl.android.animator.BoolAnimator;
 import java.util.HashSet;

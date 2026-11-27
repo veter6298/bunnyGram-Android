@@ -15,7 +15,7 @@ import androidx.annotation.NonNull;
 import androidx.core.math.MathUtils;
 import androidx.recyclerview.widget.RecyclerView;
 
-import app.bunnygram.messenger.utils.chats.GlassMenuHelper;
+import com.exteragram.messenger.utils.chats.GlassMenuHelper;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.LocaleController;

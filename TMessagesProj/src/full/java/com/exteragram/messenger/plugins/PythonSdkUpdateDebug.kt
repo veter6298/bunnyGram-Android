@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.plugins
+package com.exteragram.messenger.plugins
 
-import app.bunnygram.messenger.plugins.PythonPluginsEngine.Updater.Companion.PythonSdkUpdateInfo
-import app.bunnygram.messenger.plugins.ui.components.PythonSdkUpdateAlert
+import com.exteragram.messenger.plugins.PythonPluginsEngine.Updater.Companion.PythonSdkUpdateInfo
+import com.exteragram.messenger.plugins.ui.components.PythonSdkUpdateAlert
 import org.telegram.tgnet.TLRPC
 import org.telegram.ui.ActionBar.BaseFragment
 

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.security;
+package com.exteragram.messenger.security;
 
 import android.os.SystemClock;
 

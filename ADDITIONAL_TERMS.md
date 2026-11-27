@@ -6,7 +6,7 @@ exteraGram is licensed under the GNU General Public License, version 3 or any la
 ## Covered material
 
 These terms apply to the material written for exteraGram by its authors and contributors: the code
-under the `app.bunnygram.messenger` package, the `plugins-pysdk` directory, and the changes they
+under the `com.exteragram.messenger` package, the `plugins-pysdk` directory, and the changes they
 made to other files of this repository.
 
 They do not apply to the Telegram for Android sources this project is based on, nor to any other

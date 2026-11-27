@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.player;
+package com.exteragram.messenger.player;
 
-import static app.bunnygram.messenger.utils.ui.material.ColorTones.withTone;
+import static com.exteragram.messenger.utils.ui.material.ColorTones.withTone;
 
 import android.graphics.Color;
 import android.graphics.Paint;
@@ -23,9 +23,9 @@ import android.util.SparseIntArray;
 
 import androidx.core.graphics.ColorUtils;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.utils.ui.material.ColorTones;
-import app.bunnygram.messenger.utils.ui.MonetUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.utils.ui.material.ColorTones;
+import com.exteragram.messenger.utils.ui.MonetUtils;
 import com.google.android.material.color.ColorRoles;
 import com.google.android.material.color.MaterialColors;
 

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog.ui
+package com.exteragram.messenger.plugins.catalog.ui
 
 import android.annotation.SuppressLint
 import android.content.Context

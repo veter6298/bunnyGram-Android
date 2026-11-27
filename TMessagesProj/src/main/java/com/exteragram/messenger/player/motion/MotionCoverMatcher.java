@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.player.motion;
+package com.exteragram.messenger.player.motion;
 
-import app.bunnygram.messenger.player.TrackQuery;
+import com.exteragram.messenger.player.TrackQuery;
 
 import org.json.JSONArray;
 import org.json.JSONObject;

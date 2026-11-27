@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
-import app.bunnygram.messenger.plugins.PluginsConstants
-import app.bunnygram.messenger.utils.MarkdownUtils
+import com.exteragram.messenger.plugins.PluginsConstants
+import com.exteragram.messenger.utils.MarkdownUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.FileLog
 import org.telegram.messenger.LocaleController

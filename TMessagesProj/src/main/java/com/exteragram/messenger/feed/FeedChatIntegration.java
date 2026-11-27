@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.feed;
+package com.exteragram.messenger.feed;
 
 import androidx.collection.LongSparseArray;
 
-import app.bunnygram.messenger.feed.ads.FeedAdController;
-import app.bunnygram.messenger.feed.ads.FeedAdInjector;
+import com.exteragram.messenger.feed.ads.FeedAdController;
+import com.exteragram.messenger.feed.ads.FeedAdInjector;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.LocaleController;

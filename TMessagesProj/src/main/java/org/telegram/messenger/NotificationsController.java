@@ -66,11 +66,11 @@ import androidx.core.graphics.drawable.IconCompat;
 
 import com.google.common.collect.Lists;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.icons.IconManager;
-import app.bunnygram.messenger.notifications.AccountNotifications;
-import app.bunnygram.messenger.notifications.NotificationAvatars;
-import app.bunnygram.messenger.utils.AppUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.icons.IconManager;
+import com.exteragram.messenger.notifications.AccountNotifications;
+import com.exteragram.messenger.notifications.NotificationAvatars;
+import com.exteragram.messenger.utils.AppUtils;
 
 import org.telegram.messenger.support.LongSparseIntArray;
 import org.telegram.messenger.utils.tlutils.TLKeyboardHelper;

@@ -12,17 +12,17 @@
 
 */
 
-package app.bunnygram.messenger.translator
+package com.exteragram.messenger.translator
 
 import org.telegram.messenger.MessagesController
 import org.telegram.messenger.UserConfig
 
-import app.bunnygram.messenger.translationProvider
-import app.bunnygram.messenger.translator.core.BaseTranslator
-import app.bunnygram.messenger.translator.providers.GoogleTranslator
-import app.bunnygram.messenger.translator.providers.MicrosoftTranslator
-import app.bunnygram.messenger.translator.providers.TelegramTranslator
-import app.bunnygram.messenger.translator.providers.YandexTranslator
+import com.exteragram.messenger.translationProvider
+import com.exteragram.messenger.translator.core.BaseTranslator
+import com.exteragram.messenger.translator.providers.GoogleTranslator
+import com.exteragram.messenger.translator.providers.MicrosoftTranslator
+import com.exteragram.messenger.translator.providers.TelegramTranslator
+import com.exteragram.messenger.translator.providers.YandexTranslator
 
 object TranslationProviders {
 

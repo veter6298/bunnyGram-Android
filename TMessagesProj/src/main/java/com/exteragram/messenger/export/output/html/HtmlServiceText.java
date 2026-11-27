@@ -12,11 +12,11 @@
 
 */
 
-package app.bunnygram.messenger.export.output.html;
+package com.exteragram.messenger.export.output.html;
 
-import app.bunnygram.messenger.export.ExportFormat;
-import app.bunnygram.messenger.export.api.ExportData;
-import app.bunnygram.messenger.export.api.ExportParser;
+import com.exteragram.messenger.export.ExportFormat;
+import com.exteragram.messenger.export.api.ExportData;
+import com.exteragram.messenger.export.api.ExportParser;
 
 import org.telegram.messenger.LocaleController;
 import org.telegram.messenger.MessageObject;

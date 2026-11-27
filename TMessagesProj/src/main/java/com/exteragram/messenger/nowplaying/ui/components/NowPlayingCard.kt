@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.nowplaying.ui.components
+package com.exteragram.messenger.nowplaying.ui.components
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -31,11 +31,11 @@ import android.widget.LinearLayout
 import androidx.core.graphics.drawable.toDrawable
 import androidx.core.net.toUri
 import androidx.core.view.isVisible
-import app.bunnygram.messenger.badges.BadgesController
-import app.bunnygram.messenger.components.SupporterBottomSheet
-import app.bunnygram.messenger.getSectionRadiusDp
-import app.bunnygram.messenger.nowplaying.ServiceEmoji
-import app.bunnygram.messenger.utils.ui.UIUtil
+import com.exteragram.messenger.badges.BadgesController
+import com.exteragram.messenger.components.SupporterBottomSheet
+import com.exteragram.messenger.getSectionRadiusDp
+import com.exteragram.messenger.nowplaying.ServiceEmoji
+import com.exteragram.messenger.utils.ui.UIUtil
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.common.MediaItem

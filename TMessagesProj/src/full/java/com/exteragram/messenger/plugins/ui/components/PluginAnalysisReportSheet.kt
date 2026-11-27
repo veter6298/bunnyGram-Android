@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.view.Gravity
 import android.view.View
@@ -20,11 +20,11 @@ import android.widget.FrameLayout
 import android.widget.LinearLayout
 import androidx.recyclerview.widget.DefaultItemAnimator
 import androidx.recyclerview.widget.RecyclerView
-import app.bunnygram.messenger.plugins.analyzer.AnalysisCatalog
-import app.bunnygram.messenger.plugins.analyzer.AnalyzerDiff
-import app.bunnygram.messenger.plugins.analyzer.AnalyzerReport
-import app.bunnygram.messenger.sectionsSeparatedHeaders
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.plugins.analyzer.AnalysisCatalog
+import com.exteragram.messenger.plugins.analyzer.AnalyzerDiff
+import com.exteragram.messenger.plugins.analyzer.AnalyzerReport
+import com.exteragram.messenger.sectionsSeparatedHeaders
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.AndroidUtilities.dp
 import org.telegram.messenger.LocaleController

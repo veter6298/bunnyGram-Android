@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.player;
+package com.exteragram.messenger.player;
 
 import android.media.MediaExtractor;
 import android.media.MediaFormat;

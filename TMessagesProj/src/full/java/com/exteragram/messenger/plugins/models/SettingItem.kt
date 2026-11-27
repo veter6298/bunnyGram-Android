@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.plugins.models
+package com.exteragram.messenger.plugins.models
 
 import com.chaquo.python.PyObject
-import app.bunnygram.messenger.preferences.utils.SettingsRegistry
+import com.exteragram.messenger.preferences.utils.SettingsRegistry
 
 abstract class SettingItem protected constructor(
     var type: String,

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.player.lyrics;
+package com.exteragram.messenger.player.lyrics;
 
 import org.telegram.messenger.FileLog;
 

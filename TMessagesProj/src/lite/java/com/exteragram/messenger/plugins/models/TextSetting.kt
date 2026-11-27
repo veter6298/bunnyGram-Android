@@ -12,6 +12,6 @@
 
 */
 
-package app.bunnygram.messenger.plugins.models
+package com.exteragram.messenger.plugins.models
 
 class TextSetting : SettingItem()

@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.messageexport.render;
+package com.exteragram.messenger.messageexport.render;
 
 import android.content.Context;
 import android.view.View;
 
-import app.bunnygram.messenger.messageexport.model.MessageExportSession;
+import com.exteragram.messenger.messageexport.model.MessageExportSession;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.Utilities;

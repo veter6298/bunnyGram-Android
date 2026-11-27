@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins
+package com.exteragram.messenger.plugins
 
 import android.app.Activity
 import android.content.SharedPreferences
@@ -21,30 +21,30 @@ import android.text.TextUtils
 import androidx.core.content.edit
 import com.chaquo.python.PyObject
 import com.exteragram.hook.HookHandle
-import app.bunnygram.messenger.editor
-import app.bunnygram.messenger.pinnedPlugins
-import app.bunnygram.messenger.plugins.analyzer.AnalyzerUpdater
-import app.bunnygram.messenger.plugins.hooks.EventHookRecord
-import app.bunnygram.messenger.plugins.hooks.HookRecord
-import app.bunnygram.messenger.plugins.hooks.MenuItemRecord
-import app.bunnygram.messenger.plugins.hooks.PartialHookRecord
-import app.bunnygram.messenger.plugins.hooks.PluginsHooks
-import app.bunnygram.messenger.plugins.hooks.XposedHookRecord
-import app.bunnygram.messenger.plugins.models.SettingItem
-import app.bunnygram.messenger.plugins.pip.PipController
-import app.bunnygram.messenger.plugins.catalog.PluginRepositoryLinks
-import app.bunnygram.messenger.plugins.ui.PluginsActivity
-import app.bunnygram.messenger.plugins.ui.components.InstallPluginBottomSheet
-import app.bunnygram.messenger.plugins.ui.components.SafeModeBottomSheet
-import app.bunnygram.messenger.plugins.utils.MenuContextBuilder
-import app.bunnygram.messenger.plugins.utils.NativeCrashHandler
-import app.bunnygram.messenger.plugins.utils.PluginsWatchdog
-import app.bunnygram.messenger.pluginsDisableArtOpts
-import app.bunnygram.messenger.pluginsEngine
-import app.bunnygram.messenger.pluginsSafeMode
-import app.bunnygram.messenger.preferences as exteraPreferences
-import app.bunnygram.messenger.preferences.utils.SettingsRegistry
-import app.bunnygram.messenger.utils.chats.ChatUtils
+import com.exteragram.messenger.editor
+import com.exteragram.messenger.pinnedPlugins
+import com.exteragram.messenger.plugins.analyzer.AnalyzerUpdater
+import com.exteragram.messenger.plugins.hooks.EventHookRecord
+import com.exteragram.messenger.plugins.hooks.HookRecord
+import com.exteragram.messenger.plugins.hooks.MenuItemRecord
+import com.exteragram.messenger.plugins.hooks.PartialHookRecord
+import com.exteragram.messenger.plugins.hooks.PluginsHooks
+import com.exteragram.messenger.plugins.hooks.XposedHookRecord
+import com.exteragram.messenger.plugins.models.SettingItem
+import com.exteragram.messenger.plugins.pip.PipController
+import com.exteragram.messenger.plugins.catalog.PluginRepositoryLinks
+import com.exteragram.messenger.plugins.ui.PluginsActivity
+import com.exteragram.messenger.plugins.ui.components.InstallPluginBottomSheet
+import com.exteragram.messenger.plugins.ui.components.SafeModeBottomSheet
+import com.exteragram.messenger.plugins.utils.MenuContextBuilder
+import com.exteragram.messenger.plugins.utils.NativeCrashHandler
+import com.exteragram.messenger.plugins.utils.PluginsWatchdog
+import com.exteragram.messenger.pluginsDisableArtOpts
+import com.exteragram.messenger.pluginsEngine
+import com.exteragram.messenger.pluginsSafeMode
+import com.exteragram.messenger.preferences as exteraPreferences
+import com.exteragram.messenger.preferences.utils.SettingsRegistry
+import com.exteragram.messenger.utils.chats.ChatUtils
 import de.robv.android.xposed.XC_MethodHook
 import de.robv.android.xposed.XposedBridge
 import org.simplifiles.SimpliFiles

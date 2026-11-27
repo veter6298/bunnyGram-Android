@@ -26,7 +26,7 @@ import android.widget.HorizontalScrollView;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 
-import app.bunnygram.messenger.utils.text.LocaleUtils;
+import com.exteragram.messenger.utils.text.LocaleUtils;
 
 import org.telegram.messenger.AccountInstance;
 import org.telegram.messenger.AndroidUtilities;

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.analyzer
+package com.exteragram.messenger.plugins.analyzer
 
 import android.app.ActivityManager
 import android.content.ComponentCallbacks2
@@ -26,7 +26,7 @@ import android.os.Parcel
 import android.os.Process
 import android.os.RemoteException
 import android.os.SystemClock
-import app.bunnygram.messenger.plugins.updates.sha256Hex
+import com.exteragram.messenger.plugins.updates.sha256Hex
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.DispatchQueue

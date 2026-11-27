@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.export;
+package com.exteragram.messenger.export;
 
-import app.bunnygram.messenger.config.PrefEnum;
+import com.exteragram.messenger.config.PrefEnum;
 
 import org.telegram.tgnet.TLRPC;
 

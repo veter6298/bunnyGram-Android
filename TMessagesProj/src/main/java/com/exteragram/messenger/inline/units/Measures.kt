@@ -12,11 +12,11 @@
 
 */
 
-package app.bunnygram.messenger.inline.units
+package com.exteragram.messenger.inline.units
 
-import app.bunnygram.messenger.inline.math.MathFormat
-import app.bunnygram.messenger.inline.math.MathUnit
-import app.bunnygram.messenger.inline.math.UnitKind
+import com.exteragram.messenger.inline.math.MathFormat
+import com.exteragram.messenger.inline.math.MathUnit
+import com.exteragram.messenger.inline.math.UnitKind
 
 import java.util.Locale
 import kotlin.math.abs

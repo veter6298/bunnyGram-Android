@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.ai.network;
+package com.exteragram.messenger.ai.network;
 
 public interface GenerationCallback {
     default void onThinking() {

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.player.ui;
+package com.exteragram.messenger.player.ui;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 import static org.telegram.messenger.AndroidUtilities.dpf2;
@@ -46,10 +46,10 @@ import androidx.annotation.NonNull;
 import androidx.core.graphics.ColorUtils;
 import androidx.dynamicanimation.animation.SpringAnimation;
 
-import app.bunnygram.messenger.player.PlayerActions;
-import app.bunnygram.messenger.player.PlayerColors;
-import app.bunnygram.messenger.player.PlayerCovers;
-import app.bunnygram.messenger.utils.ui.material.Material3Tokens;
+import com.exteragram.messenger.player.PlayerActions;
+import com.exteragram.messenger.player.PlayerColors;
+import com.exteragram.messenger.player.PlayerCovers;
+import com.exteragram.messenger.utils.ui.material.Material3Tokens;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.DialogObject;

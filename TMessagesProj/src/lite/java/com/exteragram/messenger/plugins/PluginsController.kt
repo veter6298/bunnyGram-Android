@@ -12,16 +12,16 @@
 
 */
 
-package app.bunnygram.messenger.plugins
+package com.exteragram.messenger.plugins
 
 import android.app.Activity
 import android.content.SharedPreferences
 import android.graphics.drawable.Drawable
-import app.bunnygram.messenger.plugins.hooks.MenuItemRecord
-import app.bunnygram.messenger.plugins.hooks.PluginsHooks
-import app.bunnygram.messenger.plugins.models.SettingItem
-import app.bunnygram.messenger.plugins.ui.components.InstallPluginBottomSheet
-import app.bunnygram.messenger.plugins.utils.MenuContextBuilder
+import com.exteragram.messenger.plugins.hooks.MenuItemRecord
+import com.exteragram.messenger.plugins.hooks.PluginsHooks
+import com.exteragram.messenger.plugins.models.SettingItem
+import com.exteragram.messenger.plugins.ui.components.InstallPluginBottomSheet
+import com.exteragram.messenger.plugins.utils.MenuContextBuilder
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.MessageObject

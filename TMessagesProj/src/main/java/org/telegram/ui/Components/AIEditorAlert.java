@@ -95,9 +95,9 @@ import org.telegram.ui.Stars.StarsController;
 import org.telegram.ui.Stories.recorder.ButtonWithCounterView;
 import org.telegram.ui.Stories.recorder.HintView2;
 
-import app.bunnygram.messenger.ai.AiController;
-import app.bunnygram.messenger.ai.TelegramAiReplacement;
-import app.bunnygram.messenger.translator.TranslatorUtils;
+import com.exteragram.messenger.ai.AiController;
+import com.exteragram.messenger.ai.TelegramAiReplacement;
+import com.exteragram.messenger.translator.TranslatorUtils;
 
 import java.util.ArrayList;
 import java.util.HashSet;

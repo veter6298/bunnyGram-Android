@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.animation.Animator
 import android.animation.AnimatorListenerAdapter
@@ -40,23 +40,23 @@ import androidx.core.content.ContextCompat
 import androidx.core.graphics.ColorUtils
 import androidx.recyclerview.widget.DefaultItemAnimator
 import androidx.recyclerview.widget.RecyclerView
-import app.bunnygram.messenger.badges.BadgesController
-import app.bunnygram.messenger.components.CheckBoxRow
-import app.bunnygram.messenger.editor
-import app.bunnygram.messenger.getSectionRadiusDp
-import app.bunnygram.messenger.plugins.Plugin
-import app.bunnygram.messenger.plugins.PluginsConstants
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.analyzer.AnalyzerReport
-import app.bunnygram.messenger.plugins.analyzer.PluginAnalyzer
-import app.bunnygram.messenger.plugins.pip.PipController
-import app.bunnygram.messenger.pluginsSafeMode
-import app.bunnygram.messenger.pluginsStaticAnalysis
-import app.bunnygram.messenger.pluginsUnknownSources
-import app.bunnygram.messenger.preferences
-import app.bunnygram.messenger.translator.TranslatorUtils
-import app.bunnygram.messenger.utils.chats.ChatUtils
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.badges.BadgesController
+import com.exteragram.messenger.components.CheckBoxRow
+import com.exteragram.messenger.editor
+import com.exteragram.messenger.getSectionRadiusDp
+import com.exteragram.messenger.plugins.Plugin
+import com.exteragram.messenger.plugins.PluginsConstants
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.analyzer.AnalyzerReport
+import com.exteragram.messenger.plugins.analyzer.PluginAnalyzer
+import com.exteragram.messenger.plugins.pip.PipController
+import com.exteragram.messenger.pluginsSafeMode
+import com.exteragram.messenger.pluginsStaticAnalysis
+import com.exteragram.messenger.pluginsUnknownSources
+import com.exteragram.messenger.preferences
+import com.exteragram.messenger.translator.TranslatorUtils
+import com.exteragram.messenger.utils.chats.ChatUtils
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.AndroidUtilities.dp
 import org.telegram.messenger.AndroidUtilities.dpf2

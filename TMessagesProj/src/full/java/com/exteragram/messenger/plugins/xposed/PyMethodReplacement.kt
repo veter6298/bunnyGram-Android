@@ -12,13 +12,13 @@
 
 */
 
-package app.bunnygram.messenger.plugins.xposed
+package com.exteragram.messenger.plugins.xposed
 
 import com.chaquo.python.PyException
 import com.chaquo.python.PyObject
-import app.bunnygram.messenger.plugins.PluginsConstants
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.utils.PyObjectUtils
+import com.exteragram.messenger.plugins.PluginsConstants
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.utils.PyObjectUtils
 import de.robv.android.xposed.XC_MethodReplacement
 import de.robv.android.xposed.XposedBridge
 import org.telegram.messenger.FileLog

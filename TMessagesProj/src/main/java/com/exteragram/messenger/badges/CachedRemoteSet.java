@@ -12,11 +12,11 @@
 
 */
 
-package app.bunnygram.messenger.badges;
+package com.exteragram.messenger.badges;
 
 import android.content.SharedPreferences;
 
-import app.bunnygram.messenger.utils.network.RemoteUtils;
+import com.exteragram.messenger.utils.network.RemoteUtils;
 
 import org.telegram.messenger.FileLog;
 

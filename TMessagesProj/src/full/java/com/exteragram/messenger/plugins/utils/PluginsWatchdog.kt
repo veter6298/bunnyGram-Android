@@ -12,15 +12,15 @@
 
 */
 
-package app.bunnygram.messenger.plugins.utils
+package com.exteragram.messenger.plugins.utils
 
 import android.app.Activity
 import android.content.Intent
 import android.content.pm.PackageManager
 import androidx.core.content.edit
-import app.bunnygram.messenger.plugins.Plugin
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.pip.PipController
+import com.exteragram.messenger.plugins.Plugin
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.pip.PipController
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.FileLog
 import org.telegram.messenger.LocaleController

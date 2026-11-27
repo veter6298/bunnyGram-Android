@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.debug
+package com.exteragram.messenger.debug
 
 import android.app.Activity
 import android.os.Build
@@ -23,7 +23,7 @@ import android.os.Process
 import android.os.SystemClock
 import android.util.SparseArray
 import androidx.core.util.size
-import app.bunnygram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.PluginsController
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.BuildVars
 import org.telegram.messenger.DispatchQueue

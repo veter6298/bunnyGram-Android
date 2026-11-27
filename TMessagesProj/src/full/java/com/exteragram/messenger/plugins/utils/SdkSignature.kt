@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.plugins.utils
+package com.exteragram.messenger.plugins.utils
 
-import app.bunnygram.messenger.plugins.updates.SignedArtifact
-import app.bunnygram.messenger.plugins.updates.sha256Hex
+import com.exteragram.messenger.plugins.updates.SignedArtifact
+import com.exteragram.messenger.plugins.updates.sha256Hex
 import org.telegram.messenger.FileLog
 import java.io.File
 

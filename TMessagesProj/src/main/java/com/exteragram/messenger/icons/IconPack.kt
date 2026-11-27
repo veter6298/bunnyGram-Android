@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.icons
+package com.exteragram.messenger.icons
 
 import android.content.Context
 import android.util.SparseIntArray

@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.feed.ads;
+package com.exteragram.messenger.feed.ads;
 
-import app.bunnygram.messenger.feed.FeedChatIntegration;
-import app.bunnygram.messenger.feed.FeedMessageUtils;
+import com.exteragram.messenger.feed.FeedChatIntegration;
+import com.exteragram.messenger.feed.FeedMessageUtils;
 
 import org.telegram.messenger.MessageObject;
 

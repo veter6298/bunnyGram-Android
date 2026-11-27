@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.camera;
+package com.exteragram.messenger.camera;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -26,12 +26,12 @@ import android.view.ViewGroup;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.CameraType;
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.VideoMessagesCamera;
-import app.bunnygram.messenger.debug.DebugConfig;
-import app.bunnygram.messenger.debug.DebugOverlayView;
-import app.bunnygram.messenger.utils.system.SystemUtils;
+import com.exteragram.messenger.CameraType;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.VideoMessagesCamera;
+import com.exteragram.messenger.debug.DebugConfig;
+import com.exteragram.messenger.debug.DebugOverlayView;
+import com.exteragram.messenger.utils.system.SystemUtils;
 
 import org.telegram.messenger.ApplicationLoader;
 import org.telegram.messenger.Utilities;

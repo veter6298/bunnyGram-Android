@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.speech.utils;
+package com.exteragram.messenger.speech.utils;
 
-import app.bunnygram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.utils.chats.ChatUtils;
 
 import org.telegram.messenger.AccountInstance;
 import org.telegram.messenger.AndroidUtilities;

@@ -13,7 +13,7 @@ tasks.register("generateAppIcons", GenerateAppIconsTask) {
     registryFile.set(file("$projectDir/src/main/java/com/exteragram/messenger/appicons/GeneratedAppIcons.java"))
 
     componentPackage.set(APP_PACKAGE.toString())
-    registryPackage.set("app.bunnygram.messenger.appicons")
+    registryPackage.set("com.exteragram.messenger.appicons")
     resourcePackage.set("org.telegram.messenger")
 
     def overrides = [:]

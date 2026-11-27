@@ -13,10 +13,10 @@
 */
 
 @file:JvmName("DebugConfig")
-package app.bunnygram.messenger.debug
+package com.exteragram.messenger.debug
 
-import app.bunnygram.messenger.config.BooleanPref
-import app.bunnygram.messenger.config.IntegerPref
+import com.exteragram.messenger.config.BooleanPref
+import com.exteragram.messenger.config.IntegerPref
 
 var debugCameraMetrics by BooleanPref(false)
 var forceCompactSavedMusic by BooleanPref(false)

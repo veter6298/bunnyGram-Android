@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.hooks
+package com.exteragram.messenger.plugins.hooks
 
 import org.telegram.messenger.SendMessagesHelper
 import org.telegram.tgnet.TLObject

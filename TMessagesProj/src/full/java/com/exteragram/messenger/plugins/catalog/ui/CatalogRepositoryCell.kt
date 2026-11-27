@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog.ui
+package com.exteragram.messenger.plugins.catalog.ui
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -20,9 +20,9 @@ import android.graphics.Canvas
 import android.view.Gravity
 import android.view.View
 import android.widget.FrameLayout
-import app.bunnygram.messenger.badges.BadgesController
-import app.bunnygram.messenger.getAvatarCorners
-import app.bunnygram.messenger.plugins.catalog.db.PluginRepositoryEntity
+import com.exteragram.messenger.badges.BadgesController
+import com.exteragram.messenger.getAvatarCorners
+import com.exteragram.messenger.plugins.catalog.db.PluginRepositoryEntity
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.AndroidUtilities.dp
 import org.telegram.messenger.Emoji

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.messageexport.ui;
+package com.exteragram.messenger.messageexport.ui;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 import static org.telegram.messenger.LocaleController.formatString;
@@ -41,14 +41,14 @@ import androidx.annotation.NonNull;
 import androidx.collection.LongSparseArray;
 import androidx.core.graphics.ColorUtils;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.messageexport.appearance.MessageExportAppearance;
-import app.bunnygram.messenger.messageexport.model.MessageExportChatContext;
-import app.bunnygram.messenger.messageexport.model.MessageExportDocument;
-import app.bunnygram.messenger.messageexport.model.MessageExportSession;
-import app.bunnygram.messenger.messageexport.render.MessageExportListView;
-import app.bunnygram.messenger.messageexport.render.MessageExportWatermark;
-import app.bunnygram.messenger.messageexport.render.MessageExporter;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.messageexport.appearance.MessageExportAppearance;
+import com.exteragram.messenger.messageexport.model.MessageExportChatContext;
+import com.exteragram.messenger.messageexport.model.MessageExportDocument;
+import com.exteragram.messenger.messageexport.model.MessageExportSession;
+import com.exteragram.messenger.messageexport.render.MessageExportListView;
+import com.exteragram.messenger.messageexport.render.MessageExportWatermark;
+import com.exteragram.messenger.messageexport.render.MessageExporter;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.FileLog;

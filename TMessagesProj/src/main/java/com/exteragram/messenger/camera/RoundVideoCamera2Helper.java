@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.camera;
+package com.exteragram.messenger.camera;
 
 import android.content.Context;
 import android.graphics.Rect;
@@ -27,7 +27,7 @@ import android.util.Size;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 import org.telegram.messenger.FileLog;
 

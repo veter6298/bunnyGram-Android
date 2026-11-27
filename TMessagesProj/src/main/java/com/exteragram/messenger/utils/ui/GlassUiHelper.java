@@ -12,15 +12,15 @@
 
 */
 
-package app.bunnygram.messenger.utils.ui;
+package com.exteragram.messenger.utils.ui;
 
 import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.graphics.Path;
 import android.graphics.RectF;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.GlassOutlineStyle;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.GlassOutlineStyle;
 
 import org.telegram.ui.ActionBar.Theme;
 

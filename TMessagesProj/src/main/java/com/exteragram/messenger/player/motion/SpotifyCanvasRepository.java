@@ -12,14 +12,14 @@
 
 */
 
-package app.bunnygram.messenger.player.motion;
+package com.exteragram.messenger.player.motion;
 
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.text.TextUtils;
 
-import app.bunnygram.messenger.player.TrackQuery;
-import app.bunnygram.messenger.utils.text.SealedString;
+import com.exteragram.messenger.player.TrackQuery;
+import com.exteragram.messenger.utils.text.SealedString;
 
 import org.json.JSONArray;
 import org.json.JSONObject;

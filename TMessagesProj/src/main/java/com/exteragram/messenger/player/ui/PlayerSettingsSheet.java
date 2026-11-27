@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.player.ui;
+package com.exteragram.messenger.player.ui;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 import static org.telegram.messenger.LocaleController.getString;
@@ -32,12 +32,12 @@ import androidx.recyclerview.widget.DefaultItemAnimator;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.player.lyrics.LyricsProvider;
-import app.bunnygram.messenger.player.motion.CanvasRepository;
-import app.bunnygram.messenger.player.motion.SpotifyAuth;
-import app.bunnygram.messenger.player.motion.SpotifyCanvasRepository;
-import app.bunnygram.messenger.player.motion.YandexCanvasRepository;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.player.lyrics.LyricsProvider;
+import com.exteragram.messenger.player.motion.CanvasRepository;
+import com.exteragram.messenger.player.motion.SpotifyAuth;
+import com.exteragram.messenger.player.motion.SpotifyCanvasRepository;
+import com.exteragram.messenger.player.motion.YandexCanvasRepository;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.BotWebViewVibrationEffect;

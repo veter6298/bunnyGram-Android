@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.ai;
+package com.exteragram.messenger.ai;
 
 import static org.telegram.messenger.LocaleController.getString;
 
@@ -26,12 +26,12 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.ai.data.Role;
-import app.bunnygram.messenger.ai.data.Service;
-import app.bunnygram.messenger.ai.data.Suggestions;
-import app.bunnygram.messenger.ai.network.backend.OnDeviceAvailability;
-import app.bunnygram.messenger.ai.network.backend.OnDeviceBackend;
-import app.bunnygram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.ai.data.Role;
+import com.exteragram.messenger.ai.data.Service;
+import com.exteragram.messenger.ai.data.Suggestions;
+import com.exteragram.messenger.ai.network.backend.OnDeviceAvailability;
+import com.exteragram.messenger.ai.network.backend.OnDeviceBackend;
+import com.exteragram.messenger.utils.chats.ChatUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.MessageObject;

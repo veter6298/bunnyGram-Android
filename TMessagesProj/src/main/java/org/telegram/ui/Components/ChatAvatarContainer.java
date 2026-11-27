@@ -72,8 +72,8 @@ import java.util.concurrent.atomic.AtomicReference;
 import me.vkryl.android.animator.BoolAnimator;
 import me.vkryl.android.animator.FactorAnimator;
 
-import app.bunnygram.messenger.api.dto.BadgeDTO;
-import app.bunnygram.messenger.utils.ui.ChatHeaderUiHelper;
+import com.exteragram.messenger.api.dto.BadgeDTO;
+import com.exteragram.messenger.utils.ui.ChatHeaderUiHelper;
 
 public class ChatAvatarContainer extends FrameLayout implements FactorAnimator.Target, NotificationCenter.NotificationCenterDelegate, Theme.Colorable {
 

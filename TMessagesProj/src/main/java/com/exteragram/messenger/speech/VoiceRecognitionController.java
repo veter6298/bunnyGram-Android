@@ -12,17 +12,17 @@
 
 */
 
-package app.bunnygram.messenger.speech;
+package com.exteragram.messenger.speech;
 
 import android.text.TextUtils;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.ai.AiController;
-import app.bunnygram.messenger.ai.data.Role;
-import app.bunnygram.messenger.ai.network.Client;
-import app.bunnygram.messenger.ai.network.GenerationCallback;
-import app.bunnygram.messenger.speech.recognizers.VoskRecognizer;
-import app.bunnygram.messenger.translator.TranslatorUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.ai.AiController;
+import com.exteragram.messenger.ai.data.Role;
+import com.exteragram.messenger.ai.network.Client;
+import com.exteragram.messenger.ai.network.GenerationCallback;
+import com.exteragram.messenger.speech.recognizers.VoskRecognizer;
+import com.exteragram.messenger.translator.TranslatorUtils;
 
 import org.telegram.messenger.FileLog;
 import org.telegram.messenger.Utilities;

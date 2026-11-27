@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.adblock.backend;
+package com.exteragram.messenger.adblock.backend;
 
 import android.content.SharedPreferences;
 import android.util.Base64;
@@ -20,8 +20,8 @@ import android.util.Base64;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.backup.PreferencesUtils;
-import app.bunnygram.messenger.utils.network.ExteraHttpClient;
+import com.exteragram.messenger.backup.PreferencesUtils;
+import com.exteragram.messenger.utils.network.ExteraHttpClient;
 
 import org.json.JSONArray;
 import org.json.JSONException;

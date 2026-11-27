@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.feed.ui;
+package com.exteragram.messenger.feed.ui;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -28,10 +28,10 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.config.BottomNavigationBar;
-import app.bunnygram.messenger.feed.FeedController;
-import app.bunnygram.messenger.feed.FeedConfig;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.config.BottomNavigationBar;
+import com.exteragram.messenger.feed.FeedController;
+import com.exteragram.messenger.feed.FeedConfig;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -39,7 +39,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import app.bunnygram.messenger.utils.ui.tabs.MainTabsUiHelper;
+import com.exteragram.messenger.utils.ui.tabs.MainTabsUiHelper;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.LocaleController;

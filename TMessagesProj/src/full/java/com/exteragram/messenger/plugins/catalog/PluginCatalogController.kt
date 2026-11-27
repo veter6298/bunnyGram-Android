@@ -12,18 +12,18 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog
+package com.exteragram.messenger.plugins.catalog
 
 import android.content.Context
 import android.content.SharedPreferences
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.PythonPluginsEngine
-import app.bunnygram.messenger.plugins.catalog.db.CatalogEntryEntity
-import app.bunnygram.messenger.plugins.catalog.db.PluginCatalogDao
-import app.bunnygram.messenger.plugins.catalog.db.PluginCatalogDatabase
-import app.bunnygram.messenger.plugins.catalog.db.PluginMetadataEntity
-import app.bunnygram.messenger.plugins.catalog.db.PluginRepositoryEntity
-import app.bunnygram.messenger.pluginsEngine
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.PythonPluginsEngine
+import com.exteragram.messenger.plugins.catalog.db.CatalogEntryEntity
+import com.exteragram.messenger.plugins.catalog.db.PluginCatalogDao
+import com.exteragram.messenger.plugins.catalog.db.PluginCatalogDatabase
+import com.exteragram.messenger.plugins.catalog.db.PluginMetadataEntity
+import com.exteragram.messenger.plugins.catalog.db.PluginRepositoryEntity
+import com.exteragram.messenger.pluginsEngine
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.ChatObject

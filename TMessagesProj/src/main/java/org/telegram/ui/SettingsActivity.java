@@ -63,14 +63,14 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.recyclerview.widget.RecyclerView;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.GlassOutlineStyle;
-import app.bunnygram.messenger.config.BottomNavigationBar;
-import app.bunnygram.messenger.debug.DebugActivity;
-import app.bunnygram.messenger.preferences.MainPreferencesActivity;
-import app.bunnygram.messenger.utils.AppUtils;
-import app.bunnygram.messenger.utils.ui.tabs.HideOnScrollTracker;
-import app.bunnygram.messenger.utils.ui.tabs.MainTabsUiHelper;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.GlassOutlineStyle;
+import com.exteragram.messenger.config.BottomNavigationBar;
+import com.exteragram.messenger.debug.DebugActivity;
+import com.exteragram.messenger.preferences.MainPreferencesActivity;
+import com.exteragram.messenger.utils.AppUtils;
+import com.exteragram.messenger.utils.ui.tabs.HideOnScrollTracker;
+import com.exteragram.messenger.utils.ui.tabs.MainTabsUiHelper;
 
 import org.telegram.PhoneFormat.PhoneFormat;
 import org.telegram.messenger.AndroidUtilities;

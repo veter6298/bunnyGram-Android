@@ -43,11 +43,11 @@ import androidx.recyclerview.widget.DefaultItemAnimator;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.ai.AiController;
-import app.bunnygram.messenger.ai.TelegramAiReplacement;
-import app.bunnygram.messenger.translator.TranslationProviders;
-import app.bunnygram.messenger.translator.TranslatorUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.ai.AiController;
+import com.exteragram.messenger.ai.TelegramAiReplacement;
+import com.exteragram.messenger.translator.TranslationProviders;
+import com.exteragram.messenger.translator.TranslatorUtils;
 
 import com.google.common.base.Charsets;
 //import com.google.mlkit.common.model.RemoteModelManager;

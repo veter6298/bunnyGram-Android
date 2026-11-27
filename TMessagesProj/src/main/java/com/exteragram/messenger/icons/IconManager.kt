@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.icons
+package com.exteragram.messenger.icons
 
 import android.app.Activity
 import android.content.Context
@@ -34,12 +34,12 @@ import androidx.core.content.res.ResourcesCompat
 import androidx.core.graphics.drawable.IconCompat
 import androidx.core.graphics.drawable.toDrawable
 import androidx.core.graphics.scale
-import app.bunnygram.messenger.export.output.ExportFiles
-import app.bunnygram.messenger.icons.ui.components.InstallIconPackBottomSheet
-import app.bunnygram.messenger.icons.ui.components.ReplaceIconBottomSheet
-import app.bunnygram.messenger.icons.ui.picker.IconPickerController
-import app.bunnygram.messenger.utils.backgroundScope
-import app.bunnygram.messenger.utils.chats.ChatUtils
+import com.exteragram.messenger.export.output.ExportFiles
+import com.exteragram.messenger.icons.ui.components.InstallIconPackBottomSheet
+import com.exteragram.messenger.icons.ui.components.ReplaceIconBottomSheet
+import com.exteragram.messenger.icons.ui.picker.IconPickerController
+import com.exteragram.messenger.utils.backgroundScope
+import com.exteragram.messenger.utils.chats.ChatUtils
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.isActive
@@ -67,10 +67,10 @@ import java.util.concurrent.CopyOnWriteArrayList
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 import kotlin.math.max
-import app.bunnygram.messenger.IconPackType
-import app.bunnygram.messenger.editingIconPackId
-import app.bunnygram.messenger.iconPack
-import app.bunnygram.messenger.loadConfig
+import com.exteragram.messenger.IconPackType
+import com.exteragram.messenger.editingIconPackId
+import com.exteragram.messenger.iconPack
+import com.exteragram.messenger.loadConfig
 import androidx.core.util.size
 import androidx.core.util.isEmpty
 

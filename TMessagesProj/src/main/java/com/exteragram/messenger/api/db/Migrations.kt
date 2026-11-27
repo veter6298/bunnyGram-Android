@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.api.db
+package com.exteragram.messenger.api.db
 
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase

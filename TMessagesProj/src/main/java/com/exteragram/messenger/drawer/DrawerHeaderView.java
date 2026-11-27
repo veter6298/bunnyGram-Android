@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.drawer;
+package com.exteragram.messenger.drawer;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -27,9 +27,9 @@ import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.api.dto.BadgeDTO;
-import app.bunnygram.messenger.badges.BadgesController;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.api.dto.BadgeDTO;
+import com.exteragram.messenger.badges.BadgesController;
 
 import org.telegram.PhoneFormat.PhoneFormat;
 import org.telegram.messenger.AndroidUtilities;

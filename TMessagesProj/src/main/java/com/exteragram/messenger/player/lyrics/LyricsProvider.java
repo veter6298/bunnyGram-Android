@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.player.lyrics;
+package com.exteragram.messenger.player.lyrics;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 import java.util.ArrayList;
 import java.util.Set;

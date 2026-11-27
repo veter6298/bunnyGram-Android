@@ -44,9 +44,9 @@ import org.telegram.ui.ActionBar.Theme;
 import org.telegram.ui.Cells.GroupCreateUserCell;
 
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.utils.folders.FolderRoles;
-import app.bunnygram.messenger.utils.folders.FolderUiHelper;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.utils.folders.FolderRoles;
+import com.exteragram.messenger.utils.folders.FolderUiHelper;
 
 public class GroupCreateSpan extends View implements Theme.Colorable {
 

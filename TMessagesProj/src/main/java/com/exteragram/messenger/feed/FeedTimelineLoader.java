@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.feed;
+package com.exteragram.messenger.feed;
 
 import android.text.TextUtils;
 

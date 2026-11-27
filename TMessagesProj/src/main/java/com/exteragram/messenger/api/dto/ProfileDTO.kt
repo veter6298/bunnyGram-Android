@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.api.dto
+package com.exteragram.messenger.api.dto
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
-import app.bunnygram.messenger.api.model.ProfileStatus
-import app.bunnygram.messenger.api.model.ProfileType
+import com.exteragram.messenger.api.model.ProfileStatus
+import com.exteragram.messenger.api.model.ProfileType
 
 @Entity
 data class ProfileDTO(

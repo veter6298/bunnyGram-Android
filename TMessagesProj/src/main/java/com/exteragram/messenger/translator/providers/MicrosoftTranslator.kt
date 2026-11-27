@@ -12,13 +12,13 @@
 
 */
 
-package app.bunnygram.messenger.translator.providers
+package com.exteragram.messenger.translator.providers
 
-import app.bunnygram.messenger.translator.core.HttpTranslator
-import app.bunnygram.messenger.translator.core.ProviderLimits
-import app.bunnygram.messenger.translator.core.ProviderResponse
-import app.bunnygram.messenger.translator.core.TranslationError
-import app.bunnygram.messenger.utils.text.SealedString
+import com.exteragram.messenger.translator.core.HttpTranslator
+import com.exteragram.messenger.translator.core.ProviderLimits
+import com.exteragram.messenger.translator.core.ProviderResponse
+import com.exteragram.messenger.translator.core.TranslationError
+import com.exteragram.messenger.utils.text.SealedString
 
 import android.util.Base64
 

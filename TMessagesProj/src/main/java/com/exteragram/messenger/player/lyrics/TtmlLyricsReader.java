@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.player.lyrics;
+package com.exteragram.messenger.player.lyrics;
 
 import android.text.TextUtils;
 import android.util.Xml;

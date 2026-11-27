@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui
+package com.exteragram.messenger.plugins.ui
 
 import android.content.Context
 import android.view.View

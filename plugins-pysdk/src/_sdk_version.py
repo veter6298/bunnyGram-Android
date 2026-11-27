@@ -116,7 +116,7 @@ def _reset_state():
     SafeModeImporter.E = False
 
 def check_safemode():
-    from app.bunnygram.messenger import ExteraConfig
+    from com.exteragram.messenger import ExteraConfig
     from org.telegram.messenger import BuildVars
 
     if BuildVars.BUILD_VERSION < 65819:
@@ -136,13 +136,13 @@ def setup_hooks():
     unhooks = []
 
     try:
-        from app.bunnygram.messenger.plugins import PluginsController
+        from com.exteragram.messenger.plugins import PluginsController
         from java.lang import String
         from de.robv.android.xposed import XposedBridge
-        from app.bunnygram.messenger.plugins.xposed import PyMethodHook
+        from com.exteragram.messenger.plugins.xposed import PyMethodHook
 
         if BuildVars.BUILD_VERSION < 66999:
-            from app.bunnygram.messenger.plugins import PythonPluginsEngine
+            from com.exteragram.messenger.plugins import PythonPluginsEngine
             from com.chaquo.python import PyObject
             from extera_utils.classes import Base, java_subclass, jmvelmethod
             from java.lang import Object
@@ -208,7 +208,7 @@ def __start__():
         return True
     except:
         import traceback
-        from app.bunnygram.messenger.utils import AppUtils
+        from com.exteragram.messenger.utils import AppUtils
 
         AppUtils.log("[Plugins-PySdk] Failed to initialize sdk: " + traceback.format_exc())
         return False

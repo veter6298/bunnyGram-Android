@@ -10,7 +10,7 @@ package org.telegram.messenger;
 
 import android.os.Build;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 public class BuildVars {
 

@@ -12,14 +12,14 @@
 
 */
 
-package app.bunnygram.messenger.inline
+package com.exteragram.messenger.inline
 
 import android.os.SystemClock
 
-import app.bunnygram.messenger.inline.rates.Currencies
-import app.bunnygram.messenger.inline.rates.CurrencyRates
-import app.bunnygram.messenger.inlineTargetCurrency
-import app.bunnygram.messenger.utils.network.ExchangeRates
+import com.exteragram.messenger.inline.rates.Currencies
+import com.exteragram.messenger.inline.rates.CurrencyRates
+import com.exteragram.messenger.inlineTargetCurrency
+import com.exteragram.messenger.utils.network.ExchangeRates
 
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.MessagesController

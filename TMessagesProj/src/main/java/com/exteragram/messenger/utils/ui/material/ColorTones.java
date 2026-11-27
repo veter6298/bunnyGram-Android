@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.utils.ui.material;
+package com.exteragram.messenger.utils.ui.material;
 
 import androidx.core.graphics.ColorUtils;
 

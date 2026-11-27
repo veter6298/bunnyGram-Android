@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.player.ui;
+package com.exteragram.messenger.player.ui;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 import static org.telegram.messenger.AndroidUtilities.dpf2;
@@ -43,9 +43,9 @@ import androidx.dynamicanimation.animation.FloatValueHolder;
 import androidx.dynamicanimation.animation.SpringAnimation;
 import androidx.dynamicanimation.animation.SpringForce;
 
-import app.bunnygram.messenger.icons.IconManager;
-import app.bunnygram.messenger.player.PlayerCovers;
-import app.bunnygram.messenger.utils.ui.material.Material3Tokens;
+import com.exteragram.messenger.icons.IconManager;
+import com.exteragram.messenger.player.PlayerCovers;
+import com.exteragram.messenger.utils.ui.material.Material3Tokens;
 
 import org.telegram.messenger.ImageLocation;
 import org.telegram.messenger.ImageReceiver;

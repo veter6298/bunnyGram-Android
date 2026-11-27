@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.messageexport.appearance;
+package com.exteragram.messenger.messageexport.appearance;
 
 import android.graphics.Bitmap;
 import android.graphics.BitmapShader;

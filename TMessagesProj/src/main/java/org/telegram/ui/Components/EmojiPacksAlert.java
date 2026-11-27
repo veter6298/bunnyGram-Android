@@ -45,12 +45,12 @@ import androidx.core.math.MathUtils;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import app.bunnygram.messenger.api.dto.BadgeDTO;
-import app.bunnygram.messenger.badges.BadgesController;
-import app.bunnygram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.api.dto.BadgeDTO;
+import com.exteragram.messenger.badges.BadgesController;
+import com.exteragram.messenger.utils.chats.ChatUtils;
 
-import app.bunnygram.messenger.utils.text.LocaleUtils;
-import app.bunnygram.messenger.utils.system.VibratorUtils;
+import com.exteragram.messenger.utils.text.LocaleUtils;
+import com.exteragram.messenger.utils.system.VibratorUtils;
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.DocumentObject;
 import org.telegram.messenger.FileLoader;

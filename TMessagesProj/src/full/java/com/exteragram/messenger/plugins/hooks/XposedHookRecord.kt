@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.hooks
+package com.exteragram.messenger.plugins.hooks
 
 import de.robv.android.xposed.XC_MethodHook
 import org.telegram.messenger.FileLog

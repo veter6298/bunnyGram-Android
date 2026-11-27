@@ -12,19 +12,19 @@
 
 */
 
-package app.bunnygram.messenger.nowplaying
+package com.exteragram.messenger.nowplaying
 
 import androidx.collection.LruCache
-import app.bunnygram.messenger.api.db.DatabaseHelper
-import app.bunnygram.messenger.api.dto.NowPlayingDTO
-import app.bunnygram.messenger.api.dto.NowPlayingInfoDTO
-import app.bunnygram.messenger.api.model.NowPlayingServiceType
-import app.bunnygram.messenger.api.network.ApiClient
-import app.bunnygram.messenger.debug.forceCompactSavedMusic
-import app.bunnygram.messenger.nowplaying.ui.components.NowPlayingCardData
-import app.bunnygram.messenger.utils.chats.ChatUtils
-import app.bunnygram.messenger.utils.network.ExteraHttpClient
-import app.bunnygram.messenger.utils.network.RemoteUtils
+import com.exteragram.messenger.api.db.DatabaseHelper
+import com.exteragram.messenger.api.dto.NowPlayingDTO
+import com.exteragram.messenger.api.dto.NowPlayingInfoDTO
+import com.exteragram.messenger.api.model.NowPlayingServiceType
+import com.exteragram.messenger.api.network.ApiClient
+import com.exteragram.messenger.debug.forceCompactSavedMusic
+import com.exteragram.messenger.nowplaying.ui.components.NowPlayingCardData
+import com.exteragram.messenger.utils.chats.ChatUtils
+import com.exteragram.messenger.utils.network.ExteraHttpClient
+import com.exteragram.messenger.utils.network.RemoteUtils
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job

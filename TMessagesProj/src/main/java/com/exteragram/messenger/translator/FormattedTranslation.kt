@@ -12,13 +12,13 @@
 
 */
 
-package app.bunnygram.messenger.translator
+package com.exteragram.messenger.translator
 
 import android.text.Html
 import androidx.core.text.htmlEncode
 
-import app.bunnygram.messenger.translator.core.HttpTranslator
-import app.bunnygram.messenger.translator.core.TranslationError
+import com.exteragram.messenger.translator.core.HttpTranslator
+import com.exteragram.messenger.translator.core.TranslationError
 
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.FileLog

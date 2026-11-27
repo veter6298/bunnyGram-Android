@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.export.output.json;
+package com.exteragram.messenger.export.output.json;
 
-import app.bunnygram.messenger.export.ExportFormat;
-import app.bunnygram.messenger.export.api.ExportData;
+import com.exteragram.messenger.export.ExportFormat;
+import com.exteragram.messenger.export.api.ExportData;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -23,7 +23,7 @@ import android.view.View;
 
 import androidx.core.graphics.ColorUtils;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 import org.telegram.messenger.AccountInstance;
 import org.telegram.messenger.AndroidUtilities;

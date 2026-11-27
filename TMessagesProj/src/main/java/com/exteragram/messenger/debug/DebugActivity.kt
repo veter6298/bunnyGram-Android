@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.debug
+package com.exteragram.messenger.debug
 
 import android.text.InputType
 import android.text.TextUtils
@@ -22,14 +22,14 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.FrameLayout
 import androidx.core.util.size
-import app.bunnygram.messenger.api.ApiController
-import app.bunnygram.messenger.api.db.ExteraDatabase
-import app.bunnygram.messenger.plugins.PythonSdkUpdateDebug
-import app.bunnygram.messenger.plugins.analyzer.AnalyzerUpdateDebug
-import app.bunnygram.messenger.components.SupporterBottomSheet
-import app.bunnygram.messenger.components.SupporterWelcomeSheet
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.utils.network.RemoteUtils
+import com.exteragram.messenger.api.ApiController
+import com.exteragram.messenger.api.db.ExteraDatabase
+import com.exteragram.messenger.plugins.PythonSdkUpdateDebug
+import com.exteragram.messenger.plugins.analyzer.AnalyzerUpdateDebug
+import com.exteragram.messenger.components.SupporterBottomSheet
+import com.exteragram.messenger.components.SupporterWelcomeSheet
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.utils.network.RemoteUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.R
 import org.telegram.messenger.Utilities

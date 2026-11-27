@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.messageexport.model;
+package com.exteragram.messenger.messageexport.model;
 
 import android.text.TextUtils;
 import android.util.SparseArray;
 
-import app.bunnygram.messenger.feed.FeedMessageUtils;
+import com.exteragram.messenger.feed.FeedMessageUtils;
 
 import org.telegram.messenger.MessageObject;
 import org.telegram.tgnet.TLObject;

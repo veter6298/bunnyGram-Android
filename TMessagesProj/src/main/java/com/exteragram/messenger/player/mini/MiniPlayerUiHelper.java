@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.player.mini;
+package com.exteragram.messenger.player.mini;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 import static org.telegram.messenger.AndroidUtilities.dpf2;
@@ -51,14 +51,14 @@ import androidx.core.content.ContextCompat;
 import androidx.core.graphics.ColorUtils;
 import androidx.dynamicanimation.animation.SpringAnimation;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.player.CoverColorExtractor;
-import app.bunnygram.messenger.player.CoverColorsWait;
-import app.bunnygram.messenger.player.PlayerColors;
-import app.bunnygram.messenger.player.PlayerCovers;
-import app.bunnygram.messenger.player.ui.ExpressiveStateDrawable;
-import app.bunnygram.messenger.utils.ui.material.ColorTones;
-import app.bunnygram.messenger.utils.ui.material.Material3Tokens;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.player.CoverColorExtractor;
+import com.exteragram.messenger.player.CoverColorsWait;
+import com.exteragram.messenger.player.PlayerColors;
+import com.exteragram.messenger.player.PlayerCovers;
+import com.exteragram.messenger.player.ui.ExpressiveStateDrawable;
+import com.exteragram.messenger.utils.ui.material.ColorTones;
+import com.exteragram.messenger.utils.ui.material.Material3Tokens;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ImageReceiver;

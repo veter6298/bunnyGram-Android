@@ -12,20 +12,20 @@
 
 */
 
-package app.bunnygram.messenger.preferences
+package com.exteragram.messenger.preferences
 
 import android.content.Context
 import android.view.HapticFeedbackConstants
 import android.view.View
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.ui.PluginsActivity
-import app.bunnygram.messenger.preferences.appearance.AppearancePreferencesActivity
-import app.bunnygram.messenger.preferences.chats.ChatsPreferencesActivity
-import app.bunnygram.messenger.preferences.components.CommunityCardCell
-import app.bunnygram.messenger.preferences.components.HeaderSettingsCell
-import app.bunnygram.messenger.useSystemIconShape
-import app.bunnygram.messenger.utils.addIf
-import app.bunnygram.messenger.utils.system.VibratorUtils
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.ui.PluginsActivity
+import com.exteragram.messenger.preferences.appearance.AppearancePreferencesActivity
+import com.exteragram.messenger.preferences.chats.ChatsPreferencesActivity
+import com.exteragram.messenger.preferences.components.CommunityCardCell
+import com.exteragram.messenger.preferences.components.HeaderSettingsCell
+import com.exteragram.messenger.useSystemIconShape
+import com.exteragram.messenger.utils.addIf
+import com.exteragram.messenger.utils.system.VibratorUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.BuildVars
 import org.telegram.messenger.LocaleController.formatPluralString

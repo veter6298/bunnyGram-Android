@@ -14,14 +14,14 @@
 
 @file:JvmName("ExteraServices")
 
-package app.bunnygram.messenger
+package com.exteragram.messenger
 
-import app.bunnygram.messenger.adblock.backend.AdBlockManager
-import app.bunnygram.messenger.api.ApiController
-import app.bunnygram.messenger.icons.IconManager
-import app.bunnygram.messenger.plugins.PluginsConstants
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.utils.network.RemoteUtils
+import com.exteragram.messenger.adblock.backend.AdBlockManager
+import com.exteragram.messenger.api.ApiController
+import com.exteragram.messenger.icons.IconManager
+import com.exteragram.messenger.plugins.PluginsConstants
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.utils.network.RemoteUtils
 import org.telegram.messenger.ApplicationLoader
 import java.util.concurrent.atomic.AtomicBoolean
 

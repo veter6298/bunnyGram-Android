@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.player.motion;
+package com.exteragram.messenger.player.motion;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.player.TrackQuery;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.player.TrackQuery;
 
 import org.telegram.messenger.AndroidUtilities;
 

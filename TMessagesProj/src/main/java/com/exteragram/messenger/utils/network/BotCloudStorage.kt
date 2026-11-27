@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.utils.network
+package com.exteragram.messenger.utils.network
 
-import app.bunnygram.messenger.getApiBotInfo
-import app.bunnygram.messenger.utils.chats.ChatUtils
+import com.exteragram.messenger.getApiBotInfo
+import com.exteragram.messenger.utils.chats.ChatUtils
 import org.json.JSONArray
 import org.json.JSONObject
 import org.telegram.messenger.AndroidUtilities

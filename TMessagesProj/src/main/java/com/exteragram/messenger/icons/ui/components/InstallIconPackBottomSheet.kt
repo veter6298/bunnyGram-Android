@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.icons.ui.components
+package com.exteragram.messenger.icons.ui.components
 
 import android.content.Context
 import android.text.Spannable
@@ -24,11 +24,11 @@ import android.view.Gravity
 import android.view.View
 import android.widget.LinearLayout
 import android.widget.TextView
-import app.bunnygram.messenger.components.CheckBoxRow
-import app.bunnygram.messenger.icons.iconPacksLayout
-import app.bunnygram.messenger.icons.IconManager
-import app.bunnygram.messenger.icons.IconPack
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.components.CheckBoxRow
+import com.exteragram.messenger.icons.iconPacksLayout
+import com.exteragram.messenger.icons.IconManager
+import com.exteragram.messenger.icons.IconPack
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.R

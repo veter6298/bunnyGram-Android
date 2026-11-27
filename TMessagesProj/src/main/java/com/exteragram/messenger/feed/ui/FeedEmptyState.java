@@ -12,14 +12,14 @@
 
 */
 
-package app.bunnygram.messenger.feed.ui;
+package com.exteragram.messenger.feed.ui;
 
 import static org.telegram.messenger.LocaleController.getString;
 
 import android.view.View;
 
-import app.bunnygram.messenger.feed.FeedConfig;
-import app.bunnygram.messenger.feed.FeedController;
+import com.exteragram.messenger.feed.FeedConfig;
+import com.exteragram.messenger.feed.FeedController;
 
 import org.telegram.messenger.R;
 import org.telegram.ui.ActionBar.BaseFragment;

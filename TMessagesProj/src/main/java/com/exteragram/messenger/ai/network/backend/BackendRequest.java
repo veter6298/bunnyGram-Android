@@ -12,14 +12,14 @@
 
 */
 
-package app.bunnygram.messenger.ai.network.backend;
+package com.exteragram.messenger.ai.network.backend;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.ai.data.Message;
-import app.bunnygram.messenger.ai.data.Role;
-import app.bunnygram.messenger.ai.data.Service;
+import com.exteragram.messenger.ai.data.Message;
+import com.exteragram.messenger.ai.data.Role;
+import com.exteragram.messenger.ai.data.Service;
 
 import java.util.List;
 

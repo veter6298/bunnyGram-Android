@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.debug
+package com.exteragram.messenger.debug
 
 import android.app.Activity
 import android.content.Intent

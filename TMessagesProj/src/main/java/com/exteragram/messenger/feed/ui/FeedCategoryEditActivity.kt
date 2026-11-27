@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.feed.ui
+package com.exteragram.messenger.feed.ui
 
 import android.content.Context
 import android.content.DialogInterface
@@ -27,11 +27,11 @@ import android.view.inputmethod.EditorInfo
 import android.widget.EditText
 import android.widget.FrameLayout
 import android.widget.TextView
-import app.bunnygram.messenger.feed.FeedConfig
-import app.bunnygram.messenger.feed.FeedController
-import app.bunnygram.messenger.icons.IconManager
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.utils.ui.UIUtil
+import com.exteragram.messenger.feed.FeedConfig
+import com.exteragram.messenger.feed.FeedController
+import com.exteragram.messenger.icons.IconManager
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.utils.ui.UIUtil
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.AndroidUtilities.dp
 import org.telegram.messenger.BotWebViewVibrationEffect

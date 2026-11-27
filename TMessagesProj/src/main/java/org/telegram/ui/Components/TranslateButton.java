@@ -29,7 +29,7 @@ import android.widget.TextView;
 
 //import com.google.mlkit.nl.translate.TranslateLanguage;
 
-import app.bunnygram.messenger.translator.TranslationProviders;
+import com.exteragram.messenger.translator.TranslationProviders;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ChatObject;

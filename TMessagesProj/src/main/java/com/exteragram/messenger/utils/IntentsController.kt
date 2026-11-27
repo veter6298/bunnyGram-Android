@@ -12,24 +12,24 @@
 
 */
 
-package app.bunnygram.messenger.utils
+package com.exteragram.messenger.utils
 
 import android.content.ContentResolver
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import android.provider.OpenableColumns
-import app.bunnygram.messenger.ExteraFileHandler
-import app.bunnygram.messenger.backup.PreferencesUtils
-import app.bunnygram.messenger.components.SupporterBottomSheet
-import app.bunnygram.messenger.feed.ui.FeedActivity
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.pluginsEngine
-import app.bunnygram.messenger.pluginsSafeMode
-import app.bunnygram.messenger.preferences.MainPreferencesActivity
-import app.bunnygram.messenger.preferences.OtherPreferencesActivity
-import app.bunnygram.messenger.preferences.utils.SettingsRegistry
-import app.bunnygram.messenger.utils.chats.ChatUtils
+import com.exteragram.messenger.ExteraFileHandler
+import com.exteragram.messenger.backup.PreferencesUtils
+import com.exteragram.messenger.components.SupporterBottomSheet
+import com.exteragram.messenger.feed.ui.FeedActivity
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.pluginsEngine
+import com.exteragram.messenger.pluginsSafeMode
+import com.exteragram.messenger.preferences.MainPreferencesActivity
+import com.exteragram.messenger.preferences.OtherPreferencesActivity
+import com.exteragram.messenger.preferences.utils.SettingsRegistry
+import com.exteragram.messenger.utils.chats.ChatUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.FileLog

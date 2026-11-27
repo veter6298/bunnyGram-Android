@@ -12,29 +12,29 @@
 
 */
 
-package app.bunnygram.messenger.preferences.appearance
+package com.exteragram.messenger.preferences.appearance
 
 import android.content.Context
 import android.os.Build
 import android.view.View
-import app.bunnygram.messenger.*
-import app.bunnygram.messenger.appicons.AppIcon
-import app.bunnygram.messenger.appicons.AppIconController
-import app.bunnygram.messenger.appicons.AppIconPreviewDrawable
-import app.bunnygram.messenger.appicons.ui.AppIconsActivity
-import app.bunnygram.messenger.icons.ui.IconPacksActivity
-import app.bunnygram.messenger.pillstack.ui.PillStackPreferencesActivity
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.preferences.SwitchGroup
-import app.bunnygram.messenger.preferences.appearance.components.AvatarCornersPreviewCell
-import app.bunnygram.messenger.preferences.appearance.components.ChatListPreviewCell
-import app.bunnygram.messenger.preferences.appearance.components.FabShapeCell
-import app.bunnygram.messenger.preferences.appearance.components.FilterTabsPreviewCell
-import app.bunnygram.messenger.preferences.utils.SettingsRegistry
-import app.bunnygram.messenger.utils.addIf
-import app.bunnygram.messenger.utils.folders.FolderCounters
-import app.bunnygram.messenger.utils.network.RemoteUtils
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.*
+import com.exteragram.messenger.appicons.AppIcon
+import com.exteragram.messenger.appicons.AppIconController
+import com.exteragram.messenger.appicons.AppIconPreviewDrawable
+import com.exteragram.messenger.appicons.ui.AppIconsActivity
+import com.exteragram.messenger.icons.ui.IconPacksActivity
+import com.exteragram.messenger.pillstack.ui.PillStackPreferencesActivity
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.preferences.SwitchGroup
+import com.exteragram.messenger.preferences.appearance.components.AvatarCornersPreviewCell
+import com.exteragram.messenger.preferences.appearance.components.ChatListPreviewCell
+import com.exteragram.messenger.preferences.appearance.components.FabShapeCell
+import com.exteragram.messenger.preferences.appearance.components.FilterTabsPreviewCell
+import com.exteragram.messenger.preferences.utils.SettingsRegistry
+import com.exteragram.messenger.utils.addIf
+import com.exteragram.messenger.utils.folders.FolderCounters
+import com.exteragram.messenger.utils.network.RemoteUtils
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.LocaleController.getString

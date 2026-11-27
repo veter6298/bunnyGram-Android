@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog.ui
+package com.exteragram.messenger.plugins.catalog.ui
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -28,9 +28,9 @@ import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
-import app.bunnygram.messenger.getSectionRadiusDp
-import app.bunnygram.messenger.plugins.catalog.CatalogPlugin
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.getSectionRadiusDp
+import com.exteragram.messenger.plugins.catalog.CatalogPlugin
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.AndroidUtilities.dp
 import org.telegram.messenger.LocaleController

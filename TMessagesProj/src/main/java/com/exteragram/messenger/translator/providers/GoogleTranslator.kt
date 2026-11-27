@@ -12,13 +12,13 @@
 
 */
 
-package app.bunnygram.messenger.translator.providers
+package com.exteragram.messenger.translator.providers
 
-import app.bunnygram.messenger.translator.TranslatorUtils
-import app.bunnygram.messenger.translator.core.HttpTranslator
-import app.bunnygram.messenger.translator.core.ProviderLimits
-import app.bunnygram.messenger.translator.core.ProviderResponse
-import app.bunnygram.messenger.translator.core.TranslationError
+import com.exteragram.messenger.translator.TranslatorUtils
+import com.exteragram.messenger.translator.core.HttpTranslator
+import com.exteragram.messenger.translator.core.ProviderLimits
+import com.exteragram.messenger.translator.core.ProviderResponse
+import com.exteragram.messenger.translator.core.TranslationError
 
 import okhttp3.FormBody
 import okhttp3.HttpUrl

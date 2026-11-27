@@ -12,14 +12,14 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.app.Activity
 import android.view.Gravity
 import android.widget.FrameLayout
-import app.bunnygram.messenger.components.CheckBoxRow
-import app.bunnygram.messenger.plugins.PythonPluginsEngine
-import app.bunnygram.messenger.plugins.PythonPluginsEngine.Updater.Companion.PythonSdkUpdateInfo
+import com.exteragram.messenger.components.CheckBoxRow
+import com.exteragram.messenger.plugins.PythonPluginsEngine
+import com.exteragram.messenger.plugins.PythonPluginsEngine.Updater.Companion.PythonSdkUpdateInfo
 import org.telegram.messenger.FileLog
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.R

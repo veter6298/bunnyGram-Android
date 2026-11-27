@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.drawer;
+package com.exteragram.messenger.drawer;
 
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
@@ -43,11 +43,11 @@ import androidx.dynamicanimation.animation.FloatPropertyCompat;
 import androidx.dynamicanimation.animation.SpringAnimation;
 import androidx.dynamicanimation.animation.SpringForce;
 
-import app.bunnygram.messenger.utils.ui.AccountsUiHelper;
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.badges.BadgesController;
-import app.bunnygram.messenger.components.supporter.SupporterBadgeEditSheet;
-import app.bunnygram.messenger.utils.AppUtils;
+import com.exteragram.messenger.utils.ui.AccountsUiHelper;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.badges.BadgesController;
+import com.exteragram.messenger.components.supporter.SupporterBadgeEditSheet;
+import com.exteragram.messenger.utils.AppUtils;
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ApplicationLoader;
 import org.telegram.messenger.DialogObject;

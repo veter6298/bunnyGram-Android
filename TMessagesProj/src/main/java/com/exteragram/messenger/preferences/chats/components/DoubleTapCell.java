@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.preferences.chats.components;
+package com.exteragram.messenger.preferences.chats.components;
 
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
@@ -35,10 +35,10 @@ import androidx.annotation.Nullable;
 import androidx.core.content.ContextCompat;
 import androidx.core.graphics.ColorUtils;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.utils.chats.DoubleTapUtils;
-import app.bunnygram.messenger.preferences.components.CustomPreferenceCell;
-import app.bunnygram.messenger.preferences.components.PreviewColors;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.utils.chats.DoubleTapUtils;
+import com.exteragram.messenger.preferences.components.CustomPreferenceCell;
+import com.exteragram.messenger.preferences.components.PreviewColors;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.ui.ActionBar.MessageDrawable;

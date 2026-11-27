@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.nowplaying.ui
+package com.exteragram.messenger.nowplaying.ui
 
 import android.content.Context
 import android.graphics.PorterDuff
@@ -20,9 +20,9 @@ import android.graphics.PorterDuffColorFilter
 import android.view.View
 import android.widget.FrameLayout
 import androidx.core.content.ContextCompat
-import app.bunnygram.messenger.api.dto.NowPlayingInfoDTO
-import app.bunnygram.messenger.api.model.NowPlayingServiceType
-import app.bunnygram.messenger.nowplaying.NowPlayingController
+import com.exteragram.messenger.api.dto.NowPlayingInfoDTO
+import com.exteragram.messenger.api.model.NowPlayingServiceType
+import com.exteragram.messenger.nowplaying.NowPlayingController
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.BotWebViewVibrationEffect
 import org.telegram.messenger.LocaleController.getString

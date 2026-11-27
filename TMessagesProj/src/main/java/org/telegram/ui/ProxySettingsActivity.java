@@ -46,8 +46,8 @@ import android.widget.TextView;
 import androidx.annotation.Nullable;
 import androidx.core.graphics.ColorUtils;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.proxy.ProxyController;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.proxy.ProxyController;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.LocaleController;

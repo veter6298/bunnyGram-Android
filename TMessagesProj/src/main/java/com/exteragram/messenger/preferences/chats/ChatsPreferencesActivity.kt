@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.preferences.chats
+package com.exteragram.messenger.preferences.chats
 
 import android.animation.ValueAnimator
 import android.content.Context
@@ -20,22 +20,22 @@ import android.text.SpannableStringBuilder
 import android.text.Spanned
 import android.view.View
 import androidx.core.content.ContextCompat
-import app.bunnygram.messenger.*
-import app.bunnygram.messenger.ai.AiController
-import app.bunnygram.messenger.ai.ui.activities.AiPreferencesActivity
-import app.bunnygram.messenger.camera.CameraXSession
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.preferences.SwitchGroup
-import app.bunnygram.messenger.preferences.chats.components.DoubleTapCell
-import app.bunnygram.messenger.preferences.chats.components.MessagesPreviewCell
-import app.bunnygram.messenger.preferences.chats.components.SliderPreviewCell
-import app.bunnygram.messenger.preferences.chats.components.StickerShapeCell
-import app.bunnygram.messenger.speech.VoiceRecognitionController
-import app.bunnygram.messenger.speech.ui.RecognitionModelDialogs
-import app.bunnygram.messenger.translator.TranslatorUtils
-import app.bunnygram.messenger.utils.chats.DoubleTapUtils
-import app.bunnygram.messenger.utils.chats.SwipeAction
-import app.bunnygram.messenger.utils.ui.PopupUtils
+import com.exteragram.messenger.*
+import com.exteragram.messenger.ai.AiController
+import com.exteragram.messenger.ai.ui.activities.AiPreferencesActivity
+import com.exteragram.messenger.camera.CameraXSession
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.preferences.SwitchGroup
+import com.exteragram.messenger.preferences.chats.components.DoubleTapCell
+import com.exteragram.messenger.preferences.chats.components.MessagesPreviewCell
+import com.exteragram.messenger.preferences.chats.components.SliderPreviewCell
+import com.exteragram.messenger.preferences.chats.components.StickerShapeCell
+import com.exteragram.messenger.speech.VoiceRecognitionController
+import com.exteragram.messenger.speech.ui.RecognitionModelDialogs
+import com.exteragram.messenger.translator.TranslatorUtils
+import com.exteragram.messenger.utils.chats.DoubleTapUtils
+import com.exteragram.messenger.utils.chats.SwipeAction
+import com.exteragram.messenger.utils.ui.PopupUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.LocaleController.getString
@@ -52,7 +52,7 @@ import org.telegram.ui.Stories.recorder.DualCameraView
 import org.telegram.ui.ThemeActivity
 import java.util.ArrayList
 import androidx.core.content.edit
-import app.bunnygram.messenger.utils.addIf
+import com.exteragram.messenger.utils.addIf
 
 class ChatsPreferencesActivity : BasePreferencesActivity() {
 

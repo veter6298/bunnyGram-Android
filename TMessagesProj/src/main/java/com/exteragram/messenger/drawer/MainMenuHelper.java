@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.drawer;
+package com.exteragram.messenger.drawer;
 
 import android.Manifest;
 import android.content.SharedPreferences;
@@ -20,15 +20,15 @@ import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.text.TextUtils;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.components.QRCodeSheet;
-import app.bunnygram.messenger.feed.ui.FeedActivity;
-import app.bunnygram.messenger.plugins.PluginsConstants;
-import app.bunnygram.messenger.plugins.PluginsController;
-import app.bunnygram.messenger.plugins.hooks.MenuItemRecord;
-import app.bunnygram.messenger.plugins.ui.PluginsActivity;
-import app.bunnygram.messenger.plugins.utils.MenuContextBuilder;
-import app.bunnygram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.components.QRCodeSheet;
+import com.exteragram.messenger.feed.ui.FeedActivity;
+import com.exteragram.messenger.plugins.PluginsConstants;
+import com.exteragram.messenger.plugins.PluginsController;
+import com.exteragram.messenger.plugins.hooks.MenuItemRecord;
+import com.exteragram.messenger.plugins.ui.PluginsActivity;
+import com.exteragram.messenger.plugins.utils.MenuContextBuilder;
+import com.exteragram.messenger.utils.chats.ChatUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.BuildVars;

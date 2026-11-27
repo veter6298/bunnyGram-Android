@@ -10,30 +10,30 @@
  in ADDITIONAL_TERMS.md at the root of the repository.
 */
 
-package app.bunnygram.messenger.pillstack.ui
+package com.exteragram.messenger.pillstack.ui
 
 import android.content.Context
 import android.content.DialogInterface
 import android.view.Gravity
 import android.view.View
 import android.widget.TextView
-import app.bunnygram.messenger.pillstack.core.PillRegistry
-import app.bunnygram.messenger.pillstack.core.PillType
-import app.bunnygram.messenger.pillstack.core.activePills
-import app.bunnygram.messenger.pillstack.core.getDefaultActivePills
-import app.bunnygram.messenger.pillstack.core.hiddenPills
-import app.bunnygram.messenger.pillstack.core.infiniteScrolling
-import app.bunnygram.messenger.pillstack.core.savePillsLayout
-import app.bunnygram.messenger.pillstack.custom.CustomPillIO
-import app.bunnygram.messenger.pillstack.custom.CustomPillSpec
-import app.bunnygram.messenger.pillstack.custom.CustomPillStore
-import app.bunnygram.messenger.pillstack.custom.CustomPillTemplates
-import app.bunnygram.messenger.pillstack.custom.ui.CustomPillEditorActivity
-import app.bunnygram.messenger.pillstack.custom.ui.PillImportSheet
-import app.bunnygram.messenger.pillstack.custom.ui.PillTemplatesSheet
-import app.bunnygram.messenger.pillstack.ui.pills.weather.WeatherSettingsActivity
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.utils.ui.AddButtonDrawable
+import com.exteragram.messenger.pillstack.core.PillRegistry
+import com.exteragram.messenger.pillstack.core.PillType
+import com.exteragram.messenger.pillstack.core.activePills
+import com.exteragram.messenger.pillstack.core.getDefaultActivePills
+import com.exteragram.messenger.pillstack.core.hiddenPills
+import com.exteragram.messenger.pillstack.core.infiniteScrolling
+import com.exteragram.messenger.pillstack.core.savePillsLayout
+import com.exteragram.messenger.pillstack.custom.CustomPillIO
+import com.exteragram.messenger.pillstack.custom.CustomPillSpec
+import com.exteragram.messenger.pillstack.custom.CustomPillStore
+import com.exteragram.messenger.pillstack.custom.CustomPillTemplates
+import com.exteragram.messenger.pillstack.custom.ui.CustomPillEditorActivity
+import com.exteragram.messenger.pillstack.custom.ui.PillImportSheet
+import com.exteragram.messenger.pillstack.custom.ui.PillTemplatesSheet
+import com.exteragram.messenger.pillstack.ui.pills.weather.WeatherSettingsActivity
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.utils.ui.AddButtonDrawable
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.LocaleController.getString

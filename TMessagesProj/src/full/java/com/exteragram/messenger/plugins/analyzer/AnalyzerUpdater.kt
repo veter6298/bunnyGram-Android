@@ -12,17 +12,17 @@
 
 */
 
-package app.bunnygram.messenger.plugins.analyzer
+package com.exteragram.messenger.plugins.analyzer
 
 import android.content.Context
 import android.os.SystemClock
 import androidx.core.content.edit
-import app.bunnygram.messenger.plugins.ui.components.AnalyzerUpdateAlert
-import app.bunnygram.messenger.plugins.updates.TelegramUpdateSource
-import app.bunnygram.messenger.pluginsEngine
-import app.bunnygram.messenger.pluginsPySdkAutoUpdate
-import app.bunnygram.messenger.pluginsPySdkBetaVersions
-import app.bunnygram.messenger.pluginsStaticAnalysis
+import com.exteragram.messenger.plugins.ui.components.AnalyzerUpdateAlert
+import com.exteragram.messenger.plugins.updates.TelegramUpdateSource
+import com.exteragram.messenger.pluginsEngine
+import com.exteragram.messenger.pluginsPySdkAutoUpdate
+import com.exteragram.messenger.pluginsPySdkBetaVersions
+import com.exteragram.messenger.pluginsStaticAnalysis
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.LocaleController.getString

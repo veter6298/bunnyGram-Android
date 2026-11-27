@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.components.supporter;
+package com.exteragram.messenger.components.supporter;
 
 import static org.telegram.messenger.LocaleController.getString;
 

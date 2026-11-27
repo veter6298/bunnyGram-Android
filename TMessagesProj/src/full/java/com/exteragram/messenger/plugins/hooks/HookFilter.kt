@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.plugins.hooks
+package com.exteragram.messenger.plugins.hooks
 
-import app.bunnygram.messenger.plugins.PluginsConstants
-import app.bunnygram.messenger.utils.AppUtils
+import com.exteragram.messenger.plugins.PluginsConstants
+import com.exteragram.messenger.utils.AppUtils
 import de.robv.android.xposed.XC_MethodHook
 import org.mvel2.MVEL
 import java.io.Serializable

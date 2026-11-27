@@ -12,14 +12,14 @@
 
 */
 
-package app.bunnygram.messenger.feed;
+package com.exteragram.messenger.feed;
 
 import android.util.SparseArray;
 import android.util.SparseIntArray;
 
 import androidx.collection.LongSparseArray;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ChatObject;

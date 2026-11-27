@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog
+package com.exteragram.messenger.plugins.catalog
 
-import app.bunnygram.messenger.utils.network.ExteraHttpClient
+import com.exteragram.messenger.utils.network.ExteraHttpClient
 import okhttp3.HttpUrl
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import okhttp3.Request

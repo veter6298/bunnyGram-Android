@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog
+package com.exteragram.messenger.plugins.catalog
 
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes

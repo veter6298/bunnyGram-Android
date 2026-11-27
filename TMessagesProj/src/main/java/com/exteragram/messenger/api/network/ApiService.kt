@@ -12,11 +12,11 @@
 
 */
 
-package app.bunnygram.messenger.api.network
+package com.exteragram.messenger.api.network
 
-import app.bunnygram.messenger.api.dto.BoostySubscriberDTO
-import app.bunnygram.messenger.api.dto.NowPlayingDTO
-import app.bunnygram.messenger.api.dto.ProfileDTO
+import com.exteragram.messenger.api.dto.BoostySubscriberDTO
+import com.exteragram.messenger.api.dto.NowPlayingDTO
+import com.exteragram.messenger.api.dto.ProfileDTO
 import retrofit2.Response
 import retrofit2.http.GET
 import retrofit2.http.Header

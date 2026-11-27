@@ -12,13 +12,13 @@
 
 */
 
-package app.bunnygram.messenger.pillstack.custom.ui;
+package com.exteragram.messenger.pillstack.custom.ui;
 
 import android.text.InputType;
 import android.text.TextUtils;
 import android.view.View;
 
-import app.bunnygram.messenger.pillstack.custom.CustomPillSpec;
+import com.exteragram.messenger.pillstack.custom.CustomPillSpec;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.BotWebViewVibrationEffect;

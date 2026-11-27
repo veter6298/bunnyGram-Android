@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.feed;
+package com.exteragram.messenger.feed;
 
 import org.telegram.messenger.DialogObject;
 import org.telegram.messenger.FileLog;

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.api
+package com.exteragram.messenger.api
 
 import android.content.SharedPreferences
 import androidx.core.content.edit
@@ -22,16 +22,16 @@ import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.NetworkType
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
-import app.bunnygram.messenger.preferences
-import app.bunnygram.messenger.api.db.DatabaseHelper
-import app.bunnygram.messenger.api.db.ExteraDatabase
-import app.bunnygram.messenger.api.dto.ProfileDTO
-import app.bunnygram.messenger.api.model.ProfileStatus
-import app.bunnygram.messenger.api.model.ProfileType
-import app.bunnygram.messenger.api.network.ApiClient
-import app.bunnygram.messenger.api.worker.SyncWorker
-import app.bunnygram.messenger.badges.BadgesController
-import app.bunnygram.messenger.utils.backgroundScope
+import com.exteragram.messenger.preferences
+import com.exteragram.messenger.api.db.DatabaseHelper
+import com.exteragram.messenger.api.db.ExteraDatabase
+import com.exteragram.messenger.api.dto.ProfileDTO
+import com.exteragram.messenger.api.model.ProfileStatus
+import com.exteragram.messenger.api.model.ProfileType
+import com.exteragram.messenger.api.network.ApiClient
+import com.exteragram.messenger.api.worker.SyncWorker
+import com.exteragram.messenger.badges.BadgesController
+import com.exteragram.messenger.utils.backgroundScope
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay

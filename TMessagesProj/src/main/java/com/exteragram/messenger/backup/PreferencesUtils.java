@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.backup;
+package com.exteragram.messenger.backup;
 
 import android.app.Activity;
 import android.content.Context;
@@ -22,14 +22,14 @@ import android.text.TextUtils;
 import androidx.annotation.Nullable;
 import androidx.collection.LongSparseArray;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.ai.AiConfig;
-import app.bunnygram.messenger.ai.network.backend.OnDeviceAvailability;
-import app.bunnygram.messenger.pillstack.core.PillStackConfig;
-import app.bunnygram.messenger.pillstack.custom.CustomPillStore;
-import app.bunnygram.messenger.plugins.PluginsController;
-import app.bunnygram.messenger.translator.TranslationProviders;
-import app.bunnygram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.ai.AiConfig;
+import com.exteragram.messenger.ai.network.backend.OnDeviceAvailability;
+import com.exteragram.messenger.pillstack.core.PillStackConfig;
+import com.exteragram.messenger.pillstack.custom.CustomPillStore;
+import com.exteragram.messenger.plugins.PluginsController;
+import com.exteragram.messenger.translator.TranslationProviders;
+import com.exteragram.messenger.utils.chats.ChatUtils;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.JsonElement;

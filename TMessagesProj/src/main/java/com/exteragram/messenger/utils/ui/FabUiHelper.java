@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.utils.ui;
+package com.exteragram.messenger.utils.ui;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 public final class FabUiHelper {
 

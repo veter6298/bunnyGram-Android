@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.icons.ui.components;
+package com.exteragram.messenger.icons.ui.components;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -33,8 +33,8 @@ import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 
-import app.bunnygram.messenger.icons.IconPack;
-import app.bunnygram.messenger.utils.text.LocaleUtils;
+import com.exteragram.messenger.icons.IconPack;
+import com.exteragram.messenger.utils.text.LocaleUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.R;

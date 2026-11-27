@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.badges.source
+package com.exteragram.messenger.badges.source
 
-import app.bunnygram.messenger.api.db.ProfileDao
-import app.bunnygram.messenger.api.dto.BadgeDTO
-import app.bunnygram.messenger.api.dto.ProfileDTO
-import app.bunnygram.messenger.api.model.ProfileStatus
+import com.exteragram.messenger.api.db.ProfileDao
+import com.exteragram.messenger.api.dto.BadgeDTO
+import com.exteragram.messenger.api.dto.ProfileDTO
+import com.exteragram.messenger.api.model.ProfileStatus
 import java.util.concurrent.ConcurrentHashMap
 
 private data class BadgeInfo(

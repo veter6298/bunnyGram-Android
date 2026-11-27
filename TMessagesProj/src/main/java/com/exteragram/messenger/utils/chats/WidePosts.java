@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.utils.chats;
+package com.exteragram.messenger.utils.chats;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.feed.FeedMessageUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.feed.FeedMessageUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ChatObject;

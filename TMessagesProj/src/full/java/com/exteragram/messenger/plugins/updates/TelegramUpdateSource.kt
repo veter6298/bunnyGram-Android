@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.plugins.updates
+package com.exteragram.messenger.plugins.updates
 
-import app.bunnygram.messenger.utils.network.RemoteUtils
+import com.exteragram.messenger.utils.network.RemoteUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.DownloadController
 import org.telegram.messenger.FileLoader

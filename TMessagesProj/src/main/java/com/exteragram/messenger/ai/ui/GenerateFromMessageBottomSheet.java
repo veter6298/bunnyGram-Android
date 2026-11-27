@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.ai.ui;
+package com.exteragram.messenger.ai.ui;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -32,11 +32,11 @@ import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
 
-import app.bunnygram.messenger.ai.AiConfig;
-import app.bunnygram.messenger.ai.AiController;
-import app.bunnygram.messenger.ai.network.backend.OnDeviceAvailability;
-import app.bunnygram.messenger.components.CheckBoxRow;
-import app.bunnygram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.ai.AiConfig;
+import com.exteragram.messenger.ai.AiController;
+import com.exteragram.messenger.ai.network.backend.OnDeviceAvailability;
+import com.exteragram.messenger.components.CheckBoxRow;
+import com.exteragram.messenger.utils.chats.ChatUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.LocaleController;

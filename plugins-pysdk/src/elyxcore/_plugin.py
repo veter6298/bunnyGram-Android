@@ -26,13 +26,13 @@ from zipfile import ZipFile, ZipInfo
 import yaml
 from androidx.core.content import ContextCompat
 from com.chaquo.python import PyException
-from app.bunnygram.messenger.plugins import Plugin, PluginsController
-from app.bunnygram.messenger.plugins.hooks import PluginsHooks
-from app.bunnygram.messenger.plugins.models import CustomSetting, DividerSetting, EditTextSetting, HeaderSetting, \
+from com.exteragram.messenger.plugins import Plugin, PluginsController
+from com.exteragram.messenger.plugins.hooks import PluginsHooks
+from com.exteragram.messenger.plugins.models import CustomSetting, DividerSetting, EditTextSetting, HeaderSetting, \
     InputSetting, SelectorSetting, SwitchSetting, TextSetting
-from app.bunnygram.messenger.plugins.pip import PipController
-from app.bunnygram.messenger.plugins.ui import PluginSettingsActivity, PluginsActivity
-from app.bunnygram.messenger.plugins.ui.components import InstallPluginBottomSheet, PluginCellDelegate, \
+from com.exteragram.messenger.plugins.pip import PipController
+from com.exteragram.messenger.plugins.ui import PluginSettingsActivity, PluginsActivity
+from com.exteragram.messenger.plugins.ui.components import InstallPluginBottomSheet, PluginCellDelegate, \
     PluginRequirementsView
 from de.robv.android.xposed import XposedBridge
 from org.mvel2 import MVEL

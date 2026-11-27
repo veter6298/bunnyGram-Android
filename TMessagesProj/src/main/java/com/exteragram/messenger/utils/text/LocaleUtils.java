@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.utils.text;
+package com.exteragram.messenger.utils.text;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -35,9 +35,9 @@ import android.view.View;
 import androidx.annotation.DrawableRes;
 import androidx.core.content.ContextCompat;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.utils.network.RemoteUtils;
-import app.bunnygram.messenger.utils.ui.ColorRectSpan;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.utils.network.RemoteUtils;
+import com.exteragram.messenger.utils.ui.ColorRectSpan;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ApplicationLoader;

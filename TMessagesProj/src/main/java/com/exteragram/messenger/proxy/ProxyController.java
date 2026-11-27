@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.proxy;
+package com.exteragram.messenger.proxy;
 
 import android.app.Activity;
 import android.content.SharedPreferences;

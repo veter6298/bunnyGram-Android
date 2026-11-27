@@ -15,8 +15,8 @@ import android.graphics.RectF;
 import android.graphics.Shader;
 import android.graphics.SweepGradient;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.GlassOutlineStyle;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.GlassOutlineStyle;
 
 import java.util.HashMap;
 

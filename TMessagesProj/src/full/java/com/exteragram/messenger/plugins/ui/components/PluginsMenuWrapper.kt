@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.content.Context
 import android.graphics.Canvas
@@ -22,8 +22,8 @@ import android.view.View
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import androidx.core.content.ContextCompat
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.hooks.MenuItemRecord
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.hooks.MenuItemRecord
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.R

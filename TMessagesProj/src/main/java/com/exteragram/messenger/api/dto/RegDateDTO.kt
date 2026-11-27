@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.api.dto
+package com.exteragram.messenger.api.dto
 
-import app.bunnygram.messenger.api.model.RegDateFlag
+import com.exteragram.messenger.api.model.RegDateFlag
 
 data class RegDateDTO(
     val timestamp: Long,

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.icons.ui
+package com.exteragram.messenger.icons.ui
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -21,13 +21,13 @@ import android.text.TextUtils
 import android.view.View
 import android.widget.EditText
 import androidx.core.content.res.ResourcesCompat
-import app.bunnygram.messenger.editingIconPackId
-import app.bunnygram.messenger.icons.ExteraResources
-import app.bunnygram.messenger.icons.IconManager
-import app.bunnygram.messenger.icons.IconPack
-import app.bunnygram.messenger.icons.ui.components.NewIconPackBottomSheet
-import app.bunnygram.messenger.icons.ui.picker.IconPickerController
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.editingIconPackId
+import com.exteragram.messenger.icons.ExteraResources
+import com.exteragram.messenger.icons.IconManager
+import com.exteragram.messenger.icons.IconPack
+import com.exteragram.messenger.icons.ui.components.NewIconPackBottomSheet
+import com.exteragram.messenger.icons.ui.picker.IconPickerController
+import com.exteragram.messenger.preferences.BasePreferencesActivity
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.AndroidUtilities.dp
 import org.telegram.messenger.LocaleController.getString

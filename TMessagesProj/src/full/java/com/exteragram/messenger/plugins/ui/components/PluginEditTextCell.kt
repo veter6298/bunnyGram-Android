@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -23,9 +23,9 @@ import android.text.TextUtils
 import android.text.TextWatcher
 import android.view.View
 import androidx.recyclerview.widget.RecyclerView
-import app.bunnygram.messenger.plugins.Plugin
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.models.EditTextSetting
+import com.exteragram.messenger.plugins.Plugin
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.models.EditTextSetting
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.FileLog
 import org.telegram.ui.ActionBar.Theme

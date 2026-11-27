@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.appicons;
+package com.exteragram.messenger.appicons;
 
 import android.content.Context;
 import android.content.pm.PackageManager;

@@ -10,7 +10,7 @@
  in ADDITIONAL_TERMS.md at the root of the repository.
 */
 
-package app.bunnygram.messenger.ai.ui.activities
+package com.exteragram.messenger.ai.ui.activities
 
 import android.content.ClipboardManager
 import android.content.Context
@@ -22,18 +22,18 @@ import android.view.View
 import android.view.inputmethod.EditorInfo
 import android.widget.TextView
 import androidx.core.view.WindowInsetsCompat
-import app.bunnygram.messenger.ai.DEFAULT_SERVICE
-import app.bunnygram.messenger.ai.AiController
-import app.bunnygram.messenger.ai.clearSelectedService
-import app.bunnygram.messenger.ai.setSelectedServices
-import app.bunnygram.messenger.ai.data.Service
-import app.bunnygram.messenger.ai.data.Suggestions
-import app.bunnygram.messenger.ai.network.Client
-import app.bunnygram.messenger.ai.network.GenerationCallback
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.preferences.utils.SettingsRegistry
-import app.bunnygram.messenger.utils.addIf
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.ai.DEFAULT_SERVICE
+import com.exteragram.messenger.ai.AiController
+import com.exteragram.messenger.ai.clearSelectedService
+import com.exteragram.messenger.ai.setSelectedServices
+import com.exteragram.messenger.ai.data.Service
+import com.exteragram.messenger.ai.data.Suggestions
+import com.exteragram.messenger.ai.network.Client
+import com.exteragram.messenger.ai.network.GenerationCallback
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.preferences.utils.SettingsRegistry
+import com.exteragram.messenger.utils.addIf
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.BotWebViewVibrationEffect
 import org.telegram.messenger.LocaleController

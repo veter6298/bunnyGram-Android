@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog.ui
+package com.exteragram.messenger.plugins.catalog.ui
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -23,7 +23,7 @@ import android.graphics.PorterDuffColorFilter
 import android.graphics.drawable.Drawable
 import android.view.View
 import androidx.core.content.ContextCompat
-import app.bunnygram.messenger.plugins.catalog.PluginCategory
+import com.exteragram.messenger.plugins.catalog.PluginCategory
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.AndroidUtilities.dp
 import org.telegram.messenger.LocaleController

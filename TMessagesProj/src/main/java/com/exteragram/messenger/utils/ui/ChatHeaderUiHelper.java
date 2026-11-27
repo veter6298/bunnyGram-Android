@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.utils.ui;
+package com.exteragram.messenger.utils.ui;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -20,8 +20,8 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageView;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.debug.DebugConfig;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.debug.DebugConfig;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.MessageObject;

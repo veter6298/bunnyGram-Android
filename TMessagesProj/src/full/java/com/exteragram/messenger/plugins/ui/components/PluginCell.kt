@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -30,12 +30,12 @@ import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.annotation.DrawableRes
-import app.bunnygram.messenger.getSectionRadiusDp
-import app.bunnygram.messenger.plugins.Plugin
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.pluginsCompactView
-import app.bunnygram.messenger.utils.AppUtils
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.getSectionRadiusDp
+import com.exteragram.messenger.plugins.Plugin
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.pluginsCompactView
+import com.exteragram.messenger.utils.AppUtils
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.AndroidUtilities.dp
 import org.telegram.messenger.LocaleController

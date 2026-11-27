@@ -7,9 +7,9 @@ import android.view.TextureView;
 import android.view.View;
 import android.widget.FrameLayout;
 
-import app.bunnygram.messenger.CameraType;
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.camera.InstantCameraZoomSlider;
+import com.exteragram.messenger.CameraType;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.camera.InstantCameraZoomSlider;
 
 import org.telegram.messenger.AppGlobalConfig;
 import org.telegram.messenger.ImageReceiver;

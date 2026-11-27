@@ -69,8 +69,8 @@ import androidx.recyclerview.widget.RecyclerView;
 import androidx.annotation.NonNull;
 import androidx.core.content.ContextCompat;
 
-import app.bunnygram.messenger.utils.ui.FontUtils;
-import app.bunnygram.messenger.ExteraFileHandler;
+import com.exteragram.messenger.utils.ui.FontUtils;
+import com.exteragram.messenger.ExteraFileHandler;
 
 import org.telegram.PhoneFormat.PhoneFormat;
 import org.telegram.messenger.utils.DrawableUtils;

@@ -10,26 +10,26 @@
  in ADDITIONAL_TERMS.md at the root of the repository.
 */
 
-package app.bunnygram.messenger.ai.ui.activities
+package com.exteragram.messenger.ai.ui.activities
 
 import android.text.TextUtils
 import android.view.View
-import app.bunnygram.messenger.PLACEHOLDERS
-import app.bunnygram.messenger.ai.AiController
-import app.bunnygram.messenger.ai.getConversationHistory
-import app.bunnygram.messenger.ai.getReplaceTelegramEditor
-import app.bunnygram.messenger.ai.getReplaceTelegramSummaries
-import app.bunnygram.messenger.ai.insertAsQuote
-import app.bunnygram.messenger.ai.responseStreaming
-import app.bunnygram.messenger.ai.saveHistory
-import app.bunnygram.messenger.ai.selectedRole
-import app.bunnygram.messenger.ai.setReplaceTelegramEditor
-import app.bunnygram.messenger.ai.setReplaceTelegramSummaries
-import app.bunnygram.messenger.ai.showResponseOnly
-import app.bunnygram.messenger.ai.temperature
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.preferences.utils.SettingsRegistry
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.PLACEHOLDERS
+import com.exteragram.messenger.ai.AiController
+import com.exteragram.messenger.ai.getConversationHistory
+import com.exteragram.messenger.ai.getReplaceTelegramEditor
+import com.exteragram.messenger.ai.getReplaceTelegramSummaries
+import com.exteragram.messenger.ai.insertAsQuote
+import com.exteragram.messenger.ai.responseStreaming
+import com.exteragram.messenger.ai.saveHistory
+import com.exteragram.messenger.ai.selectedRole
+import com.exteragram.messenger.ai.setReplaceTelegramEditor
+import com.exteragram.messenger.ai.setReplaceTelegramSummaries
+import com.exteragram.messenger.ai.showResponseOnly
+import com.exteragram.messenger.ai.temperature
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.preferences.utils.SettingsRegistry
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.LocaleController.getString
 import org.telegram.messenger.R

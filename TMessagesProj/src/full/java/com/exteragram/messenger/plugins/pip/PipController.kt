@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.plugins.pip
+package com.exteragram.messenger.plugins.pip
 
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.utils.network.ExteraHttpClient
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.utils.network.ExteraHttpClient
 import com.google.gson.Gson
 import com.google.gson.JsonObject
 import com.google.gson.reflect.TypeToken

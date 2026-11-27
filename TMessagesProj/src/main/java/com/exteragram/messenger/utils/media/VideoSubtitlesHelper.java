@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.utils.media;
+package com.exteragram.messenger.utils.media;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 

@@ -116,11 +116,11 @@ import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewpager.widget.PagerAdapter;
 import androidx.viewpager.widget.ViewPager;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.adblock.WebAdBlocker;
-import app.bunnygram.messenger.components.PreformattedScrollView;
-import app.bunnygram.messenger.utils.AppUtils;
-import app.bunnygram.messenger.utils.MarkdownUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.adblock.WebAdBlocker;
+import com.exteragram.messenger.components.PreformattedScrollView;
+import com.exteragram.messenger.utils.AppUtils;
+import com.exteragram.messenger.utils.MarkdownUtils;
 import org.json.JSONObject;
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.AnimationNotificationsLocker;

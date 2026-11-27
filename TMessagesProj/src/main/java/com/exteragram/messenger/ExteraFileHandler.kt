@@ -12,14 +12,14 @@
 
 */
 
-package app.bunnygram.messenger
+package com.exteragram.messenger
 
-import app.bunnygram.messenger.backup.BackupBottomSheet
-import app.bunnygram.messenger.backup.PreferencesUtils
-import app.bunnygram.messenger.icons.IconManager
-import app.bunnygram.messenger.pillstack.custom.CustomPillIO
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.utils.chats.ChatUtils
+import com.exteragram.messenger.backup.BackupBottomSheet
+import com.exteragram.messenger.backup.PreferencesUtils
+import com.exteragram.messenger.icons.IconManager
+import com.exteragram.messenger.pillstack.custom.CustomPillIO
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.utils.chats.ChatUtils
 import org.telegram.messenger.MessageObject
 import org.telegram.ui.Components.MediaActionDrawable
 import org.telegram.ui.ActionBar.BaseFragment

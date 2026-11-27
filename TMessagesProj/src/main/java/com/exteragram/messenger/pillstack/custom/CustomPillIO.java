@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.pillstack.custom;
+package com.exteragram.messenger.pillstack.custom;
 
 import android.content.ClipData;
 import android.content.ClipboardManager;
@@ -22,8 +22,8 @@ import android.text.TextUtils;
 import androidx.annotation.Nullable;
 import androidx.collection.LongSparseArray;
 
-import app.bunnygram.messenger.pillstack.custom.ui.PillImportSheet;
-import app.bunnygram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.pillstack.custom.ui.PillImportSheet;
+import com.exteragram.messenger.utils.chats.ChatUtils;
 import com.google.gson.GsonBuilder;
 import com.google.gson.JsonParser;
 

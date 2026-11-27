@@ -74,10 +74,10 @@ import org.telegram.ui.community.CommunityUtils;
 import java.util.Locale;
 import java.util.HashSet;
 
-import app.bunnygram.messenger.AvatarCornerType;
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.api.dto.BadgeDTO;
-import app.bunnygram.messenger.badges.BadgesController;
+import com.exteragram.messenger.AvatarCornerType;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.api.dto.BadgeDTO;
+import com.exteragram.messenger.badges.BadgesController;
 
 public class ProfileSearchCell extends BaseCell implements NotificationCenter.NotificationCenterDelegate, Theme.Colorable {
 

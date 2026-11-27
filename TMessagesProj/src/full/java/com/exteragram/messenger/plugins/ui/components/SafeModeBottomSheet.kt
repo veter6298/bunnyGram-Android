@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.app.Activity
 import android.util.TypedValue
@@ -20,10 +20,10 @@ import android.view.Gravity
 import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.TextView
-import app.bunnygram.messenger.PLACEHOLDERS
-import app.bunnygram.messenger.editor
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.pluginsSafeMode
+import com.exteragram.messenger.PLACEHOLDERS
+import com.exteragram.messenger.editor
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.pluginsSafeMode
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.R

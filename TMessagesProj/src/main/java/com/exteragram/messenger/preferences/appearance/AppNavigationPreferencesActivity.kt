@@ -12,24 +12,24 @@
 
 */
 
-package app.bunnygram.messenger.preferences.appearance
+package com.exteragram.messenger.preferences.appearance
 
 import android.content.Context
 import android.graphics.drawable.Drawable
 import android.os.Build
 import android.view.View
 import androidx.core.content.ContextCompat
-import app.bunnygram.messenger.*
-import app.bunnygram.messenger.drawer.MainMenuItem
-import app.bunnygram.messenger.drawer.ensureSettingsVisibility
-import app.bunnygram.messenger.drawer.getDefaultMainMenuLayout
-import app.bunnygram.messenger.drawer.mainMenuHiddenItems
-import app.bunnygram.messenger.drawer.mainMenuLayout
-import app.bunnygram.messenger.drawer.saveMainMenuLayout
-import app.bunnygram.messenger.config.*
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.preferences.components.AltSeekbar
+import com.exteragram.messenger.*
+import com.exteragram.messenger.drawer.MainMenuItem
+import com.exteragram.messenger.drawer.ensureSettingsVisibility
+import com.exteragram.messenger.drawer.getDefaultMainMenuLayout
+import com.exteragram.messenger.drawer.mainMenuHiddenItems
+import com.exteragram.messenger.drawer.mainMenuLayout
+import com.exteragram.messenger.drawer.saveMainMenuLayout
+import com.exteragram.messenger.config.*
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.preferences.components.AltSeekbar
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LocaleController.getString
 import org.telegram.messenger.MediaDataController
@@ -46,8 +46,8 @@ import java.util.HashMap
 import java.util.Locale
 import kotlin.math.roundToInt
 import androidx.core.content.edit
-import app.bunnygram.messenger.utils.addIf
-import app.bunnygram.messenger.utils.ui.predictiveback.PredictiveBackAnimationHelper
+import com.exteragram.messenger.utils.addIf
+import com.exteragram.messenger.utils.ui.predictiveback.PredictiveBackAnimationHelper
 
 class AppNavigationPreferencesActivity : BasePreferencesActivity() {
 

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.components.supporter;
+package com.exteragram.messenger.components.supporter;
 
 import static org.telegram.messenger.LocaleController.getString;
 
@@ -23,11 +23,11 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.api.ApiController;
-import app.bunnygram.messenger.badges.BadgesController;
-import app.bunnygram.messenger.utils.chats.ChatUtils;
-import app.bunnygram.messenger.utils.ui.AccountsUiHelper;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.api.ApiController;
+import com.exteragram.messenger.badges.BadgesController;
+import com.exteragram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.utils.ui.AccountsUiHelper;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.LocaleController;

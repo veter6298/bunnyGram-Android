@@ -12,16 +12,16 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.text.SpannableStringBuilder
 import android.text.Spanned
 import android.text.style.ForegroundColorSpan
 import android.view.View
-import app.bunnygram.messenger.plugins.analyzer.AnalysisCatalog
-import app.bunnygram.messenger.plugins.analyzer.AnalyzerDiff
-import app.bunnygram.messenger.plugins.analyzer.AnalyzerReport
-import app.bunnygram.messenger.plugins.analyzer.PluginAnalyzer
+import com.exteragram.messenger.plugins.analyzer.AnalysisCatalog
+import com.exteragram.messenger.plugins.analyzer.AnalyzerDiff
+import com.exteragram.messenger.plugins.analyzer.AnalyzerReport
+import com.exteragram.messenger.plugins.analyzer.PluginAnalyzer
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.R
 import org.telegram.ui.ActionBar.BaseFragment

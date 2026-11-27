@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.api.dto
+package com.exteragram.messenger.api.dto
 
-import app.bunnygram.messenger.api.model.NowPlayingServiceType
+import com.exteragram.messenger.api.model.NowPlayingServiceType
 
 data class NowPlayingInfoDTO(
     val serviceType: NowPlayingServiceType,

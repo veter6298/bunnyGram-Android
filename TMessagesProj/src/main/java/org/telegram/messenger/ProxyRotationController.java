@@ -3,7 +3,7 @@ package org.telegram.messenger;
 import android.content.SharedPreferences;
 import android.os.SystemClock;
 
-import app.bunnygram.messenger.proxy.ProxyController;
+import com.exteragram.messenger.proxy.ProxyController;
 
 import org.telegram.tgnet.ConnectionsManager;
 

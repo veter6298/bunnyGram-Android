@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog.ui
+package com.exteragram.messenger.plugins.catalog.ui
 
 import android.content.Context
 import android.content.DialogInterface
@@ -23,21 +23,21 @@ import android.widget.EditText
 import android.widget.TextView
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
-import app.bunnygram.messenger.TabIconsMode
-import app.bunnygram.messenger.badges.BadgesController
-import app.bunnygram.messenger.plugins.Plugin
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.catalog.CatalogPlugin
-import app.bunnygram.messenger.plugins.catalog.GitPluginRepository
-import app.bunnygram.messenger.plugins.catalog.PluginCatalogController
-import app.bunnygram.messenger.plugins.catalog.PluginCategory
-import app.bunnygram.messenger.plugins.catalog.PluginRepositoryLinks
-import app.bunnygram.messenger.plugins.catalog.db.PluginRepositoryEntity
-import app.bunnygram.messenger.plugins.ui.components.EmptyPluginsView
-import app.bunnygram.messenger.plugins.utils.PluginsWatchdog
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.utils.AppUtils
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.TabIconsMode
+import com.exteragram.messenger.badges.BadgesController
+import com.exteragram.messenger.plugins.Plugin
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.catalog.CatalogPlugin
+import com.exteragram.messenger.plugins.catalog.GitPluginRepository
+import com.exteragram.messenger.plugins.catalog.PluginCatalogController
+import com.exteragram.messenger.plugins.catalog.PluginCategory
+import com.exteragram.messenger.plugins.catalog.PluginRepositoryLinks
+import com.exteragram.messenger.plugins.catalog.db.PluginRepositoryEntity
+import com.exteragram.messenger.plugins.ui.components.EmptyPluginsView
+import com.exteragram.messenger.plugins.utils.PluginsWatchdog
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.utils.AppUtils
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ChatObject
 import org.telegram.messenger.LocaleController
@@ -55,7 +55,7 @@ import org.telegram.ui.ChatActivity
 import org.telegram.ui.Components.AvatarDrawable
 import org.telegram.ui.Components.BulletinFactory
 import org.telegram.ui.Components.FilterTabsView
-import app.bunnygram.messenger.utils.ui.ChatHeaderUiHelper
+import com.exteragram.messenger.utils.ui.ChatHeaderUiHelper
 import org.telegram.ui.Components.LayoutHelper
 import org.telegram.ui.Components.ChatAvatarContainer
 import org.telegram.ui.Components.ItemOptions

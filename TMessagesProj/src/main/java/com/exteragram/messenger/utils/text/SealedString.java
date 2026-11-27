@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.utils.text;
+package com.exteragram.messenger.utils.text;
 
 import android.util.Base64;
 

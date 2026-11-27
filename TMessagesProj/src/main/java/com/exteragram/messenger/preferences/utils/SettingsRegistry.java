@@ -12,26 +12,26 @@
 
 */
 
-package app.bunnygram.messenger.preferences.utils;
+package com.exteragram.messenger.preferences.utils;
 
 import android.text.TextUtils;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.ai.ui.activities.AiPreferencesActivity;
-import app.bunnygram.messenger.feed.ui.FeedChannelsActivity;
-import app.bunnygram.messenger.plugins.PluginsController;
-import app.bunnygram.messenger.plugins.ui.PluginsInfoActivity;
-import app.bunnygram.messenger.pillstack.ui.PillStackPreferencesActivity;
-import app.bunnygram.messenger.preferences.BasePreferencesActivity;
-import app.bunnygram.messenger.preferences.GeneralPreferencesActivity;
-import app.bunnygram.messenger.preferences.MainPreferencesActivity;
-import app.bunnygram.messenger.preferences.OtherPreferencesActivity;
-import app.bunnygram.messenger.preferences.appearance.AppearancePreferencesActivity;
-import app.bunnygram.messenger.preferences.appearance.AppNavigationPreferencesActivity;
-import app.bunnygram.messenger.preferences.chats.ChatsPreferencesActivity;
-import app.bunnygram.messenger.preferences.chats.InlineResultsPreferencesActivity;
-import app.bunnygram.messenger.preferences.chats.SwipeActionsPreferencesActivity;
-import app.bunnygram.messenger.utils.text.LocaleUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.ai.ui.activities.AiPreferencesActivity;
+import com.exteragram.messenger.feed.ui.FeedChannelsActivity;
+import com.exteragram.messenger.plugins.PluginsController;
+import com.exteragram.messenger.plugins.ui.PluginsInfoActivity;
+import com.exteragram.messenger.pillstack.ui.PillStackPreferencesActivity;
+import com.exteragram.messenger.preferences.BasePreferencesActivity;
+import com.exteragram.messenger.preferences.GeneralPreferencesActivity;
+import com.exteragram.messenger.preferences.MainPreferencesActivity;
+import com.exteragram.messenger.preferences.OtherPreferencesActivity;
+import com.exteragram.messenger.preferences.appearance.AppearancePreferencesActivity;
+import com.exteragram.messenger.preferences.appearance.AppNavigationPreferencesActivity;
+import com.exteragram.messenger.preferences.chats.ChatsPreferencesActivity;
+import com.exteragram.messenger.preferences.chats.InlineResultsPreferencesActivity;
+import com.exteragram.messenger.preferences.chats.SwipeActionsPreferencesActivity;
+import com.exteragram.messenger.utils.text.LocaleUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.FileLog;

@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.api.network
+package com.exteragram.messenger.api.network
 
-import app.bunnygram.messenger.debug.disableApiRequests
-import app.bunnygram.messenger.utils.network.ExteraHttpClient
+import com.exteragram.messenger.debug.disableApiRequests
+import com.exteragram.messenger.utils.network.ExteraHttpClient
 import com.google.gson.GsonBuilder
 import okhttp3.Protocol
 import okhttp3.Response

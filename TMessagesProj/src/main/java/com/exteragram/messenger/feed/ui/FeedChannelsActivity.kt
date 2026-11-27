@@ -12,19 +12,19 @@
 
 */
 
-package app.bunnygram.messenger.feed.ui
+package com.exteragram.messenger.feed.ui
 
 import android.content.Context
 import android.text.TextUtils
 import android.view.View
 import android.widget.EditText
-import app.bunnygram.messenger.feed.FeedChannelActions
-import app.bunnygram.messenger.feed.FeedConfig
-import app.bunnygram.messenger.feed.FeedController
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.showFeedTab
-import app.bunnygram.messenger.showFeedUnreadCounter
-import app.bunnygram.messenger.widePostsInFeed
+import com.exteragram.messenger.feed.FeedChannelActions
+import com.exteragram.messenger.feed.FeedConfig
+import com.exteragram.messenger.feed.FeedController
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.showFeedTab
+import com.exteragram.messenger.showFeedUnreadCounter
+import com.exteragram.messenger.widePostsInFeed
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LocaleController.getString
 import org.telegram.messenger.NotificationCenter

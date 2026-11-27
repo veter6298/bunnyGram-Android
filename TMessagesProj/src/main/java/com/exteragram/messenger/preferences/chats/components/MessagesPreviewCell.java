@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.preferences.chats.components;
+package com.exteragram.messenger.preferences.chats.components;
 
 import android.annotation.SuppressLint;
 import android.content.Context;
@@ -28,8 +28,8 @@ import android.widget.LinearLayout;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.preferences.components.CustomPreferenceCell;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.preferences.components.CustomPreferenceCell;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.LocaleController;

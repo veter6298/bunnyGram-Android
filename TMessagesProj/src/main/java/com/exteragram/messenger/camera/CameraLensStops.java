@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.camera;
+package com.exteragram.messenger.camera;
 
 import android.content.Context;
 import android.graphics.Rect;

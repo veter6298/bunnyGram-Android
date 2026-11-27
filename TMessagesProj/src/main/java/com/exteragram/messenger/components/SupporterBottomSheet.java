@@ -12,23 +12,23 @@
 
 */
 
-package app.bunnygram.messenger.components;
+package com.exteragram.messenger.components;
 
 import static org.telegram.messenger.LocaleController.getString;
 
 import android.text.SpannableStringBuilder;
 import android.text.TextUtils;
 
-import app.bunnygram.messenger.api.dto.BadgeDTO;
-import app.bunnygram.messenger.badges.BadgesController;
-import app.bunnygram.messenger.badges.DonationLauncher;
-import app.bunnygram.messenger.components.supporter.SupporterFeatureCell;
-import app.bunnygram.messenger.components.supporter.SupporterEnterFrom;
-import app.bunnygram.messenger.components.supporter.SupporterPerks;
-import app.bunnygram.messenger.components.supporter.SupporterSheet;
-import app.bunnygram.messenger.preferences.OtherPreferencesActivity;
-import app.bunnygram.messenger.utils.network.ExchangeRates;
-import app.bunnygram.messenger.utils.network.RemoteUtils;
+import com.exteragram.messenger.api.dto.BadgeDTO;
+import com.exteragram.messenger.badges.BadgesController;
+import com.exteragram.messenger.badges.DonationLauncher;
+import com.exteragram.messenger.components.supporter.SupporterFeatureCell;
+import com.exteragram.messenger.components.supporter.SupporterEnterFrom;
+import com.exteragram.messenger.components.supporter.SupporterPerks;
+import com.exteragram.messenger.components.supporter.SupporterSheet;
+import com.exteragram.messenger.preferences.OtherPreferencesActivity;
+import com.exteragram.messenger.utils.network.ExchangeRates;
+import com.exteragram.messenger.utils.network.RemoteUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.DialogObject;

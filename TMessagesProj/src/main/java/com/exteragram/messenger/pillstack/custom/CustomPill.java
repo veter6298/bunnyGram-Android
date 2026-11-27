@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.pillstack.custom;
+package com.exteragram.messenger.pillstack.custom;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -26,11 +26,11 @@ import android.widget.LinearLayout;
 
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.pillstack.core.PillStackConfig;
-import app.bunnygram.messenger.pillstack.custom.ui.CustomPillEditorActivity;
-import app.bunnygram.messenger.pillstack.ui.PillStackPreferencesActivity;
-import app.bunnygram.messenger.pillstack.ui.pills.BasePill;
-import app.bunnygram.messenger.pillstack.ui.pills.crypto.utils.ColoredBackground;
+import com.exteragram.messenger.pillstack.core.PillStackConfig;
+import com.exteragram.messenger.pillstack.custom.ui.CustomPillEditorActivity;
+import com.exteragram.messenger.pillstack.ui.PillStackPreferencesActivity;
+import com.exteragram.messenger.pillstack.ui.pills.BasePill;
+import com.exteragram.messenger.pillstack.ui.pills.crypto.utils.ColoredBackground;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.Emoji;

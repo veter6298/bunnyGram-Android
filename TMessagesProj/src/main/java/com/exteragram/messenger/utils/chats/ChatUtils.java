@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.utils.chats;
+package com.exteragram.messenger.utils.chats;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -26,9 +26,9 @@ import android.text.TextUtils;
 import android.util.Base64;
 import android.util.Pair;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.utils.network.RemoteUtils;
-import app.bunnygram.messenger.utils.system.SystemUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.utils.network.RemoteUtils;
+import com.exteragram.messenger.utils.system.SystemUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ChatObject;

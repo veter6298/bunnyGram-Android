@@ -12,13 +12,13 @@
 
 */
 
-package app.bunnygram.messenger.inline.math
+package com.exteragram.messenger.inline.math
 
-import app.bunnygram.messenger.inline.rates.Currencies
-import app.bunnygram.messenger.inline.rates.CurrencyRates
-import app.bunnygram.messenger.inline.time.TimeZoneOptions
-import app.bunnygram.messenger.inline.time.TimeZones
-import app.bunnygram.messenger.inline.units.Measures
+import com.exteragram.messenger.inline.rates.Currencies
+import com.exteragram.messenger.inline.rates.CurrencyRates
+import com.exteragram.messenger.inline.time.TimeZoneOptions
+import com.exteragram.messenger.inline.time.TimeZones
+import com.exteragram.messenger.inline.units.Measures
 
 import kotlin.math.abs
 

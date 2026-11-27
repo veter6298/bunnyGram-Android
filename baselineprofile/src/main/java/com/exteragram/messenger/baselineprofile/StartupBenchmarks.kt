@@ -1,4 +1,4 @@
-package app.bunnygram.messenger.baselineprofile
+package com.exteragram.messenger.baselineprofile
 
 import androidx.benchmark.macro.BaselineProfileMode
 import androidx.benchmark.macro.CompilationMode

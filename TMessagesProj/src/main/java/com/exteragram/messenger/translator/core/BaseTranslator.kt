@@ -12,14 +12,14 @@
 
 */
 
-package app.bunnygram.messenger.translator.core
+package com.exteragram.messenger.translator.core
 
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.R
 
 import java.util.Locale
 
-import app.bunnygram.messenger.translator.TranslatorUtils
+import com.exteragram.messenger.translator.TranslatorUtils
 
 abstract class BaseTranslator {
 

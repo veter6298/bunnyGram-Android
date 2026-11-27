@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.pillstack.custom.ui;
+package com.exteragram.messenger.pillstack.custom.ui;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -31,11 +31,11 @@ import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.pillstack.custom.CustomPillSpec;
-import app.bunnygram.messenger.pillstack.custom.CustomPillTemplates;
-import app.bunnygram.messenger.pillstack.custom.PillColors;
-import app.bunnygram.messenger.pillstack.custom.PillIconBadgeView;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.pillstack.custom.CustomPillSpec;
+import com.exteragram.messenger.pillstack.custom.CustomPillTemplates;
+import com.exteragram.messenger.pillstack.custom.PillColors;
+import com.exteragram.messenger.pillstack.custom.PillIconBadgeView;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.LocaleController;

@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.utils.network;
+package com.exteragram.messenger.utils.network;
 
 import androidx.annotation.NonNull;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.pillstack.core.PillStackConfig;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.pillstack.core.PillStackConfig;
 import com.google.gson.annotations.SerializedName;
 
 import org.telegram.messenger.BillingController;

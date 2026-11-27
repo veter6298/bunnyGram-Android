@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.security;
+package com.exteragram.messenger.security;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 import static org.telegram.messenger.LocaleController.getString;

@@ -12,33 +12,33 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui
+package com.exteragram.messenger.plugins.ui
 
 import android.text.Html
 import android.text.Spannable
 import android.text.SpannableString
 import android.view.View
 import androidx.core.content.edit
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.PythonPluginsEngine
-import app.bunnygram.messenger.plugins.analyzer.AnalyzerUpdate
-import app.bunnygram.messenger.plugins.analyzer.AnalyzerUpdater
-import app.bunnygram.messenger.plugins.analyzer.PluginAnalyzer
-import app.bunnygram.messenger.plugins.catalog.PluginCatalogController
-import app.bunnygram.messenger.plugins.ui.components.UnknownSourcesBottomSheet
-import app.bunnygram.messenger.pluginsCompactView
-import app.bunnygram.messenger.pluginsDevMode
-import app.bunnygram.messenger.pluginsDisableArtOpts
-import app.bunnygram.messenger.pluginsEngine
-import app.bunnygram.messenger.pluginsPySdkAutoUpdate
-import app.bunnygram.messenger.pluginsPySdkBetaVersions
-import app.bunnygram.messenger.pluginsSafeMode
-import app.bunnygram.messenger.pluginsStaticAnalysis
-import app.bunnygram.messenger.pluginsUnknownSources
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.preferences.utils.SettingsRegistry
-import app.bunnygram.messenger.security.SensitiveRequestSwitch
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.PythonPluginsEngine
+import com.exteragram.messenger.plugins.analyzer.AnalyzerUpdate
+import com.exteragram.messenger.plugins.analyzer.AnalyzerUpdater
+import com.exteragram.messenger.plugins.analyzer.PluginAnalyzer
+import com.exteragram.messenger.plugins.catalog.PluginCatalogController
+import com.exteragram.messenger.plugins.ui.components.UnknownSourcesBottomSheet
+import com.exteragram.messenger.pluginsCompactView
+import com.exteragram.messenger.pluginsDevMode
+import com.exteragram.messenger.pluginsDisableArtOpts
+import com.exteragram.messenger.pluginsEngine
+import com.exteragram.messenger.pluginsPySdkAutoUpdate
+import com.exteragram.messenger.pluginsPySdkBetaVersions
+import com.exteragram.messenger.pluginsSafeMode
+import com.exteragram.messenger.pluginsStaticAnalysis
+import com.exteragram.messenger.pluginsUnknownSources
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.preferences.utils.SettingsRegistry
+import com.exteragram.messenger.security.SensitiveRequestSwitch
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.LocaleController.getString
 import org.telegram.messenger.NotificationCenter

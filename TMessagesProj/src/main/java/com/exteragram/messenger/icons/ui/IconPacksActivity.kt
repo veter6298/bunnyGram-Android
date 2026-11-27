@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.icons.ui
+package com.exteragram.messenger.icons.ui
 
 import android.content.Context
 import android.content.DialogInterface
@@ -22,17 +22,17 @@ import android.widget.FrameLayout
 import android.widget.TextView
 import androidx.core.content.FileProvider
 import androidx.recyclerview.widget.RecyclerView
-import app.bunnygram.messenger.editingIconPackId
-import app.bunnygram.messenger.icons.iconPacksHidden
-import app.bunnygram.messenger.icons.iconPacksLayout
-import app.bunnygram.messenger.icons.BaseIconPacks
-import app.bunnygram.messenger.icons.IconManager
-import app.bunnygram.messenger.icons.IconPack
-import app.bunnygram.messenger.icons.ui.components.IconPackCell
-import app.bunnygram.messenger.icons.ui.components.NewIconPackBottomSheet
-import app.bunnygram.messenger.icons.ui.picker.IconPickerController
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.icons.saveIconPacksLayout
+import com.exteragram.messenger.editingIconPackId
+import com.exteragram.messenger.icons.iconPacksHidden
+import com.exteragram.messenger.icons.iconPacksLayout
+import com.exteragram.messenger.icons.BaseIconPacks
+import com.exteragram.messenger.icons.IconManager
+import com.exteragram.messenger.icons.IconPack
+import com.exteragram.messenger.icons.ui.components.IconPackCell
+import com.exteragram.messenger.icons.ui.components.NewIconPackBottomSheet
+import com.exteragram.messenger.icons.ui.picker.IconPickerController
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.icons.saveIconPacksLayout
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.LocaleController

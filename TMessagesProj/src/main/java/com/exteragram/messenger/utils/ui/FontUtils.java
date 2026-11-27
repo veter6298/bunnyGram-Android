@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.utils.ui;
+package com.exteragram.messenger.utils.ui;
 
 import android.graphics.Bitmap;
 import android.graphics.Canvas;

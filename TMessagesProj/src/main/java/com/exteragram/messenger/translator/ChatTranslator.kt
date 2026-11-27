@@ -12,15 +12,15 @@
 
 */
 
-package app.bunnygram.messenger.translator
+package com.exteragram.messenger.translator
 
 import org.telegram.messenger.AndroidUtilities
 
-import app.bunnygram.messenger.translator.core.BaseTranslator
-import app.bunnygram.messenger.translator.core.HttpTranslator
-import app.bunnygram.messenger.translator.core.ProviderLimits
-import app.bunnygram.messenger.translator.core.TranslationDispatcher
-import app.bunnygram.messenger.translator.core.TranslationError
+import com.exteragram.messenger.translator.core.BaseTranslator
+import com.exteragram.messenger.translator.core.HttpTranslator
+import com.exteragram.messenger.translator.core.ProviderLimits
+import com.exteragram.messenger.translator.core.TranslationDispatcher
+import com.exteragram.messenger.translator.core.TranslationError
 
 object ChatTranslator {
 

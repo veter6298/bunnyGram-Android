@@ -1,9 +1,9 @@
-import app.bunnygram.messenger.inline.math.MathExpression
-import app.bunnygram.messenger.inline.math.MathFormat
-import app.bunnygram.messenger.inline.math.MathOptions
-import app.bunnygram.messenger.inline.docs.InlineExamples
-import app.bunnygram.messenger.inline.rates.CurrencyRates
-import app.bunnygram.messenger.inline.time.TimeZoneOptions
+import com.exteragram.messenger.inline.math.MathExpression
+import com.exteragram.messenger.inline.math.MathFormat
+import com.exteragram.messenger.inline.math.MathOptions
+import com.exteragram.messenger.inline.docs.InlineExamples
+import com.exteragram.messenger.inline.rates.CurrencyRates
+import com.exteragram.messenger.inline.time.TimeZoneOptions
 import java.time.ZoneId
 import java.time.ZonedDateTime
 

@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.utils.ui;
+package com.exteragram.messenger.utils.ui;
 
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.IconPackType;
-import app.bunnygram.messenger.icons.IconManager;
+import com.exteragram.messenger.IconPackType;
+import com.exteragram.messenger.icons.IconManager;
 
 import org.telegram.messenger.R;
 import org.telegram.ui.Components.ChatActivityEnterViewAnimatedIconView.State;

@@ -53,11 +53,11 @@ import androidx.recyclerview.widget.DefaultItemAnimator;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import app.bunnygram.messenger.appicons.AppIcon;
-import app.bunnygram.messenger.appicons.AppIconController;
-import app.bunnygram.messenger.appicons.AppIconPreviewDrawable;
-import app.bunnygram.messenger.appicons.AppIconPreviewLoader;
-import app.bunnygram.messenger.appicons.ui.AppIconsActivity;
+import com.exteragram.messenger.appicons.AppIcon;
+import com.exteragram.messenger.appicons.AppIconController;
+import com.exteragram.messenger.appicons.AppIconPreviewDrawable;
+import com.exteragram.messenger.appicons.AppIconPreviewLoader;
+import com.exteragram.messenger.appicons.ui.AppIconsActivity;
 
 import org.telegram.messenger.BuildVars;
 import org.telegram.messenger.AndroidUtilities;

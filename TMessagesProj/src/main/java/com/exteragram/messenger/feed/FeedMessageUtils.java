@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.feed;
+package com.exteragram.messenger.feed;
 
-import app.bunnygram.messenger.utils.chats.DoubleTapUtils;
+import com.exteragram.messenger.utils.chats.DoubleTapUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ChatObject;

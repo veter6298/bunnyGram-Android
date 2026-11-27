@@ -12,16 +12,16 @@
 
 */
 
-package app.bunnygram.messenger.regdate
+package com.exteragram.messenger.regdate
 
 import android.content.Context
 import androidx.collection.LruCache
-import app.bunnygram.messenger.api.db.DatabaseHelper
-import app.bunnygram.messenger.api.dto.RegDateDTO
-import app.bunnygram.messenger.api.model.RegDateFlag
-import app.bunnygram.messenger.backup.InvisibleEncryptor
-import app.bunnygram.messenger.badges.BadgesController
-import app.bunnygram.messenger.utils.chats.ChatUtils
+import com.exteragram.messenger.api.db.DatabaseHelper
+import com.exteragram.messenger.api.dto.RegDateDTO
+import com.exteragram.messenger.api.model.RegDateFlag
+import com.exteragram.messenger.backup.InvisibleEncryptor
+import com.exteragram.messenger.badges.BadgesController
+import com.exteragram.messenger.utils.chats.ChatUtils
 import com.google.gson.Gson
 import com.google.gson.JsonObject
 import org.telegram.messenger.AndroidUtilities

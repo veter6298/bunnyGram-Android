@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.api.model
+package com.exteragram.messenger.api.model
 
 enum class ProfileStatus {
     DEFAULT,

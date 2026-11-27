@@ -12,15 +12,15 @@
 
 */
 
-package app.bunnygram.messenger.export.api;
+package com.exteragram.messenger.export.api;
 
 import android.text.TextUtils;
 import android.util.Base64;
 import android.webkit.MimeTypeMap;
 
-import app.bunnygram.messenger.export.ExportFormat;
-import app.bunnygram.messenger.export.ExportSettings;
-import app.bunnygram.messenger.export.output.ExportFiles;
+import com.exteragram.messenger.export.ExportFormat;
+import com.exteragram.messenger.export.ExportSettings;
+import com.exteragram.messenger.export.output.ExportFiles;
 
 import org.telegram.messenger.ChatObject;
 import org.telegram.messenger.MessageObject;

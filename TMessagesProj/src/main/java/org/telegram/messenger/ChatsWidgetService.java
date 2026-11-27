@@ -23,7 +23,7 @@ import android.widget.RemoteViewsService;
 
 import androidx.collection.LongSparseArray;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 import org.telegram.tgnet.TLRPC;
 import org.telegram.ui.ActionBar.Theme;

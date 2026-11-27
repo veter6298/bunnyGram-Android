@@ -65,10 +65,10 @@ import org.telegram.ui.Stories.StoriesListPlaceProvider;
 import org.telegram.ui.Stories.StoriesUtilities;
 import java.util.HashSet;
 
-import app.bunnygram.messenger.AvatarCornerType;
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.utils.folders.FolderRoles;
-import app.bunnygram.messenger.badges.BadgesController;
+import com.exteragram.messenger.AvatarCornerType;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.utils.folders.FolderRoles;
+import com.exteragram.messenger.badges.BadgesController;
 
 import java.util.ArrayList;
 

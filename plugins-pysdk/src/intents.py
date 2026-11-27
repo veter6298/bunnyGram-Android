@@ -957,7 +957,7 @@ class IntentsManager:
             return
 
         from de.robv.android.xposed import XposedBridge
-        from app.bunnygram.messenger.utils import IntentsController
+        from com.exteragram.messenger.utils import IntentsController
 
         hook = cls.__ghc()
         cls.__hooks.append(

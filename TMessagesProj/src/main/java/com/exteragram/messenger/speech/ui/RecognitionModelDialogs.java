@@ -12,16 +12,16 @@
 
 */
 
-package app.bunnygram.messenger.speech.ui;
+package com.exteragram.messenger.speech.ui;
 
 import static org.telegram.messenger.LocaleController.getString;
 
 import android.content.DialogInterface;
 import android.widget.TextView;
 
-import app.bunnygram.messenger.speech.VoiceRecognitionController;
-import app.bunnygram.messenger.translator.TranslatorUtils;
-import app.bunnygram.messenger.utils.ui.PopupUtils;
+import com.exteragram.messenger.speech.VoiceRecognitionController;
+import com.exteragram.messenger.translator.TranslatorUtils;
+import com.exteragram.messenger.utils.ui.PopupUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.LocaleController;

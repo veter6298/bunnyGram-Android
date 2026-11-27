@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog
+package com.exteragram.messenger.plugins.catalog
 
-import app.bunnygram.messenger.plugins.catalog.db.CatalogEntryWithMetadata
-import app.bunnygram.messenger.plugins.catalog.db.PluginMetadataEntity
+import com.exteragram.messenger.plugins.catalog.db.CatalogEntryWithMetadata
+import com.exteragram.messenger.plugins.catalog.db.PluginMetadataEntity
 
 class CatalogPlugin(
     val repositoryId: Long,

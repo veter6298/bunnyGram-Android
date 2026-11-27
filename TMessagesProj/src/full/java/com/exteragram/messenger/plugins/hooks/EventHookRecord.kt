@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.hooks
+package com.exteragram.messenger.plugins.hooks
 
 class EventHookRecord(
     private val pluginId: String?,

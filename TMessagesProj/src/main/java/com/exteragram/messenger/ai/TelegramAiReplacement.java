@@ -12,15 +12,15 @@
 
 */
 
-package app.bunnygram.messenger.ai;
+package com.exteragram.messenger.ai;
 
 import android.text.TextUtils;
 
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.ai.data.Role;
-import app.bunnygram.messenger.ai.network.Client;
-import app.bunnygram.messenger.ai.network.GenerationCallback;
+import com.exteragram.messenger.ai.data.Role;
+import com.exteragram.messenger.ai.network.Client;
+import com.exteragram.messenger.ai.network.GenerationCallback;
 
 import org.telegram.messenger.Utilities;
 import org.telegram.tgnet.TLRPC;

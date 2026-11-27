@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compiles app.bunnygram.messenger.inline.{math,rates,units,time,docs} with the Kotlin compiler already present in the
+# Compiles com.exteragram.messenger.inline.{math,rates,units,time,docs} with the Kotlin compiler already present in the
 # Gradle cache and runs MathExpressionTests. Does not touch the Android build.
 set -euo pipefail
 

@@ -12,14 +12,14 @@
 
 */
 
-package app.bunnygram.messenger.plugins.analyzer
+package com.exteragram.messenger.plugins.analyzer
 
 import android.content.Context
 import android.os.Build
 import android.os.Process
 import android.util.AtomicFile
-import app.bunnygram.messenger.plugins.updates.SignedArtifact
-import app.bunnygram.messenger.plugins.updates.sha256Hex
+import com.exteragram.messenger.plugins.updates.SignedArtifact
+import com.exteragram.messenger.plugins.updates.sha256Hex
 import org.json.JSONArray
 import org.json.JSONObject
 import org.telegram.messenger.BuildConfig

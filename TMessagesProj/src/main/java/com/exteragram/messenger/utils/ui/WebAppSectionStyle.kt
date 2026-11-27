@@ -12,13 +12,13 @@
 
 */
 
-package app.bunnygram.messenger.utils.ui
+package com.exteragram.messenger.utils.ui
 
-import app.bunnygram.messenger.DividerStyle
-import app.bunnygram.messenger.getApiBotInfo
-import app.bunnygram.messenger.dividerStyle
-import app.bunnygram.messenger.getSectionRadiusDp
-import app.bunnygram.messenger.sectionsSeparatedHeaders
+import com.exteragram.messenger.DividerStyle
+import com.exteragram.messenger.getApiBotInfo
+import com.exteragram.messenger.dividerStyle
+import com.exteragram.messenger.getSectionRadiusDp
+import com.exteragram.messenger.sectionsSeparatedHeaders
 import org.json.JSONObject
 import org.telegram.tgnet.TLRPC
 

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.export.ui;
+package com.exteragram.messenger.export.ui;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 import static org.telegram.messenger.AndroidUtilities.dpf2;
@@ -36,9 +36,9 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.export.ExportState;
-import app.bunnygram.messenger.utils.ui.GlyphBounds;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.export.ExportState;
+import com.exteragram.messenger.utils.ui.GlyphBounds;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.Emoji;

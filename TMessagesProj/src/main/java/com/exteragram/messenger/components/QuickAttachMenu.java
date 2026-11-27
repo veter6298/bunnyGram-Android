@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.components;
+package com.exteragram.messenger.components;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 

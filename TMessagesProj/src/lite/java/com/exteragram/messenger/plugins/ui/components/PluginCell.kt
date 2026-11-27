@@ -12,11 +12,11 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.content.Context
 import android.widget.FrameLayout
-import app.bunnygram.messenger.plugins.Plugin
+import com.exteragram.messenger.plugins.Plugin
 
 class PluginCell(context: Context) : FrameLayout(context) {
     fun set(plugin: Plugin?, delegate: PluginCellDelegate?) {

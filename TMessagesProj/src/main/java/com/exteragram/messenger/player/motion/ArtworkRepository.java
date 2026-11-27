@@ -12,13 +12,13 @@
 
 */
 
-package app.bunnygram.messenger.player.motion;
+package com.exteragram.messenger.player.motion;
 
 import android.text.TextUtils;
 import android.util.LruCache;
 
-import app.bunnygram.messenger.player.PlayerCache;
-import app.bunnygram.messenger.player.TrackQuery;
+import com.exteragram.messenger.player.PlayerCache;
+import com.exteragram.messenger.player.TrackQuery;
 
 import org.json.JSONObject;
 import org.telegram.messenger.AndroidUtilities;

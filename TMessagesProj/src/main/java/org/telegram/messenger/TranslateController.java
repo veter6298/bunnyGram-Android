@@ -14,13 +14,13 @@ import android.view.inputmethod.InputMethodSubtype;
 
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.ai.AiController;
-import app.bunnygram.messenger.ai.TelegramAiReplacement;
-import app.bunnygram.messenger.translator.ChatTranslationBridge;
-import app.bunnygram.messenger.translator.ChatTranslator;
-import app.bunnygram.messenger.translator.providers.TelegramTranslator;
-import app.bunnygram.messenger.translator.TranslationProviders;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.ai.AiController;
+import com.exteragram.messenger.ai.TelegramAiReplacement;
+import com.exteragram.messenger.translator.ChatTranslationBridge;
+import com.exteragram.messenger.translator.ChatTranslator;
+import com.exteragram.messenger.translator.providers.TelegramTranslator;
+import com.exteragram.messenger.translator.TranslationProviders;
 
 //import com.google.mlkit.common.model.RemoteModelManager;
 //import com.google.mlkit.common.sdkinternal.MlKitContext;
@@ -47,7 +47,7 @@ import org.telegram.ui.LaunchActivity;
 import org.telegram.ui.PremiumPreviewFragment;
 import org.telegram.ui.RestrictedLanguagesSelectActivity;
 
-import app.bunnygram.messenger.translator.TranslatorUtils;
+import com.exteragram.messenger.translator.TranslatorUtils;
 
 import java.util.ArrayList;
 import java.util.Arrays;

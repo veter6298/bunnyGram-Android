@@ -12,13 +12,13 @@
 
 */
 
-package app.bunnygram.messenger.api.db
+package com.exteragram.messenger.api.db
 
-import app.bunnygram.messenger.api.dto.AddedRegDateDTO
-import app.bunnygram.messenger.api.dto.BoostySubscriberDTO
-import app.bunnygram.messenger.api.dto.NowPlayingInfoDTO
-import app.bunnygram.messenger.api.dto.ProfileDTO
-import app.bunnygram.messenger.utils.backgroundScope
+import com.exteragram.messenger.api.dto.AddedRegDateDTO
+import com.exteragram.messenger.api.dto.BoostySubscriberDTO
+import com.exteragram.messenger.api.dto.NowPlayingInfoDTO
+import com.exteragram.messenger.api.dto.ProfileDTO
+import com.exteragram.messenger.utils.backgroundScope
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import org.telegram.messenger.FileLog

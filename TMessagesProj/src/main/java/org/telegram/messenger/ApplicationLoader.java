@@ -36,22 +36,22 @@ import androidx.annotation.NonNull;
 import androidx.work.Configuration.Builder;
 import androidx.work.Configuration.Provider;
 
-import app.bunnygram.messenger.appicons.AppIconController;
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.ProxyDisableCondition;
-import app.bunnygram.messenger.debug.FreezeMonitor;
-import app.bunnygram.messenger.debug.HeapMonitor;
-import app.bunnygram.messenger.debug.LoadMonitor;
-import app.bunnygram.messenger.icons.IconManager;
-import app.bunnygram.messenger.plugins.utils.NativeCrashHandler;
-import app.bunnygram.messenger.plugins.PluginsController;
-import app.bunnygram.messenger.security.SensitiveRequestConfirmation;
-import app.bunnygram.messenger.security.SensitiveRequestSwitch;
-import app.bunnygram.messenger.updater.UpdateAppAlertDialog;
-import app.bunnygram.messenger.updater.UpdateLayout;
-import app.bunnygram.messenger.updater.UpdaterUtils;
-import app.bunnygram.messenger.utils.network.RemoteUtils;
-import app.bunnygram.messenger.utils.system.AppProcess;
+import com.exteragram.messenger.appicons.AppIconController;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.ProxyDisableCondition;
+import com.exteragram.messenger.debug.FreezeMonitor;
+import com.exteragram.messenger.debug.HeapMonitor;
+import com.exteragram.messenger.debug.LoadMonitor;
+import com.exteragram.messenger.icons.IconManager;
+import com.exteragram.messenger.plugins.utils.NativeCrashHandler;
+import com.exteragram.messenger.plugins.PluginsController;
+import com.exteragram.messenger.security.SensitiveRequestConfirmation;
+import com.exteragram.messenger.security.SensitiveRequestSwitch;
+import com.exteragram.messenger.updater.UpdateAppAlertDialog;
+import com.exteragram.messenger.updater.UpdateLayout;
+import com.exteragram.messenger.updater.UpdaterUtils;
+import com.exteragram.messenger.utils.network.RemoteUtils;
+import com.exteragram.messenger.utils.system.AppProcess;
 import com.google.android.gms.common.ConnectionResult;
 import com.google.android.gms.common.GooglePlayServicesUtil;
 import com.google.firebase.analytics.FirebaseAnalytics;
@@ -177,7 +177,7 @@ public class ApplicationLoader extends Application implements Provider {
         } catch (Exception e) {
             FileLog.e(e);
         }
-        return new File("/data/data/app.bunnygram.messenger/files");
+        return new File("/data/data/com.exteragram.messenger/files");
     }
 
     public static File getFilesDirFixed(String child) {

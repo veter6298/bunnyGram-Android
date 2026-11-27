@@ -12,11 +12,11 @@
 
 */
 
-package app.bunnygram.messenger.utils.chats;
+package com.exteragram.messenger.utils.chats;
 
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 import org.telegram.messenger.MediaDataController;
 import org.telegram.messenger.R;

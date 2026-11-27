@@ -10,18 +10,18 @@
  in ADDITIONAL_TERMS.md at the root of the repository.
 */
 
-package app.bunnygram.messenger.ai.ui.activities
+package com.exteragram.messenger.ai.ui.activities
 
 import android.view.Gravity
 import android.view.View
-import app.bunnygram.messenger.ai.AiController
-import app.bunnygram.messenger.ai.data.Message
-import app.bunnygram.messenger.ai.getConversationHistory
-import app.bunnygram.messenger.ai.saveConversationHistory
-import app.bunnygram.messenger.ai.saveHistory
-import app.bunnygram.messenger.ai.ui.MarkdownPreview
-import app.bunnygram.messenger.ai.ui.components.HistoryMessageCell
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.ai.AiController
+import com.exteragram.messenger.ai.data.Message
+import com.exteragram.messenger.ai.getConversationHistory
+import com.exteragram.messenger.ai.saveConversationHistory
+import com.exteragram.messenger.ai.saveHistory
+import com.exteragram.messenger.ai.ui.MarkdownPreview
+import com.exteragram.messenger.ai.ui.components.HistoryMessageCell
+import com.exteragram.messenger.preferences.BasePreferencesActivity
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.LocaleController.getString

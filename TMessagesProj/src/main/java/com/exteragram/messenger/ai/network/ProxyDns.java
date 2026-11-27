@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.ai.network;
+package com.exteragram.messenger.ai.network;
 
 import android.content.SharedPreferences;
 
-import app.bunnygram.messenger.utils.network.ExteraHttpClient;
-import app.bunnygram.messenger.utils.network.RemoteUtils;
+import com.exteragram.messenger.utils.network.ExteraHttpClient;
+import com.exteragram.messenger.utils.network.RemoteUtils;
 
 import org.jetbrains.annotations.NotNull;
 

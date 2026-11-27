@@ -12,14 +12,14 @@
 
 */
 
-package app.bunnygram.messenger.pillstack.custom.ui;
+package com.exteragram.messenger.pillstack.custom.ui;
 
 import android.text.TextUtils;
 import android.view.View;
 
-import app.bunnygram.messenger.pillstack.custom.CustomPillFetcher;
-import app.bunnygram.messenger.pillstack.custom.JsonPath;
-import app.bunnygram.messenger.pillstack.custom.PillTemplate;
+import com.exteragram.messenger.pillstack.custom.CustomPillFetcher;
+import com.exteragram.messenger.pillstack.custom.JsonPath;
+import com.exteragram.messenger.pillstack.custom.PillTemplate;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonPrimitive;

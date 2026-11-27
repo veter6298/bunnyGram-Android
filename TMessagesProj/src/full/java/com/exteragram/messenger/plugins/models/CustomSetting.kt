@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.plugins.models
+package com.exteragram.messenger.plugins.models
 
 import android.view.View
 import com.chaquo.python.PyObject
-import app.bunnygram.messenger.plugins.Plugin
-import app.bunnygram.messenger.plugins.PluginsConstants
+import com.exteragram.messenger.plugins.Plugin
+import com.exteragram.messenger.plugins.PluginsConstants
 import org.telegram.ui.Components.UItem
 
 class CustomSetting private constructor(

@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.plugins.models
+package com.exteragram.messenger.plugins.models
 
-import app.bunnygram.messenger.plugins.PluginsConstants
+import com.exteragram.messenger.plugins.PluginsConstants
 
 class HeaderSetting(
     var text: String?,

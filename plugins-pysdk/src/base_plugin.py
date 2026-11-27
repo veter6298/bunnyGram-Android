@@ -32,9 +32,9 @@ if TYPE_CHECKING:
 import plugin_settings
 from android_utils import log
 from log_utils import Logger, _plugin_logger, _reset_plugin_logger
-from app.bunnygram.messenger.plugins import PluginsController, PluginsConstants
-from app.bunnygram.messenger.plugins.hooks import HookFilter as JavaHookFilter
-from app.bunnygram.messenger.plugins.xposed import PyMethodHook, PyMethodReplacement
+from com.exteragram.messenger.plugins import PluginsController, PluginsConstants
+from com.exteragram.messenger.plugins.hooks import HookFilter as JavaHookFilter
+from com.exteragram.messenger.plugins.xposed import PyMethodHook, PyMethodReplacement
 
 
 @dataclass

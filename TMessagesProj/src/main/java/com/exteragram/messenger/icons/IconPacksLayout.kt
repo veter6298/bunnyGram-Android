@@ -14,13 +14,13 @@
 
 @file:JvmName("IconPacksLayout")
 
-package app.bunnygram.messenger.icons
+package com.exteragram.messenger.icons
 
-import app.bunnygram.messenger.GSON
-import app.bunnygram.messenger.IconPackType
-import app.bunnygram.messenger.editor
-import app.bunnygram.messenger.iconPack
-import app.bunnygram.messenger.preferences
+import com.exteragram.messenger.GSON
+import com.exteragram.messenger.IconPackType
+import com.exteragram.messenger.editor
+import com.exteragram.messenger.iconPack
+import com.exteragram.messenger.preferences
 import com.google.gson.reflect.TypeToken
 
 private val BASE_PACK_IDS = arrayOf(IconPack.ID_DEFAULT, IconPack.ID_SOLAR, IconPack.ID_REMIX)

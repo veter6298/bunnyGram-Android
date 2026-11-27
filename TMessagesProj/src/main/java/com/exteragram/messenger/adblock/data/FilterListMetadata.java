@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.adblock.data;
+package com.exteragram.messenger.adblock.data;
 
 public class FilterListMetadata {
     private final String homepage;

@@ -10,14 +10,14 @@
  in ADDITIONAL_TERMS.md at the root of the repository.
 */
 
-package app.bunnygram.messenger.plugins.hooks
+package com.exteragram.messenger.plugins.hooks
 
 import android.content.Context
 import android.text.TextUtils
 import com.chaquo.python.PyObject
-import app.bunnygram.messenger.plugins.PluginsConstants
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.utils.PyObjectUtils
+import com.exteragram.messenger.plugins.PluginsConstants
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.utils.PyObjectUtils
 import org.mvel2.MVEL
 import org.telegram.messenger.ApplicationLoader
 import org.telegram.messenger.FileLog

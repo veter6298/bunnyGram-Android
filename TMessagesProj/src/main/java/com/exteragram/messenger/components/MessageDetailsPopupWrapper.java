@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.components;
+package com.exteragram.messenger.components;
 
 import android.content.Intent;
 import android.graphics.BitmapFactory;
@@ -31,11 +31,11 @@ import androidx.core.content.ContextCompat;
 import androidx.core.content.FileProvider;
 import androidx.exifinterface.media.ExifInterface;
 
-import app.bunnygram.messenger.utils.chats.ChatUtils;
-import app.bunnygram.messenger.utils.media.JpegFingerprint;
-import app.bunnygram.messenger.utils.media.MediaUtils;
-import app.bunnygram.messenger.utils.media.OpusFingerprint;
-import app.bunnygram.messenger.utils.media.Mp4Fingerprint;
+import com.exteragram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.utils.media.JpegFingerprint;
+import com.exteragram.messenger.utils.media.MediaUtils;
+import com.exteragram.messenger.utils.media.OpusFingerprint;
+import com.exteragram.messenger.utils.media.Mp4Fingerprint;
 import com.google.zxing.Dimension;
 
 import org.telegram.messenger.AndroidUtilities;

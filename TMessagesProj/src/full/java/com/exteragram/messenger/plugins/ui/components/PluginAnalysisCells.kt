@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui.components
+package com.exteragram.messenger.plugins.ui.components
 
 import android.animation.ValueAnimator
 import android.annotation.SuppressLint
@@ -43,9 +43,9 @@ import android.widget.TextView
 import androidx.core.animation.doOnEnd
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.ColorUtils
-import app.bunnygram.messenger.getSectionRadiusDp
-import app.bunnygram.messenger.plugins.analyzer.AnalyzerReport
-import app.bunnygram.messenger.utils.ui.UIUtil
+import com.exteragram.messenger.getSectionRadiusDp
+import com.exteragram.messenger.plugins.analyzer.AnalyzerReport
+import com.exteragram.messenger.utils.ui.UIUtil
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.AndroidUtilities.dp
 import org.telegram.messenger.LocaleController

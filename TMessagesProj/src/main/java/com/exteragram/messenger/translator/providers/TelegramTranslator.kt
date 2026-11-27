@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.translator.providers
+package com.exteragram.messenger.translator.providers
 
-import app.bunnygram.messenger.translator.TranslatorUtils
-import app.bunnygram.messenger.translator.core.BaseTranslator
+import com.exteragram.messenger.translator.TranslatorUtils
+import com.exteragram.messenger.translator.core.BaseTranslator
 
 class TelegramTranslator private constructor() : BaseTranslator() {
 

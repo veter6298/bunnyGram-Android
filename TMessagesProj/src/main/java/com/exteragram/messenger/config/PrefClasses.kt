@@ -12,11 +12,11 @@
 
 */
 
-package app.bunnygram.messenger.config
+package com.exteragram.messenger.config
 
-import app.bunnygram.messenger.backup.PreferencesUtils.BackupItem
-import app.bunnygram.messenger.editor as exteraEditor
-import app.bunnygram.messenger.preferences as exteraPreferences
+import com.exteragram.messenger.backup.PreferencesUtils.BackupItem
+import com.exteragram.messenger.editor as exteraEditor
+import com.exteragram.messenger.preferences as exteraPreferences
 import kotlin.reflect.KProperty
 
 val allDelegates = mutableListOf<BasePref<*>>()

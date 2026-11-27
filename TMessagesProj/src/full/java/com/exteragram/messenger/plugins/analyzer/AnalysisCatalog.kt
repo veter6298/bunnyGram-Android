@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.analyzer
+package com.exteragram.messenger.plugins.analyzer
 
 import org.json.JSONObject
 import org.telegram.messenger.ApplicationLoader

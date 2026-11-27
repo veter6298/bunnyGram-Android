@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.preferences.appearance.components;
+package com.exteragram.messenger.preferences.appearance.components;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -30,11 +30,11 @@ import android.widget.FrameLayout;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.preferences.components.AltSeekbar;
-import app.bunnygram.messenger.preferences.components.CustomPreferenceCell;
-import app.bunnygram.messenger.preferences.components.PreviewBackgroundDrawable;
-import app.bunnygram.messenger.preferences.components.PreviewColors;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.preferences.components.AltSeekbar;
+import com.exteragram.messenger.preferences.components.CustomPreferenceCell;
+import com.exteragram.messenger.preferences.components.PreviewBackgroundDrawable;
+import com.exteragram.messenger.preferences.components.PreviewColors;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.LocaleController;

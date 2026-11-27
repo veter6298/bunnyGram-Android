@@ -13,7 +13,7 @@ import android.text.TextUtils;
 
 import androidx.annotation.NonNull;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ContactsController;

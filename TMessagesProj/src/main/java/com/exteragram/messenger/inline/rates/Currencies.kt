@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.inline.rates
+package com.exteragram.messenger.inline.rates
 
-import app.bunnygram.messenger.inline.math.MathUnit
+import com.exteragram.messenger.inline.math.MathUnit
 
 import java.util.Currency
 import java.util.Locale

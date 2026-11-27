@@ -98,9 +98,9 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Objects;
 
-import app.bunnygram.messenger.DividerStyle;
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.utils.system.VibratorUtils;
+import com.exteragram.messenger.DividerStyle;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.utils.system.VibratorUtils;
 
 @SuppressWarnings("JavaReflectionMemberAccess")
 public class RecyclerListView extends RecyclerView implements IBlur3Capture {

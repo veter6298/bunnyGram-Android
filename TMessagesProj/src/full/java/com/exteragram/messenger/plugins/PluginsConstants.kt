@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins
+package com.exteragram.messenger.plugins
 
 
 class PluginsConstants private constructor() {

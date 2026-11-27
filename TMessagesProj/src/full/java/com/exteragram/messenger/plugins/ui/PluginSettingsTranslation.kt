@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui
+package com.exteragram.messenger.plugins.ui
 
-import app.bunnygram.messenger.translator.ChatTranslator
-import app.bunnygram.messenger.translator.TranslatorUtils
-import app.bunnygram.messenger.translator.core.HttpTranslator
-import app.bunnygram.messenger.translator.providers.GoogleTranslator
+import com.exteragram.messenger.translator.ChatTranslator
+import com.exteragram.messenger.translator.TranslatorUtils
+import com.exteragram.messenger.translator.core.HttpTranslator
+import com.exteragram.messenger.translator.providers.GoogleTranslator
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LanguageDetector
 import org.telegram.messenger.TranslateController

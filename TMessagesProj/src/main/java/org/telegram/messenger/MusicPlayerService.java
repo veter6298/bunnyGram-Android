@@ -37,9 +37,9 @@ import android.widget.RemoteViews;
 import androidx.core.app.NotificationCompat;
 import androidx.media3.common.C;
 
-import app.bunnygram.messenger.icons.IconManager;
-import app.bunnygram.messenger.player.PlayerLauncher;
-import app.bunnygram.messenger.utils.AppUtils;
+import com.exteragram.messenger.icons.IconManager;
+import com.exteragram.messenger.player.PlayerLauncher;
+import com.exteragram.messenger.utils.AppUtils;
 
 import org.telegram.messenger.audioinfo.AudioInfo;
 import org.telegram.tgnet.TLObject;

@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.export.output;
+package com.exteragram.messenger.export.output;
 
 public final class Result {
 

@@ -12,14 +12,14 @@
 
 */
 
-package app.bunnygram.messenger.adblock.backend;
+package com.exteragram.messenger.adblock.backend;
 
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.adblock.interop.AdBlock;
-import app.bunnygram.messenger.adblock.interop.NativeAdBlock;
-import app.bunnygram.messenger.utils.network.RemoteUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.adblock.interop.AdBlock;
+import com.exteragram.messenger.adblock.interop.NativeAdBlock;
+import com.exteragram.messenger.utils.network.RemoteUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.DispatchQueue;

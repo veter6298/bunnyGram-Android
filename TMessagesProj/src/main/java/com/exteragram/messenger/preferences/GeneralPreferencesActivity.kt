@@ -12,18 +12,18 @@
 
 */
 
-package app.bunnygram.messenger.preferences
+package com.exteragram.messenger.preferences
 
 import android.text.InputType
 import android.text.TextUtils
 import android.util.TypedValue
 import android.view.View
 import android.widget.LinearLayout
-import app.bunnygram.messenger.*
-import app.bunnygram.messenger.translator.TranslationProviders
-import app.bunnygram.messenger.translator.TranslatorUtils
-import app.bunnygram.messenger.utils.addIf
-import app.bunnygram.messenger.utils.text.ZalgoFilter
+import com.exteragram.messenger.*
+import com.exteragram.messenger.translator.TranslationProviders
+import com.exteragram.messenger.translator.TranslatorUtils
+import com.exteragram.messenger.utils.addIf
+import com.exteragram.messenger.utils.text.ZalgoFilter
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.LocaleController.getString

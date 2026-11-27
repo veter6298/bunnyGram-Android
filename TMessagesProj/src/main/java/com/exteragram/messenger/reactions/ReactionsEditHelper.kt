@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.reactions
+package com.exteragram.messenger.reactions
 
 import android.content.ClipData
 import android.content.ClipboardManager

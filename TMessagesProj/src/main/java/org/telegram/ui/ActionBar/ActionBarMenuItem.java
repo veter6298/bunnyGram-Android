@@ -96,10 +96,10 @@ import java.util.HashMap;
 import me.vkryl.android.animator.BoolAnimator;
 import me.vkryl.android.animator.FactorAnimator;
 
-import app.bunnygram.messenger.AvatarCornerType;
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.components.ActionRow;
-import app.bunnygram.messenger.utils.chats.GlassMenuHelper;
+import com.exteragram.messenger.AvatarCornerType;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.components.ActionRow;
+import com.exteragram.messenger.utils.chats.GlassMenuHelper;
 
 public class ActionBarMenuItem extends FrameLayout {
 

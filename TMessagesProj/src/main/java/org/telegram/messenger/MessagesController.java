@@ -51,14 +51,14 @@ import androidx.core.app.NotificationManagerCompat;
 import androidx.core.graphics.ColorUtils;
 import androidx.core.util.Consumer;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.plugins.hooks.PluginsHooks;
-import app.bunnygram.messenger.plugins.PluginsController;
-import app.bunnygram.messenger.regdate.RegDateController;
-import app.bunnygram.messenger.utils.folders.FolderRoles;
-import app.bunnygram.messenger.utils.chats.PeerSettingsPrefs;
-import app.bunnygram.messenger.utils.ui.MonetUtils;
-import app.bunnygram.messenger.utils.network.RemoteUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.plugins.hooks.PluginsHooks;
+import com.exteragram.messenger.plugins.PluginsController;
+import com.exteragram.messenger.regdate.RegDateController;
+import com.exteragram.messenger.utils.folders.FolderRoles;
+import com.exteragram.messenger.utils.chats.PeerSettingsPrefs;
+import com.exteragram.messenger.utils.ui.MonetUtils;
+import com.exteragram.messenger.utils.network.RemoteUtils;
 
 import org.telegram.SQLite.SQLiteCursor;
 import org.telegram.SQLite.SQLiteDatabase;

@@ -12,12 +12,12 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog
+package com.exteragram.messenger.plugins.catalog
 
 import android.net.Uri
-import app.bunnygram.messenger.plugins.catalog.db.PluginRepositoryEntity
-import app.bunnygram.messenger.plugins.catalog.ui.PluginCatalogActivity
-import app.bunnygram.messenger.utils.IntentsController
+import com.exteragram.messenger.plugins.catalog.db.PluginRepositoryEntity
+import com.exteragram.messenger.plugins.catalog.ui.PluginCatalogActivity
+import com.exteragram.messenger.utils.IntentsController
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.ChatObject
 import org.telegram.messenger.LocaleController

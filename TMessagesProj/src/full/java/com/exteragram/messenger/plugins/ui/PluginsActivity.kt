@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.ui
+package com.exteragram.messenger.plugins.ui
 
 import android.content.Context
 import android.content.DialogInterface
@@ -24,18 +24,18 @@ import android.view.View
 import android.widget.EditText
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import app.bunnygram.messenger.editor
-import app.bunnygram.messenger.pinnedPlugins
-import app.bunnygram.messenger.plugins.Plugin
-import app.bunnygram.messenger.plugins.PluginsController
-import app.bunnygram.messenger.plugins.catalog.ui.PluginRepositoriesActivity
-import app.bunnygram.messenger.plugins.ui.components.EmptyPluginsView
-import app.bunnygram.messenger.plugins.ui.components.PluginCell
-import app.bunnygram.messenger.plugins.ui.components.PluginCellDelegate
-import app.bunnygram.messenger.plugins.utils.PluginsWatchdog
-import app.bunnygram.messenger.pluginsEngine
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
-import app.bunnygram.messenger.utils.text.LocaleUtils
+import com.exteragram.messenger.editor
+import com.exteragram.messenger.pinnedPlugins
+import com.exteragram.messenger.plugins.Plugin
+import com.exteragram.messenger.plugins.PluginsController
+import com.exteragram.messenger.plugins.catalog.ui.PluginRepositoriesActivity
+import com.exteragram.messenger.plugins.ui.components.EmptyPluginsView
+import com.exteragram.messenger.plugins.ui.components.PluginCell
+import com.exteragram.messenger.plugins.ui.components.PluginCellDelegate
+import com.exteragram.messenger.plugins.utils.PluginsWatchdog
+import com.exteragram.messenger.pluginsEngine
+import com.exteragram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.utils.text.LocaleUtils
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.AndroidUtilities.dp
 import org.telegram.messenger.LocaleController

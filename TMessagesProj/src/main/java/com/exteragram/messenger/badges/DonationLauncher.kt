@@ -12,11 +12,11 @@
 
 */
 
-package app.bunnygram.messenger.badges
+package com.exteragram.messenger.badges
 
-import app.bunnygram.messenger.api.ApiController
-import app.bunnygram.messenger.getApiBotInfo
-import app.bunnygram.messenger.utils.network.RemoteUtils
+import com.exteragram.messenger.api.ApiController
+import com.exteragram.messenger.getApiBotInfo
+import com.exteragram.messenger.utils.network.RemoteUtils
 import org.telegram.messenger.UserConfig
 import org.telegram.messenger.browser.Browser
 import org.telegram.ui.ActionBar.BaseFragment

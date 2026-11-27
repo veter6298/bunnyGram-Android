@@ -12,9 +12,9 @@
 
 */
 
-package app.bunnygram.messenger.plugins.analyzer
+package com.exteragram.messenger.plugins.analyzer
 
-import app.bunnygram.messenger.plugins.ui.components.AnalyzerUpdateAlert
+import com.exteragram.messenger.plugins.ui.components.AnalyzerUpdateAlert
 import org.telegram.messenger.R
 import org.telegram.tgnet.TLRPC
 import org.telegram.ui.ActionBar.BaseFragment

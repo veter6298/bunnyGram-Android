@@ -1,4 +1,4 @@
-package app.bunnygram.messenger.baselineprofile
+package com.exteragram.messenger.baselineprofile
 
 import android.graphics.Rect
 import androidx.benchmark.macro.junit4.BaselineProfileRule

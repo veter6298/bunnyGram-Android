@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.plugins.catalog.db
+package com.exteragram.messenger.plugins.catalog.db
 
 import androidx.room.Dao
 import androidx.room.Insert

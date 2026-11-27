@@ -12,11 +12,11 @@
 
 */
 
-package app.bunnygram.messenger.adblock.interop;
+package com.exteragram.messenger.adblock.interop;
 
-import app.bunnygram.messenger.adblock.data.BlockResult;
-import app.bunnygram.messenger.adblock.data.FilterListMetadata;
-import app.bunnygram.messenger.adblock.data.UrlCosmeticResources;
+import com.exteragram.messenger.adblock.data.BlockResult;
+import com.exteragram.messenger.adblock.data.FilterListMetadata;
+import com.exteragram.messenger.adblock.data.UrlCosmeticResources;
 
 import org.telegram.messenger.FileLog;
 

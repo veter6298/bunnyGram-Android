@@ -12,15 +12,15 @@
 
 */
 
-package app.bunnygram.messenger.utils.network;
+package com.exteragram.messenger.utils.network;
 
 import android.content.Context;
 import android.content.SharedPreferences;
 
 import androidx.annotation.Nullable;
 
-import app.bunnygram.messenger.utils.AppUtils;
-import app.bunnygram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.utils.AppUtils;
+import com.exteragram.messenger.utils.chats.ChatUtils;
 
 import org.telegram.messenger.AccountInstance;
 import org.telegram.messenger.AndroidUtilities;

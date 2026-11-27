@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.api.model
+package com.exteragram.messenger.api.model
 
 import org.telegram.messenger.LocaleController
 import org.telegram.messenger.R

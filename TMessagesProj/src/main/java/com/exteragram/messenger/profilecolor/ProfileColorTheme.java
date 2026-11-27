@@ -12,26 +12,26 @@
 
 */
 
-package app.bunnygram.messenger.profilecolor;
+package com.exteragram.messenger.profilecolor;
 
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLES_COUNT;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_ACCENT;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_ACCENT_PRESSED;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_BACKGROUND;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_CARD;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_DIVIDER;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_ICON;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_KEEP_HUE;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_KEEP_HUE_FILL;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_LINK_SELECTION;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_ON_ACCENT;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_PLACEHOLDER;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_RAISED;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_SELECTOR;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_TEXT;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_TEXT_HINT;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_TEXT_SECONDARY;
-import static app.bunnygram.messenger.profilecolor.ProfileColorPalette.ROLE_TRACK;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLES_COUNT;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_ACCENT;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_ACCENT_PRESSED;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_BACKGROUND;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_CARD;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_DIVIDER;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_ICON;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_KEEP_HUE;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_KEEP_HUE_FILL;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_LINK_SELECTION;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_ON_ACCENT;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_PLACEHOLDER;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_RAISED;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_SELECTOR;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_TEXT;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_TEXT_HINT;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_TEXT_SECONDARY;
+import static com.exteragram.messenger.profilecolor.ProfileColorPalette.ROLE_TRACK;
 
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
@@ -46,7 +46,7 @@ import android.util.SparseIntArray;
 
 import androidx.core.graphics.ColorUtils;
 
-import app.bunnygram.messenger.debug.DebugConfig;
+import com.exteragram.messenger.debug.DebugConfig;
 
 import org.telegram.messenger.ChatObject;
 import org.telegram.messenger.MessagesController;

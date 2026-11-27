@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.messageexport.render;
+package com.exteragram.messenger.messageexport.render;
 
 import android.annotation.SuppressLint;
 import android.content.Context;
@@ -24,8 +24,8 @@ import android.widget.FrameLayout;
 
 import androidx.annotation.NonNull;
 
-import app.bunnygram.messenger.messageexport.model.MessageExportDocument;
-import app.bunnygram.messenger.messageexport.model.MessageExportSession;
+import com.exteragram.messenger.messageexport.model.MessageExportDocument;
+import com.exteragram.messenger.messageexport.model.MessageExportSession;
 
 import java.util.ArrayList;
 import java.util.Collections;

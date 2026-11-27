@@ -12,16 +12,16 @@
 
 */
 
-package app.bunnygram.messenger.player.lyrics;
+package com.exteragram.messenger.player.lyrics;
 
 import android.os.SystemClock;
 import android.text.TextUtils;
 import android.util.LruCache;
 
-import app.bunnygram.messenger.player.PlayerCache;
-import app.bunnygram.messenger.player.PlayerCovers;
-import app.bunnygram.messenger.player.TrackQuery;
-import app.bunnygram.messenger.utils.network.ExteraHttpClient;
+import com.exteragram.messenger.player.PlayerCache;
+import com.exteragram.messenger.player.PlayerCovers;
+import com.exteragram.messenger.player.TrackQuery;
+import com.exteragram.messenger.utils.network.ExteraHttpClient;
 
 import org.json.JSONArray;
 import org.json.JSONObject;

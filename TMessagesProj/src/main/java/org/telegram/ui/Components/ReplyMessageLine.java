@@ -18,7 +18,7 @@ import android.view.View;
 import androidx.annotation.NonNull;
 import androidx.core.math.MathUtils;
 
-import app.bunnygram.messenger.ExteraConfig;
+import com.exteragram.messenger.ExteraConfig;
 
 import androidx.core.graphics.ColorUtils;
 

@@ -27,10 +27,10 @@ import androidx.core.graphics.ColorUtils;
 import androidx.core.math.MathUtils;
 import androidx.interpolator.view.animation.FastOutSlowInInterpolator;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.speech.VoiceRecognitionController;
-import app.bunnygram.messenger.speech.utils.MediaLoader;
-import app.bunnygram.messenger.utils.chats.ChatUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.speech.VoiceRecognitionController;
+import com.exteragram.messenger.speech.utils.MediaLoader;
+import com.exteragram.messenger.utils.chats.ChatUtils;
 import org.telegram.messenger.AccountInstance;
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.BuildVars;

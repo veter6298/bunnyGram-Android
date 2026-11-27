@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.pdf.ui;
+package com.exteragram.messenger.pdf.ui;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 
@@ -37,9 +37,9 @@ import android.widget.Magnifier;
 import androidx.annotation.RequiresApi;
 import androidx.core.graphics.ColorUtils;
 
-import app.bunnygram.messenger.pdf.PdfDocumentRenderer;
-import app.bunnygram.messenger.translator.TranslatorUtils;
-import app.bunnygram.messenger.utils.system.VibratorUtils;
+import com.exteragram.messenger.pdf.PdfDocumentRenderer;
+import com.exteragram.messenger.translator.TranslatorUtils;
+import com.exteragram.messenger.utils.system.VibratorUtils;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.FileLog;

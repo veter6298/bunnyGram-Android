@@ -12,10 +12,10 @@
 
 */
 
-package app.bunnygram.messenger.notifications
+package com.exteragram.messenger.notifications
 
 import android.view.View
-import app.bunnygram.messenger.preferences.BasePreferencesActivity
+import com.exteragram.messenger.preferences.BasePreferencesActivity
 import org.telegram.messenger.AndroidUtilities
 import org.telegram.messenger.BotWebViewVibrationEffect
 import org.telegram.messenger.LocaleController.getString

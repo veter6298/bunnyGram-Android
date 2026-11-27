@@ -12,17 +12,17 @@
 
 */
 
-package app.bunnygram.messenger.export.output.json;
+package com.exteragram.messenger.export.output.json;
 
-import app.bunnygram.messenger.export.ExportFormat;
-import app.bunnygram.messenger.export.ExportSettings;
-import app.bunnygram.messenger.export.api.ExportData;
-import app.bunnygram.messenger.export.api.ExportParser;
-import app.bunnygram.messenger.export.output.AbstractWriter;
-import app.bunnygram.messenger.export.output.ExportEnvironment;
-import app.bunnygram.messenger.export.output.ExportFiles;
-import app.bunnygram.messenger.export.output.OutputFile;
-import app.bunnygram.messenger.export.output.Result;
+import com.exteragram.messenger.export.ExportFormat;
+import com.exteragram.messenger.export.ExportSettings;
+import com.exteragram.messenger.export.api.ExportData;
+import com.exteragram.messenger.export.api.ExportParser;
+import com.exteragram.messenger.export.output.AbstractWriter;
+import com.exteragram.messenger.export.output.ExportEnvironment;
+import com.exteragram.messenger.export.output.ExportFiles;
+import com.exteragram.messenger.export.output.OutputFile;
+import com.exteragram.messenger.export.output.Result;
 
 import org.json.JSONArray;
 import org.json.JSONException;

@@ -41,13 +41,13 @@ import androidx.core.math.MathUtils;
 import androidx.dynamicanimation.animation.FloatPropertyCompat;
 import androidx.dynamicanimation.animation.SpringAnimation;
 
-import app.bunnygram.messenger.DividerStyle;
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.IconPackType;
-import app.bunnygram.messenger.icons.IconManager;
-import app.bunnygram.messenger.utils.system.VibratorUtils;
-import app.bunnygram.messenger.utils.ui.MonetUtils;
-import app.bunnygram.messenger.utils.ui.ProfileUiHelper;
+import com.exteragram.messenger.DividerStyle;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.IconPackType;
+import com.exteragram.messenger.icons.IconManager;
+import com.exteragram.messenger.utils.system.VibratorUtils;
+import com.exteragram.messenger.utils.ui.MonetUtils;
+import com.exteragram.messenger.utils.ui.ProfileUiHelper;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.R;

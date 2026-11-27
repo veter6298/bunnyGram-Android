@@ -29,10 +29,10 @@ import androidx.core.math.MathUtils;
 import androidx.dynamicanimation.animation.FloatPropertyCompat;
 import androidx.dynamicanimation.animation.SpringAnimation;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.IconPackType;
-import app.bunnygram.messenger.icons.IconManager;
-import app.bunnygram.messenger.utils.ui.tabs.MainTabsUiHelper;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.IconPackType;
+import com.exteragram.messenger.icons.IconManager;
+import com.exteragram.messenger.utils.ui.tabs.MainTabsUiHelper;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ContactsController;

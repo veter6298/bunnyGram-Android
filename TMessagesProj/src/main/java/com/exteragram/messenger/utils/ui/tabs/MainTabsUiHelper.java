@@ -12,7 +12,7 @@
 
 */
 
-package app.bunnygram.messenger.utils.ui.tabs;
+package com.exteragram.messenger.utils.ui.tabs;
 
 import static org.telegram.messenger.AndroidUtilities.dp;
 import static org.telegram.messenger.AndroidUtilities.dpf2;
@@ -33,9 +33,9 @@ import androidx.dynamicanimation.animation.FloatPropertyCompat;
 import androidx.dynamicanimation.animation.SpringAnimation;
 import androidx.dynamicanimation.animation.SpringForce;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.config.BottomNavigationBar;
-import app.bunnygram.messenger.utils.ui.material.Material3Tokens;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.config.BottomNavigationBar;
+import com.exteragram.messenger.utils.ui.material.Material3Tokens;
 
 import org.telegram.messenger.AndroidUtilities;
 import org.telegram.ui.ActionBar.Theme;

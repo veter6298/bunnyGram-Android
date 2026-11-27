@@ -47,10 +47,10 @@ import org.telegram.ui.ActionBar.Theme;
 import org.telegram.ui.Adapters.FiltersView;
 import org.telegram.ui.Components.blur3.drawable.BlurredBackgroundDrawable;
 
-import app.bunnygram.messenger.pillstack.core.PillRegistry;
-import app.bunnygram.messenger.pillstack.ui.PillStackView;
-import app.bunnygram.messenger.pillstack.ui.pills.BasePill;
-import app.bunnygram.messenger.pillstack.core.PillStackConfig;
+import com.exteragram.messenger.pillstack.core.PillRegistry;
+import com.exteragram.messenger.pillstack.ui.PillStackView;
+import com.exteragram.messenger.pillstack.ui.pills.BasePill;
+import com.exteragram.messenger.pillstack.core.PillStackConfig;
 
 import java.util.ArrayList;
 

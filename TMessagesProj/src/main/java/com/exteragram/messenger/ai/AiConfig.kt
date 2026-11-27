@@ -13,19 +13,19 @@
 */
 
 @file:JvmName("AiConfig")
-package app.bunnygram.messenger.ai
+package com.exteragram.messenger.ai
 
 import android.content.SharedPreferences
 import android.util.Base64
-import app.bunnygram.messenger.GSON
-import app.bunnygram.messenger.editor as exteraEditor
-import app.bunnygram.messenger.ai.data.Message
-import app.bunnygram.messenger.ai.data.Role
-import app.bunnygram.messenger.ai.data.Service
-import app.bunnygram.messenger.ai.data.Suggestions
-import app.bunnygram.messenger.backup.PreferencesUtils
-import app.bunnygram.messenger.config.*
-import app.bunnygram.messenger.preferences as exteraPreferences
+import com.exteragram.messenger.GSON
+import com.exteragram.messenger.editor as exteraEditor
+import com.exteragram.messenger.ai.data.Message
+import com.exteragram.messenger.ai.data.Role
+import com.exteragram.messenger.ai.data.Service
+import com.exteragram.messenger.ai.data.Suggestions
+import com.exteragram.messenger.backup.PreferencesUtils
+import com.exteragram.messenger.config.*
+import com.exteragram.messenger.preferences as exteraPreferences
 import com.google.gson.reflect.TypeToken
 import org.telegram.messenger.FileLog
 import org.telegram.messenger.UserConfig
