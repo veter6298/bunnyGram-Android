@@ -78,9 +78,9 @@ import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.extractor.jpeg.MotionPhotoDescription;
 import androidx.media3.extractor.jpeg.XmpMotionPhotoDescriptionParser;
 
-import app.bunnygram.messenger.ExteraConfig;
-import app.bunnygram.messenger.player.AudioInfoCache;
-import app.bunnygram.messenger.utils.system.SystemUtils;
+import com.exteragram.messenger.ExteraConfig;
+import com.exteragram.messenger.player.AudioInfoCache;
+import com.exteragram.messenger.utils.system.SystemUtils;
 
 import com.google.android.gms.cast.MediaMetadata;
 import com.google.android.gms.common.images.WebImage;
