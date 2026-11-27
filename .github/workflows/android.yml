@@ -1,0 +1,55 @@
+name: bunnyGram Android
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install SDK components
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager "platform-tools" "platforms;android-36" "platforms;android-37" "build-tools;36.0.0" "cmake;3.22.1" "ndk;29.0.14206865"
+
+      - name: Gradle memory
+        run: |
+          sed -i 's/^org.gradle.jvmargs=.*/org.gradle.jvmargs=-Xmx4096m -XX:MaxMetaspaceSize=1024m -Dfile.encoding=UTF-8/' gradle.properties
+          sed -i 's/^kotlin.daemon.jvmargs=.*/kotlin.daemon.jvmargs=-Xmx4096m -XX:MaxMetaspaceSize=1024m/' gradle.properties
+          sed -i 's/^org.gradle.workers.max=.*/org.gradle.workers.max=2/' gradle.properties
+
+      - name: API keys and signing
+        env:
+          APP_ID: ${{ secrets.APP_ID }}
+          APP_HASH: ${{ secrets.APP_HASH }}
+        run: |
+          printf 'APP_ID = %s\nAPP_HASH = "%s"\nMAPS_V2_API = \nSIGNING_KEY_PASSWORD = bunnygram\nSIGNING_KEY_ALIAS = bunnygram\nSIGNING_KEY_STORE_PASSWORD = bunnygram\n' "$APP_ID" "$APP_HASH" > API_KEYS
+          printf 'sdk.dir=%s\n' "$ANDROID_HOME" > local.properties
+          mkdir -p TMessagesProj/config
+          keytool -genkeypair -v -keystore TMessagesProj/config/exteraGram.jks \
+            -alias bunnygram -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass bunnygram -keypass bunnygram \
+            -dname "CN=bunnyGram, OU=bunnyGram, O=bunnyGram, L=Moscow, C=RU" > /dev/null
+
+      - name: Build APK
+        run: ./gradlew :TMessagesProj:assembleLiteArm64Debug --no-daemon --max-workers=2
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: bunnygram-android-arm64
+          path: TMessagesProj/build/outputs/apk/**/*.apk
+          if-no-files-found: error
