@@ -220,7 +220,7 @@ class MainPreferencesActivity : BasePreferencesActivity(), NotificationCenter.No
         topInset + ActionBar.getCurrentActionBarHeight() - AndroidUtilities.dp(20f)
 
     private companion object {
-        const val CHANNEL_USERNAME = "exteraGram"
+        const val CHANNEL_USERNAME = "bunnyGram"
         const val FORUM_USERNAME = "exteraForum"
         const val COMMUNITY_SOURCE_USERNAME = "exteraDevLog"
     }

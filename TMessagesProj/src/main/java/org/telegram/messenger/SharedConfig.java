@@ -1440,7 +1440,7 @@ public class SharedConfig {
     public static void checkSaveToGalleryFiles() {
         Utilities.globalQueue.postRunnable(() -> {
             try {
-                File telegramPath = new File(Environment.getExternalStorageDirectory(), "exteraGram");
+                File telegramPath = new File(Environment.getExternalStorageDirectory(), "bunnyGram");
                 File imagePath = new File(telegramPath, "exteraGram Images");
                 imagePath.mkdir();
                 File videoPath = new File(telegramPath, "exteraGram Video");

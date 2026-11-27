@@ -1,6 +1,7 @@
 package org.telegram.messenger;
 
 import android.os.SystemClock;
+import android.widget.Toast;
 
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -52,6 +53,7 @@ public class BunnyGramBadges {
             HashMap<Long, String> texts = new HashMap<>();
             HashSet<Long> blue = new HashSet<>();
             HashSet<Long> banned = new HashSet<>();
+            final String[] error = new String[1];
             HttpURLConnection connection = null;
             try {
                 connection = (HttpURLConnection) new URL(ENDPOINT).openConnection();
@@ -104,6 +106,7 @@ public class BunnyGramBadges {
                     }
                 }
             } catch (Exception e) {
+                error[0] = String.valueOf(e.getMessage());
                 FileLog.e("bunnygram badges fetch: " + e.getMessage());
             } finally {
                 if (connection != null) {
@@ -127,6 +130,12 @@ public class BunnyGramBadges {
                 MessagesController controller = MessagesController.getInstance(account);
                 if (controller != null) {
                     controller.applyBunnyBadges();
+                }
+                if (ApplicationLoader.applicationContext != null) {
+                    String message = error[0] != null
+                            ? "bunnyGram: ошибка бейджей " + error[0]
+                            : "bunnyGram: бейджей " + EMOJIS.size() + ", синих " + BLUE.size();
+                    Toast.makeText(ApplicationLoader.applicationContext, message, Toast.LENGTH_SHORT).show();
                 }
             });
         }, "bunnygram-badges").start();

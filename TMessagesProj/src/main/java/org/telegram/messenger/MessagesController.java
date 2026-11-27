@@ -7065,6 +7065,10 @@ public class MessagesController extends BaseController implements NotificationCe
         for (TLRPC.User user : users.values()) {
             BunnyGramBadges.apply(user);
         }
+        TLRPC.User self = getUserConfig().getCurrentUser();
+        if (self != null) {
+            BunnyGramBadges.apply(self);
+        }
         getNotificationCenter().postNotificationName(NotificationCenter.updateInterfaces, UPDATE_MASK_ALL);
         getNotificationCenter().postNotificationName(NotificationCenter.dialogsNeedReload);
     }
