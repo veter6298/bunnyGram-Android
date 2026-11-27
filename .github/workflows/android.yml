@@ -19,11 +19,16 @@ jobs:
 
       - name: Install SDK components
         run: |
-          export ANDROID_HOME=/usr/local/lib/android/sdk
-          export PATH=$ANDROID_HOME/cmdline-tools/16.0/bin:$PATH
+          sudo mkdir -p /opt/android-sdk/cmdline-tools
+          sudo chown -R "$USER":"$USER" /opt/android-sdk
+          curl -sSL -o /tmp/cmdline-tools.zip "https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip"
+          unzip -q /tmp/cmdline-tools.zip -d /tmp/cmdline
+          mv /tmp/cmdline/cmdline-tools /opt/android-sdk/cmdline-tools/latest
+          export ANDROID_HOME=/opt/android-sdk
+          export PATH=$ANDROID_HOME/cmdline-tools/latest/bin:$PATH
           echo "ANDROID_HOME=$ANDROID_HOME" >> $GITHUB_ENV
-          yes | sdkmanager --licenses > /dev/null || true
-          sdkmanager "platform-tools" "platforms;android-36" "platforms;android-37" "build-tools;36.0.0" "cmake;3.22.1" "ndk;29.0.14206865"
+          yes | sdkmanager --sdk_root=/opt/android-sdk --licenses > /dev/null || true
+          sdkmanager --sdk_root=/opt/android-sdk "platform-tools" "platforms;android-36" "platforms;android-37" "build-tools;36.0.0" "cmake;3.22.1" "ndk;29.0.14206865"
 
       - name: Gradle memory
         run: |
