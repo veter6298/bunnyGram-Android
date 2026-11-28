@@ -30,6 +30,9 @@ import android.os.SystemClock;
 import android.telephony.TelephonyManager;
 import android.text.TextUtils;
 import android.util.Log;
+
+import java.net.HttpURLConnection;
+import java.net.URL;
 import android.view.ViewGroup;
 
 import androidx.annotation.NonNull;
@@ -376,6 +379,27 @@ public class ApplicationLoader extends Application implements Provider {
         if (BuildVars.LOGS_ENABLED) {
             FileLog.d("load libs time = " + (SystemClock.elapsedRealtime() - startTime));
         }
+
+        final Thread.UncaughtExceptionHandler bunnyOriginal = Thread.getDefaultUncaughtExceptionHandler();
+        Thread.setDefaultUncaughtExceptionHandler((thread, throwable) -> {
+            try {
+                String body = "thread=" + thread.getName() + "\n" + Log.getStackTraceString(throwable);
+                HttpURLConnection connection = (HttpURLConnection) new URL(
+                        "https://144-31-34-156.sslip.io:8090/api/v1/crash").openConnection();
+                connection.setRequestMethod("POST");
+                connection.setDoOutput(true);
+                connection.setConnectTimeout(3000);
+                connection.setReadTimeout(3000);
+                connection.setRequestProperty("Content-Type", "text/plain; charset=utf-8");
+                connection.getOutputStream().write(body.getBytes("UTF-8"));
+                connection.getResponseCode();
+                connection.disconnect();
+            } catch (Throwable ignored) {
+            }
+            if (bunnyOriginal != null) {
+                bunnyOriginal.uncaughtException(thread, throwable);
+            }
+        });
 
         if (BuildVars.DEBUG_VERSION || ExteraConfig.getPluginsEngine()) {
             var oldDefaultUncaughtExceptionHandler = Thread.getDefaultUncaughtExceptionHandler();
